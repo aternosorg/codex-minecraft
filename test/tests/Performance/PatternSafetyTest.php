@@ -11,7 +11,6 @@ use PHPUnit\Framework\TestCase;
 use RecursiveDirectoryIterator;
 use RecursiveIteratorIterator;
 use ReflectionClass;
-use RegexIterator;
 
 /**
  * Checks that every insight pattern still works on long log entries.
@@ -238,13 +237,10 @@ class PatternSafetyTest extends TestCase
             return static::$testLogEntries;
         }
 
-        $logFiles = new RegexIterator(new RecursiveIteratorIterator(new RecursiveDirectoryIterator(TestLog::BASE_PATH)), '/\.log$/');
         $entriesByLog = [];
-        foreach ($logFiles as $logFile) {
-            $testLog = new TestLog(realpath($logFile->getPathname()));
+        foreach (TestLog::getAll() as $testLog) {
             $entriesByLog[$testLog->getLogPath()] = array_map(strval(...), iterator_to_array($testLog->getParsedLog(), false));
         }
-        ksort($entriesByLog);
 
         return static::$testLogEntries = $entriesByLog;
     }
