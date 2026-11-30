@@ -9,7 +9,7 @@
          displayDetailsOnTestsThatTriggerWarnings="true"
          displayDetailsOnPhpunitDeprecations="true">
     <testsuites>
-        <testsuite name="generated">
+        <testsuite name="logs">
             <directory>test/tests/Logs/</directory>
         </testsuite>
         <testsuite name="translator">

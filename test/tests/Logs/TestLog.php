@@ -5,7 +5,9 @@ namespace Aternos\Codex\Minecraft\Test\Logs;
 use Aternos\Codex\Log\File\PathLogFile;
 use Aternos\Codex\Minecraft\Detective\Detective;
 use Aternos\Codex\Minecraft\Log\Minecraft\MinecraftLog;
-use Exception;
+use FilesystemIterator;
+use RecursiveDirectoryIterator;
+use RecursiveIteratorIterator;
 
 class TestLog
 {
@@ -21,19 +23,41 @@ class TestLog
     }
 
     /**
+     * All logs in test/data, sorted by their path below it
+     *
+     * @return TestLog[]
+     */
+    public static function getAll(): array
+    {
+        $basePath = realpath(static::BASE_PATH);
+        $directory = new RecursiveDirectoryIterator($basePath, FilesystemIterator::SKIP_DOTS);
+        $allFiles = new RecursiveIteratorIterator($directory);
+
+        $logPaths = [];
+        foreach ($allFiles as $file) {
+            if ($file->getExtension() !== "log") {
+                continue;
+            }
+            // e.g. "Vanilla/Bukkit/Paper/paper-plugin-disabling.log"
+            $logPaths[] = substr($file->getPathname(), strlen($basePath) + 1);
+        }
+        sort($logPaths);
+
+        $testLogs = [];
+        foreach ($logPaths as $logPath) {
+            $testLogs[] = new TestLog($logPath);
+        }
+        return $testLogs;
+    }
+
+    /**
+     * Path of the JSON file next to the log with the expected output, which may not exist yet
+     *
      * @return string
-     * @throws Exception
      */
     public function getExpectedPath(): string
     {
-        $dirname = dirname($this->getFullLogPath());
-        $basename = $this->getName();
-
-        $outputPath = $dirname . "/" . $basename . ".json";
-        if (!file_exists($outputPath)) {
-            throw new Exception("Output file does not exist: " . $outputPath);
-        }
-        return $outputPath;
+        return dirname($this->getFullLogPath()) . "/" . $this->getName() . ".json";
     }
 
     /**
@@ -67,36 +91,6 @@ class TestLog
     public function getName(): string
     {
         return basename($this->getFullLogPath(), ".log");
-    }
-
-    /**
-     * Build the test function name from the path below test/data, so that logs with the same file name
-     * in different folders get different tests, e.g. "Vanilla/Bukkit/Paper/paper-plugin.log"
-     * becomes "test_vanilla_bukkit_paper_paper_plugin"
-     *
-     * @return string
-     */
-    public function getFunctionName(): string
-    {
-        $pathWithoutExtension = substr($this->getLogPath(), 0, -strlen(".log"));
-        return "test_" . strtolower(str_replace(["/", "-", "."], "_", $pathWithoutExtension));
-    }
-
-    /**
-     * @return string
-     */
-    public function getTestFunction(): string
-    {
-        return
-            "    /**" . PHP_EOL .
-            "     * @return void" . PHP_EOL .
-            "     * @throws Exception" . PHP_EOL .
-            "     */" . PHP_EOL .
-            "    public function " . $this->getFunctionName() . "(): void" . PHP_EOL .
-            "    {" . PHP_EOL .
-            "        \$log = new TestLog('" . $this->getLogPath() . "');" . PHP_EOL .
-            "        \$this->assertStringEqualsFile(\$log->getExpectedPath(), \$log->getOutput(), \$log->getLogPath());" . PHP_EOL .
-            "    }" . PHP_EOL;
     }
 
     /**
