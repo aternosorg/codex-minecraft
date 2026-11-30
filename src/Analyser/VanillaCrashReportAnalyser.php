@@ -2,7 +2,7 @@
 
 namespace Aternos\Codex\Minecraft\Analyser;
 
-use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\OutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaCrashReportTickingBlockEntityProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaCrashReportTickingEntityProblem;
 
@@ -13,6 +13,6 @@ class VanillaCrashReportAnalyser extends VanillaReportAnalyser
         parent::__construct();
         $this->addPossibleInsightClass(VanillaCrashReportTickingEntityProblem::class);
         $this->addPossibleInsightClass(VanillaCrashReportTickingBlockEntityProblem::class);
-        $this->addPossibleInsightClass(OutOfMemoryErrorProblem::class);
+        $this->addPossibleInsightClass(VanillaOutOfMemoryErrorProblem::class);
     }
 }

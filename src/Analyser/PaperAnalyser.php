@@ -2,55 +2,55 @@
 
 namespace Aternos\Codex\Minecraft\Analyser;
 
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\ApiVersionLowerThanAllowedProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\ServerJarInPluginFolderProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginWithoutDescriptorProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\VersionDowngradeProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\InvalidEventHandlerSignatureProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\UnregisteredClassLoaderProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginUpdateProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\MisconfiguredUpdateDirectoryProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\AmbiguousProvidedNameProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginBootstrapperProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginDataFolderProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\EventListenerMissingClassProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\CircularPluginDependencyProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\RestrictedPluginNameProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\CacheDirInvalidProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\ConfigNotWritableProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\NewerConfigVersionProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\VelocitySecretMissingProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\WorldDefaultsMissingProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\ConfigurationParseProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\MainThreadCheckProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\InvalidEnumValueProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperApiVersionLowerThanAllowedProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperServerJarInPluginFolderProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginWithoutDescriptorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperVersionDowngradeProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperInvalidEventHandlerSignatureProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperUnregisteredClassLoaderProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginUpdateProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperMisconfiguredUpdateDirectoryProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperAmbiguousProvidedNameProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginBootstrapperProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginDataFolderProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperEventListenerMissingClassProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperCircularPluginDependencyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperRestrictedPluginNameProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperCacheDirInvalidProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperConfigNotWritableProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperNewerConfigVersionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperVelocitySecretMissingProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperWorldDefaultsMissingProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperConfigurationParseProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperMainThreadCheckProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperInvalidEnumValueProblem;
 
 class PaperAnalyser extends BukkitAnalyser
 {
     public function __construct()
     {
         parent::__construct();
-        $this->addPossibleInsightClass(VersionDowngradeProblem::class);
-        $this->addPossibleInsightClass(ApiVersionLowerThanAllowedProblem::class);
-        $this->addPossibleInsightClass(ServerJarInPluginFolderProblem::class);
-        $this->addPossibleInsightClass(UnregisteredClassLoaderProblem::class);
-        $this->addPossibleInsightClass(PluginUpdateProblem::class);
-        $this->addPossibleInsightClass(MisconfiguredUpdateDirectoryProblem::class);
-        $this->addPossibleInsightClass(AmbiguousProvidedNameProblem::class);
-        $this->addPossibleInsightClass(PluginBootstrapperProblem::class);
-        $this->addPossibleInsightClass(PluginDataFolderProblem::class);
-        $this->addPossibleInsightClass(PluginWithoutDescriptorProblem::class);
-        $this->addPossibleInsightClass(EventListenerMissingClassProblem::class);
-        $this->addPossibleInsightClass(CircularPluginDependencyProblem::class);
-        $this->addPossibleInsightClass(RestrictedPluginNameProblem::class);
-        $this->addPossibleInsightClass(InvalidEventHandlerSignatureProblem::class);
-        $this->addPossibleInsightClass(NewerConfigVersionProblem::class);
-        $this->addPossibleInsightClass(ConfigNotWritableProblem::class);
-        $this->addPossibleInsightClass(WorldDefaultsMissingProblem::class);
-        $this->addPossibleInsightClass(VelocitySecretMissingProblem::class);
-        $this->addPossibleInsightClass(CacheDirInvalidProblem::class);
-        $this->addPossibleInsightClass(ConfigurationParseProblem::class);
-        $this->addPossibleInsightClass(MainThreadCheckProblem::class);
-        $this->addPossibleInsightClass(InvalidEnumValueProblem::class);
+        $this->addPossibleInsightClass(PaperVersionDowngradeProblem::class);
+        $this->addPossibleInsightClass(PaperApiVersionLowerThanAllowedProblem::class);
+        $this->addPossibleInsightClass(PaperServerJarInPluginFolderProblem::class);
+        $this->addPossibleInsightClass(PaperUnregisteredClassLoaderProblem::class);
+        $this->addPossibleInsightClass(PaperPluginUpdateProblem::class);
+        $this->addPossibleInsightClass(PaperMisconfiguredUpdateDirectoryProblem::class);
+        $this->addPossibleInsightClass(PaperAmbiguousProvidedNameProblem::class);
+        $this->addPossibleInsightClass(PaperPluginBootstrapperProblem::class);
+        $this->addPossibleInsightClass(PaperPluginDataFolderProblem::class);
+        $this->addPossibleInsightClass(PaperPluginWithoutDescriptorProblem::class);
+        $this->addPossibleInsightClass(PaperEventListenerMissingClassProblem::class);
+        $this->addPossibleInsightClass(PaperCircularPluginDependencyProblem::class);
+        $this->addPossibleInsightClass(PaperRestrictedPluginNameProblem::class);
+        $this->addPossibleInsightClass(PaperInvalidEventHandlerSignatureProblem::class);
+        $this->addPossibleInsightClass(PaperNewerConfigVersionProblem::class);
+        $this->addPossibleInsightClass(PaperConfigNotWritableProblem::class);
+        $this->addPossibleInsightClass(PaperWorldDefaultsMissingProblem::class);
+        $this->addPossibleInsightClass(PaperVelocitySecretMissingProblem::class);
+        $this->addPossibleInsightClass(PaperCacheDirInvalidProblem::class);
+        $this->addPossibleInsightClass(PaperConfigurationParseProblem::class);
+        $this->addPossibleInsightClass(PaperMainThreadCheckProblem::class);
+        $this->addPossibleInsightClass(PaperInvalidEnumValueProblem::class);
     }
 }

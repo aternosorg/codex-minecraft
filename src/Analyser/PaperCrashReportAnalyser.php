@@ -2,16 +2,16 @@
 
 namespace Aternos\Codex\Minecraft\Analyser;
 
-use Aternos\Codex\Minecraft\Analysis\Problem\Paper\ConfigurationParseProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\OutOfMemoryErrorProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperConfigurationParseProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginOutOfMemoryErrorProblem;
 
 class PaperCrashReportAnalyser extends VanillaCrashReportAnalyser
 {
     public function __construct()
     {
         parent::__construct();
-        $this->overridePossibleInsightClass(OutOfMemoryErrorProblem::class, PluginOutOfMemoryErrorProblem::class);
-        $this->addPossibleInsightClass(ConfigurationParseProblem::class);
+        $this->overridePossibleInsightClass(VanillaOutOfMemoryErrorProblem::class, BukkitPluginOutOfMemoryErrorProblem::class);
+        $this->addPossibleInsightClass(PaperConfigurationParseProblem::class);
     }
 }

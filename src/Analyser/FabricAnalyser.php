@@ -8,7 +8,7 @@ use Aternos\Codex\Minecraft\Analysis\Information\Fabric\FabricVersionInformation
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricCorruptModFileProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricDuplicateModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricModDuplicateProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricEntryStageProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricIncompatibleModsProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricInvalidModMetadataProblem;
@@ -24,15 +24,15 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricModPacketCodecProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricModSharesBuiltinIdProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricNonFabricModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricServerJarMissingProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\OutOfMemoryErrorProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\ModOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaModOutOfMemoryErrorProblem;
 
 class FabricAnalyser extends VanillaAnalyser
 {
     public function __construct()
     {
         parent::__construct();
-        $this->overridePossibleInsightClass(OutOfMemoryErrorProblem::class, ModOutOfMemoryErrorProblem::class);
+        $this->overridePossibleInsightClass(VanillaOutOfMemoryErrorProblem::class, VanillaModOutOfMemoryErrorProblem::class);
         $this->addPossibleInsightClass(FabricVersionInformation::class);
         $this->overridePossibleInsightClass(VanillaVersionInformation::class, FabricVanillaVersionInformation::class);
         $this->addPossibleInsightClass(FabricJavaVersionInformation::class);
@@ -46,7 +46,7 @@ class FabricAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(FabricMixinApplyProblem::class);
         $this->addPossibleInsightClass(FabricMixinConfigProblem::class);
         $this->addPossibleInsightClass(FabricIncompatibleModsProblem::class);
-        $this->addPossibleInsightClass(FabricDuplicateModProblem::class);
+        $this->addPossibleInsightClass(FabricModDuplicateProblem::class);
         $this->addPossibleInsightClass(FabricNonFabricModProblem::class);
         $this->addPossibleInsightClass(FabricCorruptModFileProblem::class);
         $this->addPossibleInsightClass(FabricModSharesBuiltinIdProblem::class);

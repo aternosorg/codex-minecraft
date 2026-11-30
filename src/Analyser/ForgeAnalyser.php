@@ -6,46 +6,46 @@ use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeJavaVersionInformati
 use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeVanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ClientOnlyModProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\FmlConfirmProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\LanguageProviderVersionProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\MixinApplyProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\MissingDatapackModProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModDependencyProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModDuplicateProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModExceptionProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModFatalProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModWrongMinecraftVersionProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\MultipleModulesExportProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\PTRLibDependencyProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\WorldMissingModProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\WorldModVersionProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\OutOfMemoryErrorProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\ModOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfirmProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderVersionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMissingDatapackModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDependencyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDuplicateProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModExceptionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModFatalProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongMinecraftVersionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMultipleModulesExportProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgePtrLibDependencyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldMissingModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldModVersionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaModOutOfMemoryErrorProblem;
 
 class ForgeAnalyser extends VanillaAnalyser
 {
     public function __construct()
     {
         parent::__construct();
-        $this->overridePossibleInsightClass(OutOfMemoryErrorProblem::class, ModOutOfMemoryErrorProblem::class);
+        $this->overridePossibleInsightClass(VanillaOutOfMemoryErrorProblem::class, VanillaModOutOfMemoryErrorProblem::class);
         $this->addPossibleInsightClass(ForgeVersionInformation::class);
         $this->overridePossibleInsightClass(VanillaVersionInformation::class, ForgeVanillaVersionInformation::class);
         $this->addPossibleInsightClass(ForgeJavaVersionInformation::class);
 
-        $this->addPossibleInsightClass(FmlConfirmProblem::class);
-        $this->addPossibleInsightClass(WorldMissingModProblem::class);
-        $this->addPossibleInsightClass(WorldModVersionProblem::class);
-        $this->addPossibleInsightClass(ModDependencyProblem::class);
-        $this->addPossibleInsightClass(ModDuplicateProblem::class);
-        $this->addPossibleInsightClass(ModFatalProblem::class);
-        $this->addPossibleInsightClass(ModExceptionProblem::class);
-        $this->addPossibleInsightClass(ModWrongMinecraftVersionProblem::class);
-        $this->addPossibleInsightClass(PTRLibDependencyProblem::class);
-        $this->addPossibleInsightClass(MultipleModulesExportProblem::class);
-        $this->addPossibleInsightClass(LanguageProviderVersionProblem::class);
-        $this->addPossibleInsightClass(MissingDatapackModProblem::class);
-        $this->addPossibleInsightClass(ClientOnlyModProblem::class);
-        $this->addPossibleInsightClass(MixinApplyProblem::class);
+        $this->addPossibleInsightClass(ForgeFmlConfirmProblem::class);
+        $this->addPossibleInsightClass(ForgeWorldMissingModProblem::class);
+        $this->addPossibleInsightClass(ForgeWorldModVersionProblem::class);
+        $this->addPossibleInsightClass(ForgeModDependencyProblem::class);
+        $this->addPossibleInsightClass(ForgeModDuplicateProblem::class);
+        $this->addPossibleInsightClass(ForgeModFatalProblem::class);
+        $this->addPossibleInsightClass(ForgeModExceptionProblem::class);
+        $this->addPossibleInsightClass(ForgeModWrongMinecraftVersionProblem::class);
+        $this->addPossibleInsightClass(ForgePtrLibDependencyProblem::class);
+        $this->addPossibleInsightClass(ForgeMultipleModulesExportProblem::class);
+        $this->addPossibleInsightClass(ForgeLanguageProviderVersionProblem::class);
+        $this->addPossibleInsightClass(ForgeMissingDatapackModProblem::class);
+        $this->addPossibleInsightClass(ForgeClientOnlyModProblem::class);
+        $this->addPossibleInsightClass(ForgeMixinApplyProblem::class);
     }
 }

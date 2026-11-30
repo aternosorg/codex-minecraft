@@ -15,7 +15,7 @@ Replace the old fully qualified class names with the new ones.
 | `Aternos\Codex\Minecraft\Analysis\Solution\Forge\ModInstallSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModInstallSolution` |
 | `Aternos\Codex\Minecraft\Analysis\Solution\Forge\ModRemoveSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModRemoveSolution` |
 | `Aternos\Codex\Minecraft\Analysis\Solution\Forge\ModSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModSolution` |
-| `Aternos\Codex\Minecraft\Analysis\Solution\UpdateJavaSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\General\UpdateJavaSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\UpdateJavaSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\General\JavaUpdateSolution` |
 | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\ModMemoryUsageSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModMemoryUsageSolution` |
 | `Aternos\Codex\Minecraft\Log\Minecraft\BungeeCord\Waterfall\WaterFallProxyLog` | `Aternos\Codex\Minecraft\Log\Waterfall\WaterfallProxyLog` |
 | `Aternos\Codex\Minecraft\Log\Minecraft\Vanilla\Bukkit\Folia\FoliaCrashReport` | `Aternos\Codex\Minecraft\Log\Folia\FoliaCrashReportLog` |
@@ -41,8 +41,8 @@ Replace the old fully qualified class names with the new ones.
 | `Aternos\Codex\Minecraft\Analysis\Problem\CrashReport\TickingBlockEntityProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaCrashReportTickingBlockEntityProblem` |
 | `Aternos\Codex\Minecraft\Analysis\Problem\CrashReport\TickingEntityProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaCrashReportTickingEntityProblem` |
 | `Aternos\Codex\Minecraft\Analysis\Solution\CrashReport\CrashReportSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportSolution` |
-| `Aternos\Codex\Minecraft\Analysis\Solution\CrashReport\RemoveBlockEntitySolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportRemoveBlockEntitySolution` |
-| `Aternos\Codex\Minecraft\Analysis\Solution\CrashReport\RemoveEntitySolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportRemoveEntitySolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\CrashReport\RemoveBlockEntitySolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportBlockEntityRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\CrashReport\RemoveEntitySolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportEntityRemoveSolution` |
 
 ## 7.0.0: log classes in one namespace per software
 
@@ -148,5 +148,144 @@ All namespaces are relative to `Aternos\Codex\Minecraft`. Full list of moved cla
 | `Aternos\Codex\Minecraft\Log\Minecraft\Vanilla\VanillaServerLog` | `Aternos\Codex\Minecraft\Log\Vanilla\VanillaServerLog` |
 | `Aternos\Codex\Minecraft\Log\Minecraft\Velocity\VelocityLog` | `Aternos\Codex\Minecraft\Log\Velocity\VelocityLog` |
 | `Aternos\Codex\Minecraft\Log\Minecraft\Velocity\VelocityProxyLog` | `Aternos\Codex\Minecraft\Log\Velocity\VelocityProxyLog` |
+
+</details>
+
+## 7.0.0: software prefix and word order in problems and solutions
+
+Every class in `Analysis\Problem\<Software>` and `Analysis\Solution\<Software>` now starts with the name of its software, like the classes that already had it.
+Names follow the order subject, then action (`EntityRemove`, `MotdChange`), and acronyms are written like words (`Ptr`, `Db`, `Motd`).
+The folders `Analysis\Problem\Bukkit\Plugin` and `Analysis\Solution\Bukkit\Plugin` were merged into `Bukkit`.
+Translation keys did not change.
+
+<details>
+<summary>Old → new class names</summary>
+
+| Old class | New class |
+|---|---|
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bedrock\BedrockDBStorageChainProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bedrock\BedrockDbStorageChainProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\AmbiguousPluginNameProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitAmbiguousPluginNameProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\ChunkLoadExceptionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitChunkLoadExceptionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\DefaultWorldProviderProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitDefaultWorldProviderProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\EnumCompatibilityModeProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitEnumCompatibilityModeProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\HelpYmlInvalidProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitHelpYmlInvalidProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\LegacyPluginConversionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitLegacyPluginConversionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\LegacyPluginProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitLegacyPluginProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\MapRendererProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitMapRendererProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PermissionsFileProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPermissionsFileProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginCommandExceptionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginCommandExceptionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginDependenciesProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginDependenciesProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginDependencyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginDependencyProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginDisablingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginDisablingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginEnablingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginEnablingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginFileProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginFileProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginLoadProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginLoadProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginOutOfMemoryErrorProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginOutOfMemoryErrorProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\PluginRuntimeProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginRuntimeProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\Plugin\AuthMeShutdownProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginAuthMeShutdownProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\Plugin\MultiverseLoadProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginMultiverseLoadProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\Plugin\PermissionsExConfigProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitPluginPermissionsExConfigProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\Plugin\SpecificPluginProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitSpecificPluginProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\UnsupportedApiVersionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitUnsupportedApiVersionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\UnsupportedClassVersionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitUnsupportedClassVersionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\WatchdogProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitWatchdogProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\WorldDuplicateProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Bukkit\BukkitWorldDuplicateProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricDuplicateModProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Fabric\FabricModDuplicateProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Folia\PluginRegionalTickingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Folia\FoliaPluginRegionalTickingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ClientOnlyModProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\FmlConfirmProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfirmProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\HybridOutOfMemoryErrorProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeHybridOutOfMemoryErrorProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\LanguageProviderVersionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderVersionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\MissingDatapackModProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMissingDatapackModProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\MixinApplyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModDependencyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDependencyProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModDuplicateProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDuplicateProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModExceptionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModExceptionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModFatalProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModFatalProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ModWrongMinecraftVersionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongMinecraftVersionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\MultipleModulesExportProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMultipleModulesExportProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\PTRLibDependencyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgePtrLibDependencyProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\UndefinedModDependencyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeUndefinedModDependencyProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\WorldMissingModProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldMissingModProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\WorldModVersionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldModVersionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\AmbiguousProvidedNameProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperAmbiguousProvidedNameProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\ApiVersionLowerThanAllowedProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperApiVersionLowerThanAllowedProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\CacheDirInvalidProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperCacheDirInvalidProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\CircularPluginDependencyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperCircularPluginDependencyProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\ConfigNotWritableProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperConfigNotWritableProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\ConfigurationParseProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperConfigurationParseProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\EventListenerMissingClassProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperEventListenerMissingClassProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\InvalidEnumValueProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperInvalidEnumValueProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\InvalidEventHandlerSignatureProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperInvalidEventHandlerSignatureProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\MainThreadCheckProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperMainThreadCheckProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\MisconfiguredUpdateDirectoryProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperMisconfiguredUpdateDirectoryProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\NewerConfigVersionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperNewerConfigVersionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginBootstrapperProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginBootstrapperProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginDataFolderProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginDataFolderProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginUpdateProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginUpdateProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PluginWithoutDescriptorProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperPluginWithoutDescriptorProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\RestrictedPluginNameProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperRestrictedPluginNameProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\ServerJarInPluginFolderProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperServerJarInPluginFolderProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\UnregisteredClassLoaderProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperUnregisteredClassLoaderProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\VelocitySecretMissingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperVelocitySecretMissingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\VersionDowngradeProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperVersionDowngradeProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Paper\WorldDefaultsMissingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Paper\PaperWorldDefaultsMissingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PluginDependencyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PocketminePluginDependencyProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PluginIncompatibleProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PocketminePluginIncompatibleProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PluginProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PocketminePluginProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PluginRuntimeProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PocketminePluginRuntimeProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\AquaticWorldOnOlderVersionProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaAquaticWorldOnOlderVersionProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\AuthServerProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaAuthServerProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\CodeOfConductFolderMissingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaCodeOfConductFolderMissingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\DatapackParsingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaDatapackParsingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\MalformedEncodingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaMalformedEncodingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\ModOutOfMemoryErrorProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaModOutOfMemoryErrorProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\OldPlayerDirectoryProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOldPlayerDirectoryProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\OutOfMemoryErrorProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\OverworldSettingsMissingProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOverworldSettingsMissingProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\ServerIconInvalidProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaServerIconInvalidProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\TickingBlockEntityProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaTickingBlockEntityProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\WorldDataCorruptedProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaWorldDataCorruptedProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\DisableAllowlistSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\BedrockAllowlistDisableSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\DisableWhitelistSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\BedrockWhitelistDisableSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\EnableAuthenticationSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\BedrockAuthenticationEnableSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PermissionRemoveSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPermissionRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginConfigureSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginConfigureSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginInstallDifferentVersionSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginInstallDifferentVersionSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginInstallSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginInstallSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginMemoryUsageSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginMemoryUsageSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginRemoveSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginWithClassInstallDifferentVersionSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginWithClassInstallDifferentVersionSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginWithClassRemoveSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginWithClassRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\PluginWithClassSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginWithClassSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\Plugin\AuthMeShutdownSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitPluginAuthMeShutdownSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\ServerInstallDifferentVersionSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitServerInstallDifferentVersionSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\WatchdogThreadDumpSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitWatchdogThreadDumpSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Folia\InstallNonRegionalTickingSoftwareSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Folia\FoliaNonRegionalTickingSoftwareInstallSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\General\UpdateJavaSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\General\JavaUpdateSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Paper\ChangeMinimumAllowedApiVersionSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperMinimumAllowedApiVersionChangeSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Paper\ConfigurationSyntaxFixSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperConfigurationSyntaxFixSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperCheckPermissionsSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperPermissionsCheckSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Paper\UseValidEnumValueSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperEnumValueFixSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Paper\VelocitySecretSetSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperVelocitySecretSetSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Paper\VersionDowngradeSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperVersionDowngradeSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Paper\WorldDefaultsRestoreSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Paper\PaperWorldDefaultsRestoreSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PluginInstallDifferentVersionSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PocketminePluginInstallDifferentVersionSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PluginInstallSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PocketminePluginInstallSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PluginRemoveSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PocketminePluginRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PluginSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Pocketmine\PocketminePluginSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\AquaticVersionInstallSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaAquaticVersionInstallSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\AuthServerSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaAuthServerSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\BlockRemoveSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaBlockRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\ChangeMOTDSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaMotdChangeSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\ChunkRemoveSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaChunkRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\GenerateNewWorldSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaWorldGenerateSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\IncreaseMemorySolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaMemoryIncreaseSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportRemoveBlockEntitySolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportBlockEntityRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportRemoveEntitySolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportEntityRemoveSolution` |
+| `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\WorldRepairSolution` | `Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaWorldRepairSolution` |
 
 </details>

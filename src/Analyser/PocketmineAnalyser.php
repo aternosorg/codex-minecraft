@@ -4,9 +4,9 @@ namespace Aternos\Codex\Minecraft\Analyser;
 
 use Aternos\Codex\Minecraft\Analysis\Information\Pocketmine\PocketmineBedrockVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Information\Pocketmine\PocketmineVersionInformation;
-use Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PluginDependencyProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PluginIncompatibleProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PluginRuntimeProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PocketminePluginDependencyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PocketminePluginIncompatibleProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Pocketmine\PocketminePluginRuntimeProblem;
 
 class PocketmineAnalyser extends MinecraftAnalyser
 {
@@ -15,8 +15,8 @@ class PocketmineAnalyser extends MinecraftAnalyser
         $this->addPossibleInsightClass(PocketmineBedrockVersionInformation::class);
         $this->addPossibleInsightClass(PocketmineVersionInformation::class);
 
-        $this->addPossibleInsightClass(PluginIncompatibleProblem::class);
-        $this->addPossibleInsightClass(PluginDependencyProblem::class);
-        $this->addPossibleInsightClass(PluginRuntimeProblem::class);
+        $this->addPossibleInsightClass(PocketminePluginIncompatibleProblem::class);
+        $this->addPossibleInsightClass(PocketminePluginDependencyProblem::class);
+        $this->addPossibleInsightClass(PocketminePluginRuntimeProblem::class);
     }
 }

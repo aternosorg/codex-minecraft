@@ -2,7 +2,7 @@
 
 namespace Aternos\Codex\Minecraft\Analysis\Problem\Vanilla;
 
-use Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportRemoveBlockEntitySolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportBlockEntityRemoveSolution;
 
 class VanillaCrashReportTickingBlockEntityProblem extends VanillaCrashReportTickingEntityProblem
 {
@@ -19,10 +19,10 @@ class VanillaCrashReportTickingBlockEntityProblem extends VanillaCrashReportTick
     }
 
     /**
-     * @return VanillaCrashReportRemoveBlockEntitySolution
+     * @return VanillaCrashReportBlockEntityRemoveSolution
      */
-    protected function createSolution(): VanillaCrashReportRemoveBlockEntitySolution
+    protected function createSolution(): VanillaCrashReportBlockEntityRemoveSolution
     {
-        return new VanillaCrashReportRemoveBlockEntitySolution();
+        return new VanillaCrashReportBlockEntityRemoveSolution();
     }
 }

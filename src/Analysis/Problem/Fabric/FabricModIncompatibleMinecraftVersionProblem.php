@@ -4,7 +4,7 @@ namespace Aternos\Codex\Minecraft\Analysis\Problem\Fabric;
 
 use Aternos\Codex\Analysis\InsightInterface;
 use Aternos\Codex\Minecraft\Analysis\Information\Fabric\FabricVanillaVersionInformation;
-use Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\ServerInstallDifferentVersionSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitServerInstallDifferentVersionSolution;
 use Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModInstallDifferentVersionSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
 
@@ -121,7 +121,7 @@ class FabricModIncompatibleMinecraftVersionProblem extends FabricModProblem
         }
 
         if ($version !== null) {
-            $this->addSolution(new ServerInstallDifferentVersionSolution($version));
+            $this->addSolution(new BukkitServerInstallDifferentVersionSolution($version));
         }
         $this->addSolution(new ModInstallDifferentVersionSolution($this->getModName()));
     }

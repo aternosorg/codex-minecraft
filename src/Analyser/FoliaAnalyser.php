@@ -2,13 +2,13 @@
 
 namespace Aternos\Codex\Minecraft\Analyser;
 
-use Aternos\Codex\Minecraft\Analysis\Problem\Folia\PluginRegionalTickingProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Folia\FoliaPluginRegionalTickingProblem;
 
 class FoliaAnalyser extends PaperAnalyser
 {
     public function __construct()
     {
         parent::__construct();
-        $this->addPossibleInsightClass(PluginRegionalTickingProblem::class);
+        $this->addPossibleInsightClass(FoliaPluginRegionalTickingProblem::class);
     }
 }

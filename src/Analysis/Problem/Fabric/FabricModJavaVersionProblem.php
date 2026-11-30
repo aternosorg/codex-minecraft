@@ -3,7 +3,7 @@
 namespace Aternos\Codex\Minecraft\Analysis\Problem\Fabric;
 
 use Aternos\Codex\Analysis\InsightInterface;
-use Aternos\Codex\Minecraft\Analysis\Solution\General\UpdateJavaSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\General\JavaUpdateSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
 
 /**
@@ -74,7 +74,7 @@ class FabricModJavaVersionProblem extends FabricModProblem
     {
         $this->setModName($matches["mod"]);
         $this->setJavaVersion($matches["version"]);
-        $this->addSolution(new UpdateJavaSolution($this->getJavaVersion()));
+        $this->addSolution(new JavaUpdateSolution($this->getJavaVersion()));
     }
 
     /**

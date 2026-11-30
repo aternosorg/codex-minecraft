@@ -1,0 +1,58 @@
+<?php
+
+namespace Aternos\Codex\Minecraft\Analysis\Problem\Bukkit;
+
+use Aternos\Codex\Minecraft\Analysis\Solution\Bukkit\BukkitServerInstallDifferentVersionSolution;
+use Aternos\Codex\Minecraft\Translator\Translator;
+
+class BukkitUnsupportedApiVersionProblem extends BukkitPluginFileProblem
+{
+    protected string $apiVersion;
+
+    /**
+     * @return string
+     */
+    public function getApiVersion(): string
+    {
+        return $this->apiVersion;
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function getMessage(): string
+    {
+        return Translator::getInstance()->getTranslation("plugin-api-version-problem", [
+            "plugin-name" => $this->getPluginName(),
+            "software-version" => $this->getApiVersion()
+        ]);
+
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function setMatches(array $matches, mixed $patternKey): void
+    {
+        parent::setMatches($matches, $patternKey);
+
+        $this->apiVersion = $matches[3];
+        $this->addSolution(new BukkitServerInstallDifferentVersionSolution($this->getApiVersion()));
+    }
+
+
+    /**
+     * @inheritDoc
+     */
+    public static function getPatterns(): array
+    {
+        return [
+            // < 1.20
+            '/Could not load \'plugins[\/\\\\]([^\']+\.jar)\' in (?:folder )?\'([^\']+)\''
+            . '\norg\.bukkit\.plugin\.InvalidPluginException: Unsupported API version ([0-9]+\.[0-9]+)/',
+            // >= 1.20
+            '/Could not load plugin \'([^\']+\.jar)\' in folder \'([^\']+)\''
+            . '\norg\.bukkit\.plugin\.InvalidPluginException: Unsupported API version ([0-9]+\.[0-9]+)/',
+        ];
+    }
+}

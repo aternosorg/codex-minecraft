@@ -1,0 +1,51 @@
+<?php
+
+namespace Aternos\Codex\Minecraft\Analysis\Problem\Forge;
+
+use Aternos\Codex\Minecraft\Analysis\Solution\Forge\ForgeInstallDifferentVersionSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModRemoveSolution;
+use Aternos\Codex\Minecraft\Translator\Translator;
+
+class ForgeModWrongMinecraftVersionProblem extends ForgeModProblem
+{
+    protected string $minecraftVersion;
+
+    /**
+     * @return string
+     */
+    public function getMinecraftVersion(): string
+    {
+        return $this->minecraftVersion;
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function getMessage(): string
+    {
+        return Translator::getInstance()->getTranslation("mod-wrong-minecraft-version-problem", [
+            "mod-name" => $this->getModName(),
+            "minecraft-version" => $this->getMinecraftVersion()
+        ]);
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public static function getPatterns(): array
+    {
+        return ['/The mod (\S+) does not wish to run in Minecraft version Minecraft ([0-9.]+)\. You will have to remove it to play\./'];
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function setMatches(array $matches, mixed $patternKey): void
+    {
+        $this->modName = $matches[1];
+        $this->minecraftVersion = $matches[2];
+
+        $this->addSolution(new ModRemoveSolution($this->getModName()));
+        $this->addSolution(new ForgeInstallDifferentVersionSolution());
+    }
+}

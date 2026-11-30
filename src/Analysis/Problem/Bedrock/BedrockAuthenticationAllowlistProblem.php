@@ -2,8 +2,8 @@
 
 namespace Aternos\Codex\Minecraft\Analysis\Problem\Bedrock;
 
-use Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\DisableAllowlistSolution;
-use Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\EnableAuthenticationSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\BedrockAllowlistDisableSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Bedrock\BedrockAuthenticationEnableSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
 
 class BedrockAuthenticationAllowlistProblem extends BedrockProblem
@@ -29,7 +29,7 @@ class BedrockAuthenticationAllowlistProblem extends BedrockProblem
      */
     public function setMatches(array $matches, mixed $patternKey): void
     {
-        $this->addSolution(new EnableAuthenticationSolution());
-        $this->addSolution(new DisableAllowlistSolution());
+        $this->addSolution(new BedrockAuthenticationEnableSolution());
+        $this->addSolution(new BedrockAllowlistDisableSolution());
     }
 }
