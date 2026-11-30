@@ -1,0 +1,15 @@
+name: Lektor
+
+on:
+  push:
+    paths:
+      - 'lang/**'
+
+jobs:
+  lektor:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - run: >-
+          curl -fsS -X POST -H "Authorization: Bearer ${{ secrets.LEKTOR_TOKEN }}" -H 'content-type: application/json'
+          -d '{"project":"codex-minecraft","ref":"${{ github.sha }}"}' https://lektor-api.aternos.services/runs
