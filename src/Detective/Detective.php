@@ -5,7 +5,7 @@ namespace Aternos\Codex\Minecraft\Detective;
 use Aternos\Codex\Minecraft\Log\Bedrock\BedrockContentLog;
 use Aternos\Codex\Minecraft\Log\Bedrock\BedrockServerLog;
 use Aternos\Codex\Minecraft\Log\BungeeCord\BungeeCordProxyLog;
-use Aternos\Codex\Minecraft\Log\Waterfall\WaterFallProxyLog;
+use Aternos\Codex\Minecraft\Log\Waterfall\WaterfallProxyLog;
 use Aternos\Codex\Minecraft\Log\CustomSkinLoader\CustomSkinLoaderClientLog;
 use Aternos\Codex\Minecraft\Log\Geyser\GeyserProxyLog;
 use Aternos\Codex\Minecraft\Log\MinecraftLauncher\MinecraftLauncherClientLog;
@@ -14,7 +14,7 @@ use Aternos\Codex\Minecraft\Log\Pocketmine\PocketmineServerLog;
 use Aternos\Codex\Minecraft\Log\PrismLauncher\PrismLauncherClientLog;
 use Aternos\Codex\Minecraft\Log\CraftBukkit\CraftBukkitServerLog;
 use Aternos\Codex\Minecraft\Log\CraftBukkit\OldCraftBukkitServerLog;
-use Aternos\Codex\Minecraft\Log\Folia\FoliaCrashReport;
+use Aternos\Codex\Minecraft\Log\Folia\FoliaCrashReportLog;
 use Aternos\Codex\Minecraft\Log\Folia\FoliaServerLog;
 use Aternos\Codex\Minecraft\Log\Glowstone\GlowstoneServerLog;
 use Aternos\Codex\Minecraft\Log\Paper\PaperCrashReportLog;
@@ -77,7 +77,7 @@ class Detective extends \Aternos\Codex\Detective\Detective
         BedrockContentLog::class,
         FabricServerLog::class,
         BungeeCordProxyLog::class,
-        WaterFallProxyLog::class,
+        WaterfallProxyLog::class,
         VelocityProxyLog::class,
         GeyserProxyLog::class,
         GlowstoneServerLog::class,
@@ -86,7 +86,7 @@ class Detective extends \Aternos\Codex\Detective\Detective
         SpigotCrashReportLog::class,
         PaperCrashReportLog::class,
         PurpurCrashReportLog::class,
-        FoliaCrashReport::class,
+        FoliaCrashReportLog::class,
         FabricCrashReportLog::class,
         QuiltCrashReportLog::class,
         NeoForgeCrashReportLog::class,
