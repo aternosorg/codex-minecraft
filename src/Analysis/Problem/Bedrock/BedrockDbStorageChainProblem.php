@@ -1,0 +1,33 @@
+<?php
+
+namespace Aternos\Codex\Minecraft\Analysis\Problem\Bedrock;
+
+use Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaWorldGenerateSolution;
+use Aternos\Codex\Minecraft\Translator\Translator;
+
+class BedrockDbStorageChainProblem extends BedrockProblem
+{
+    /**
+     * @inheritDoc
+     */
+    public function getMessage(): string
+    {
+        return Translator::getInstance()->getTranslation("bedrock-dbstorage-chain-problem");
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public static function getPatterns(): array
+    {
+        return ['/ERROR\] DBStorage chain is invalid\. Possibly encryption-related, or bad DBStorageConfig passed\. Reason: Unable to decipher\/decrypt LevelDB\./'];
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function setMatches(array $matches, mixed $patternKey): void
+    {
+        $this->addSolution(new VanillaWorldGenerateSolution());
+    }
+}

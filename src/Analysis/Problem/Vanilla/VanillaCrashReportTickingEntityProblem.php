@@ -4,7 +4,7 @@ namespace Aternos\Codex\Minecraft\Analysis\Problem\Vanilla;
 
 use Aternos\Codex\Analysis\AnalysisInterface;
 use Aternos\Codex\Analysis\InsightInterface;
-use Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportRemoveEntitySolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Vanilla\VanillaCrashReportEntityRemoveSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
 
 class VanillaCrashReportTickingEntityProblem extends VanillaCrashReportProblem
@@ -24,7 +24,7 @@ class VanillaCrashReportTickingEntityProblem extends VanillaCrashReportProblem
     protected ?string $levelName = null;
 
     /**
-     * @var VanillaCrashReportRemoveEntitySolution[]
+     * @var VanillaCrashReportEntityRemoveSolution[]
      */
     protected array $solutions = [];
 
@@ -91,11 +91,11 @@ class VanillaCrashReportTickingEntityProblem extends VanillaCrashReportProblem
     }
 
     /**
-     * @return VanillaCrashReportRemoveEntitySolution
+     * @return VanillaCrashReportEntityRemoveSolution
      */
-    protected function createSolution(): VanillaCrashReportRemoveEntitySolution
+    protected function createSolution(): VanillaCrashReportEntityRemoveSolution
     {
-        return new VanillaCrashReportRemoveEntitySolution();
+        return new VanillaCrashReportEntityRemoveSolution();
     }
 
     /**

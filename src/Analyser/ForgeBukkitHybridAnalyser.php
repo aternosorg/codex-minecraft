@@ -2,8 +2,8 @@
 
 namespace Aternos\Codex\Minecraft\Analyser;
 
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\HybridOutOfMemoryErrorProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\ModOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeHybridOutOfMemoryErrorProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaModOutOfMemoryErrorProblem;
 
 abstract class ForgeBukkitHybridAnalyser extends ForgeAnalyser
 {
@@ -14,6 +14,6 @@ abstract class ForgeBukkitHybridAnalyser extends ForgeAnalyser
         foreach (BukkitAnalyser::getInsightClasses() as $insightClass) {
             $this->addPossibleInsightClass($insightClass);
         }
-        $this->overridePossibleInsightClass(ModOutOfMemoryErrorProblem::class, HybridOutOfMemoryErrorProblem::class);
+        $this->overridePossibleInsightClass(VanillaModOutOfMemoryErrorProblem::class, ForgeHybridOutOfMemoryErrorProblem::class);
     }
 }
