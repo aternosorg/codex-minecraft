@@ -38,8 +38,7 @@ class ForgeWorldUnidentifiedMappingsProblem extends ForgeProblem
         }
 
         $modList = "'" . implode("', '", $this->getModNames()) . "'";
-        $key = count($this->getModNames()) === 1 ? "world-unidentified-mappings-mod-problem" : "world-unidentified-mappings-mod-problem-plural";
-        return $translator->getTranslation($key, ["mod-list" => $modList]);
+        return $translator->getTranslation("world-unidentified-mappings-mod-problem", ["mod-list" => $modList]);
     }
 
     /**

@@ -164,7 +164,7 @@
     "analysis": {
         "problems": [
             {
-                "message": "The world contains blocks, items or other entries of the mod 'examplemod', which is missing. Forge removes them from the world.",
+                "message": "The world contains blocks, items or other entries of missing mods: 'examplemod'. Forge removes them from the world.",
                 "counter": 2,
                 "entry": {
                     "level": 3,
