@@ -28,6 +28,12 @@ class ForgeModDependencyProblem extends ForgeModProblem
     }
 
     /**
+     * Matches mods that require another mod, e.g. on newer Forge versions:
+     * net.minecraftforge.fml.ModLoadingException: Mod §etesta§r requires §6testb§r §o1.0 or above§r
+     *
+     * Requirements on Minecraft and Forge are skipped, because they are not mods the user could install.
+     * They are handled by ForgeModWrongMinecraftVersionProblem and ForgeModWrongForgeVersionProblem.
+     *
      * @inheritDoc
      */
     public static function getPatterns(): array
@@ -35,10 +41,10 @@ class ForgeModDependencyProblem extends ForgeModProblem
         return [
             'requires-mods' => '/The mod \S+ \(([^\)]+)\) requires mods \[([^\]]+)\] to be available/',
             'missing-mods-exception' => '/net\.minecraftforge\.fml\.common\.MissingModsException: Mod \S+ \((.+)\) requires (.+)/',
-            'mod-loading-exception' => '/net\.minecraftforge\.fml\.ModLoadingException: Mod §.([^§]+)§. requires §.([^§]+)§. §.([^ §]+)[^§]*§./',
+            'mod-loading-exception' => '/net\.minecraftforge\.fml\.ModLoadingException: Mod §.([^§]+)§. requires §.(?!(?:minecraft|forge)§)([^§]+)§. §.([^ §]+)[^§]*§./',
             // every requirement in the list of loading errors is on its own line, with or without indentation
             // (a pattern that starts at the header of the list has to skip all lines in between and exhausts the JIT stack)
-            'loading-failed-exception' => '/^\h*Mod §.([^§]+)§. requires §.([^§]+)§. §.([^ §]+)[^§]*§./m'
+            'loading-failed-exception' => '/^\h*Mod §.([^§]+)§. requires §.(?!(?:minecraft|forge)§)([^§]+)§. §.([^ §]+)[^§]*§./m'
         ];
     }
 

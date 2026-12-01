@@ -1709,7 +1709,7 @@
                 ]
             },
             {
-                "message": "The mod 'uteamcore' is missing the required mod 'forge'.",
+                "message": "The mod 'uteamcore' requires Forge 28.2.0 or above, but Forge 28.1.117 is installed.",
                 "counter": 1,
                 "entry": {
                     "level": 3,
@@ -1768,12 +1768,15 @@
                 },
                 "solutions": [
                     {
-                        "message": "Install the mod 'forge' with version 28.2.0."
+                        "message": "Install a different Forge version."
+                    },
+                    {
+                        "message": "Install a different version of the mod 'uteamcore'."
                     }
                 ]
             },
             {
-                "message": "The mod 'car' is missing the required mod 'minecraft'.",
+                "message": "The mod 'car' is not compatible with the Minecraft version 1.15.2.",
                 "counter": 2,
                 "entry": {
                     "level": 2,
@@ -1884,7 +1887,10 @@
                 },
                 "solutions": [
                     {
-                        "message": "Install the mod 'minecraft' with version 1.15.1."
+                        "message": "Remove the mod 'car'."
+                    },
+                    {
+                        "message": "Install a different Forge version."
                     }
                 ]
             }

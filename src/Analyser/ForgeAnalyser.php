@@ -15,6 +15,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDependencyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDuplicateProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModExceptionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModFatalProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongForgeVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongMinecraftVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMultipleModulesExportProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgePtrLibDependencyProblem;
@@ -43,6 +44,7 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeModFatalProblem::class);
         $this->addPossibleInsightClass(ForgeModExceptionProblem::class);
         $this->addPossibleInsightClass(ForgeModWrongMinecraftVersionProblem::class);
+        $this->addPossibleInsightClass(ForgeModWrongForgeVersionProblem::class);
         $this->addPossibleInsightClass(ForgePtrLibDependencyProblem::class);
         $this->addPossibleInsightClass(ForgeMultipleModulesExportProblem::class);
         $this->addPossibleInsightClass(ForgeLanguageProviderVersionProblem::class);
