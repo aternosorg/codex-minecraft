@@ -9,6 +9,15 @@ use Aternos\Codex\Minecraft\Translator\Translator;
 class ForgeModDependencyProblem extends ForgeModProblem
 {
     /**
+     * The line below a requirement that tells which version of the required mod is installed:
+     * §7Currently, §6testb§r§7 is §o1.0.0
+     *
+     * A mod that is not installed has "§nnot installed" instead of the version.
+     * A requirement that has this line is a wrong version, see ForgeModDependencyVersionProblem.
+     */
+    public const string INSTALLED_VERSION_LINE = '\n§7Currently, §.[^§\n]+§.§7 is §.(?!§n)';
+
+    /**
      * @var string[]
      */
     protected array $dependencyMods = [];
@@ -33,6 +42,7 @@ class ForgeModDependencyProblem extends ForgeModProblem
      *
      * Requirements on Minecraft and Forge are skipped, because they are not mods the user could install.
      * They are handled by ForgeModWrongMinecraftVersionProblem and ForgeModWrongForgeVersionProblem.
+     * Requirements of a mod that is installed in another version are handled by ForgeModDependencyVersionProblem.
      *
      * @inheritDoc
      */
@@ -41,10 +51,10 @@ class ForgeModDependencyProblem extends ForgeModProblem
         return [
             'requires-mods' => '/The mod \S+ \(([^\)]+)\) requires mods \[([^\]]+)\] to be available/',
             'missing-mods-exception' => '/net\.minecraftforge\.fml\.common\.MissingModsException: Mod \S+ \((.+)\) requires (.+)/',
-            'mod-loading-exception' => '/net\.minecraftforge\.fml\.ModLoadingException: Mod §.([^§]+)§. requires §.(?!(?:minecraft|forge)§)([^§]+)§. §.([^ §]+)[^§]*§./',
+            'mod-loading-exception' => '/net\.minecraftforge\.fml\.ModLoadingException: Mod §.([^§]+)§. requires §.(?!(?:minecraft|forge)§)([^§]+)§. §.([^ §]+)[^§]*§.(?!' . static::INSTALLED_VERSION_LINE . ')/',
             // every requirement in the list of loading errors is on its own line, with or without indentation
             // (a pattern that starts at the header of the list has to skip all lines in between and exhausts the JIT stack)
-            'loading-failed-exception' => '/^\h*Mod §.([^§]+)§. requires §.(?!(?:minecraft|forge)§)([^§]+)§. §.([^ §]+)[^§]*§./m'
+            'loading-failed-exception' => '/^\h*Mod §.([^§]+)§. requires §.(?!(?:minecraft|forge)§)([^§]+)§. §.([^ §]+)[^§]*§.(?!' . static::INSTALLED_VERSION_LINE . ')/m'
         ];
     }
 
