@@ -24,6 +24,16 @@ abstract class ForgeLog extends VanillaLog
     public const string MAIN_INFO_PREFIX = '^\[[^\]]+\] \[main(?:\/INFO\](?: \[[^\]]+\])?|\] \[[^\]]+\/INFO\]): ';
 
     /**
+     * Matches the Java version in the start line of ModLauncher, which is used by Forge since 1.13 and by NeoForge.
+     * The version of ModLauncher is optional and can contain "-" and "+", the part "by <vendor>" is missing in old versions:
+     *   [12:00:00] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 8.1.3+8.1.3+main-8.1.x.c94d18ec starting: java version 1.8.0_514 by Temurin
+     *   [12:00:00] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher starting: java version 1.8.0_514
+     * The Java version is captured in the named group "version".
+     * It must be followed by a space or the end of the entry, so versions with removed digits like "21.**.**" are not matched.
+     */
+    public const string MODLAUNCHER_JAVA_VERSION = 'ModLauncher(?: \S+)? starting: java version (?<version>[0-9._]+)(?=\s|$)';
+
+    /**
      * Matches the start of an entry, the optional bracket without a slash is the thread written by the Modrinth App:
      *   [12:00:00] [main/INFO] [cpw.mods.modlauncher.Launcher/]:
      *   [18:43:19] [main] [cpw.mods.modlauncher.Launcher/INFO]:

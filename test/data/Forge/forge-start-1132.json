@@ -802,6 +802,23 @@
         "problems": [],
         "information": [
             {
+                "message": "Java version: 1.8.0_144",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[26Feb2019 11:28:05.065] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[26Feb2019 11:28:05.065] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher starting: java version 1.8.0_144"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_144"
+            },
+            {
                 "message": "Minecraft version: 1.13.2",
                 "counter": 4,
                 "entry": {

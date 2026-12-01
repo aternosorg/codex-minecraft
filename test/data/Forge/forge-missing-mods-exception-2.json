@@ -3971,6 +3971,23 @@
                 "value": "1.12.2"
             },
             {
+                "message": "Java version: 1.8.0_392",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[16:53:46] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 6,
+                            "content": "[16:53:46] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_392, running on Linux:amd64:5.15.0-78-generic, installed at \/opt\/java\/openjdk\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_392"
+            },
+            {
                 "message": "Forge version: 14.23.5.2860",
                 "counter": 1,
                 "entry": {

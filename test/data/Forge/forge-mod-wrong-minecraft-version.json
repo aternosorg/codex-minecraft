@@ -5661,6 +5661,23 @@
                 "value": "1.10.2"
             },
             {
+                "message": "Java version: 1.8.0_202",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:41:25] [main\/INFO] [FML\/]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:41:25] [main\/INFO] [FML\/]: Java is Java HotSpot(TM) 64-Bit Server VM, version 1.8.0_202, running on Linux:amd64:4.4.0-141-generic, installed at \/aternos\/bin\/jdk1.8.0_202\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_202"
+            },
+            {
                 "message": "Forge version: 12.18.3.2511",
                 "counter": 1,
                 "entry": {
