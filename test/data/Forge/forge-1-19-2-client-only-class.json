@@ -1,0 +1,1024 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.19.2",
+    "title": "Forge 1.19.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:47:53,305 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 43.5.2, --fml.mcVersion, 1.19.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220805.130853, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.8+10.0.8+main.0ef7e830 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:53] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:47:53] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:\/server\/libraries\/org\/spongepowered\/mixin\/0.8.5\/mixin-0.8.5.jar%2364!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/fmlcore\/1.19.2-43.5.2\/fmlcore-1.19.2-43.5.2.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/javafmllanguage\/1.19.2-43.5.2\/javafmllanguage-1.19.2-43.5.2.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/lowcodelanguage\/1.19.2-43.5.2\/lowcodelanguage-1.19.2-43.5.2.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:47:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/mclanguage\/1.19.2-43.5.2\/mclanguage-1.19.2-43.5.2.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:53] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:47:53] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:54] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:47:54] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:55] [main\/INFO] [minecraft\/DataFixers]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:47:55] [main\/INFO] [minecraft\/DataFixers]: Building unoptimized datafixer"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:47:56] [modloading-worker-0\/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner\/DISTXFORM]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:47:56] [modloading-worker-0\/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner\/DISTXFORM]: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:47:56] [modloading-worker-0\/ERROR] [ne.mi.fm.ja.FMLModContainer\/LOADING]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[13:47:56] [modloading-worker-0\/ERROR] [ne.mi.fm.ja.FMLModContainer\/LOADING]: Failed to create mod instance. ModID: testa, class testmod.testa.Main"
+                },
+                {
+                    "number": 16,
+                    "content": "java.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:56] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[13:47:56] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]: Forge mod loading, version 43.5.2, for MC 1.19.2 with MCP 20220805.130853"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:47:56] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[13:47:56] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]: MinecraftForge v43.5.2 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:47:56] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[13:47:56] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]: Failed to complete lifecycle event CONSTRUCT, 1 errors found"
+                },
+                {
+                    "number": 20,
+                    "content": "Negative index in crash report handler (16\/18)"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:47:57] [main\/FATAL] [ne.mi.co.ForgeMod\/]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[13:47:57] [main\/FATAL] [ne.mi.co.ForgeMod\/]: Preparing crash report with UUID 2e470196-ee58-4b67-8475-64d7670fd2d6"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:47:57] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[13:47:57] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]: Crash report saved to .\/crash-reports\/crash-2026-12-01_13.47.57-fml.txt"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:47:57] [main\/FATAL] [ne.mi.co.ForgeMod\/]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[13:47:57] [main\/FATAL] [ne.mi.co.ForgeMod\/]: Preparing crash report with UUID ffbec0f3-b648-479c-b65b-94db0e40b61e"
+                },
+                {
+                    "number": 24,
+                    "content": "---- Minecraft Crash Report ----"
+                },
+                {
+                    "number": 25,
+                    "content": "\/\/ Uh... Did I do that?"
+                },
+                {
+                    "number": 26,
+                    "content": ""
+                },
+                {
+                    "number": 27,
+                    "content": "Time: 2026-12-01 13:47:57"
+                },
+                {
+                    "number": 28,
+                    "content": "Description: Mod loading error has occurred"
+                },
+                {
+                    "number": 29,
+                    "content": ""
+                },
+                {
+                    "number": 30,
+                    "content": "java.lang.Exception: Mod Loading has failed"
+                },
+                {
+                    "number": 31,
+                    "content": ""
+                },
+                {
+                    "number": 32,
+                    "content": ""
+                },
+                {
+                    "number": 33,
+                    "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                },
+                {
+                    "number": 34,
+                    "content": "---------------------------------------------------------------------------------------"
+                },
+                {
+                    "number": 35,
+                    "content": ""
+                },
+                {
+                    "number": 36,
+                    "content": "-- Head --"
+                },
+                {
+                    "number": 37,
+                    "content": "Thread: main"
+                },
+                {
+                    "number": 38,
+                    "content": "Suspected Mods: NONE"
+                },
+                {
+                    "number": 39,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 40,
+                    "content": "-- MOD testa --"
+                },
+                {
+                    "number": 41,
+                    "content": "Details:"
+                },
+                {
+                    "number": 42,
+                    "content": "\tMod File: \/server\/mods\/testa.jar"
+                },
+                {
+                    "number": 43,
+                    "content": "\tFailure message: Test TESTA (testa) has failed to load correctly"
+                },
+                {
+                    "number": 44,
+                    "content": "\t\tjava.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                },
+                {
+                    "number": 45,
+                    "content": "\tMod Version: 1.0.0"
+                },
+                {
+                    "number": 46,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 47,
+                    "content": "\tException message: java.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                },
+                {
+                    "number": 48,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 49,
+                    "content": ""
+                },
+                {
+                    "number": 50,
+                    "content": ""
+                },
+                {
+                    "number": 51,
+                    "content": "-- System Details --"
+                },
+                {
+                    "number": 52,
+                    "content": "Details:"
+                },
+                {
+                    "number": 53,
+                    "content": "\tMinecraft Version: 1.19.2"
+                },
+                {
+                    "number": 54,
+                    "content": "\tMinecraft Version ID: 1.19.2"
+                },
+                {
+                    "number": 55,
+                    "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                },
+                {
+                    "number": 56,
+                    "content": "\tJava Version: 17.0.21.1, Homebrew"
+                },
+                {
+                    "number": 57,
+                    "content": "\tJava VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew"
+                },
+                {
+                    "number": 58,
+                    "content": "\tMemory: 219506288 bytes (209 MiB) \/ 444596224 bytes (424 MiB) up to 1073741824 bytes (1024 MiB)"
+                },
+                {
+                    "number": 59,
+                    "content": "\tCPUs: 18"
+                },
+                {
+                    "number": 60,
+                    "content": "\tProcessor Vendor: Apple Inc."
+                },
+                {
+                    "number": 61,
+                    "content": "\tProcessor Name: Apple M5 Pro"
+                },
+                {
+                    "number": 62,
+                    "content": "\tIdentifier: Apple Inc. Family 0xf76c5b1a Model 0 Stepping 0"
+                },
+                {
+                    "number": 63,
+                    "content": "\tMicroarchitecture: unknown"
+                },
+                {
+                    "number": 64,
+                    "content": "\tFrequency (GHz): 24.00"
+                },
+                {
+                    "number": 65,
+                    "content": "\tNumber of physical packages: 1"
+                },
+                {
+                    "number": 66,
+                    "content": "\tNumber of physical CPUs: 18"
+                },
+                {
+                    "number": 67,
+                    "content": "\tNumber of logical CPUs: 18"
+                },
+                {
+                    "number": 68,
+                    "content": "\tGraphics card #0 name: Apple M5 Pro"
+                },
+                {
+                    "number": 69,
+                    "content": "\tGraphics card #0 vendor: Apple (0x106b)"
+                },
+                {
+                    "number": 70,
+                    "content": "\tGraphics card #0 VRAM (MB): 0.00"
+                },
+                {
+                    "number": 71,
+                    "content": "\tGraphics card #0 deviceId: unknown"
+                },
+                {
+                    "number": 72,
+                    "content": "\tGraphics card #0 versionInfo: unknown"
+                },
+                {
+                    "number": 73,
+                    "content": "\tMemory slot #0 capacity (MB): 0.00"
+                },
+                {
+                    "number": 74,
+                    "content": "\tMemory slot #0 clockSpeed (GHz): 0.00"
+                },
+                {
+                    "number": 75,
+                    "content": "\tMemory slot #0 type: unknown"
+                },
+                {
+                    "number": 76,
+                    "content": "\tVirtual memory max (MB): 33792.00"
+                },
+                {
+                    "number": 77,
+                    "content": "\tVirtual memory used (MB): 27143.73"
+                },
+                {
+                    "number": 78,
+                    "content": "\tSwap memory total (MB): 9216.00"
+                },
+                {
+                    "number": 79,
+                    "content": "\tSwap memory used (MB): 8448.56"
+                },
+                {
+                    "number": 80,
+                    "content": "\tJVM Flags: 1 total; -Xmx1G"
+                },
+                {
+                    "number": 81,
+                    "content": "\tModLauncher: 10.0.8+10.0.8+main.0ef7e830"
+                },
+                {
+                    "number": 82,
+                    "content": "\tModLauncher launch target: forgeserver"
+                },
+                {
+                    "number": 83,
+                    "content": "\tModLauncher naming: srg"
+                },
+                {
+                    "number": 84,
+                    "content": "\tModLauncher services: "
+                },
+                {
+                    "number": 85,
+                    "content": "\t\tmixin-0.8.5.jar mixin PLUGINSERVICE "
+                },
+                {
+                    "number": 86,
+                    "content": "\t\teventbus-6.0.3.jar eventbus PLUGINSERVICE "
+                },
+                {
+                    "number": 87,
+                    "content": "\t\tfmlloader-1.19.2-43.5.2.jar slf4jfixer PLUGINSERVICE "
+                },
+                {
+                    "number": 88,
+                    "content": "\t\tfmlloader-1.19.2-43.5.2.jar object_holder_definalize PLUGINSERVICE "
+                },
+                {
+                    "number": 89,
+                    "content": "\t\tfmlloader-1.19.2-43.5.2.jar runtime_enum_extender PLUGINSERVICE "
+                },
+                {
+                    "number": 90,
+                    "content": "\t\tfmlloader-1.19.2-43.5.2.jar capability_token_subclass PLUGINSERVICE "
+                },
+                {
+                    "number": 91,
+                    "content": "\t\taccesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE "
+                },
+                {
+                    "number": 92,
+                    "content": "\t\tfmlloader-1.19.2-43.5.2.jar runtimedistcleaner PLUGINSERVICE "
+                },
+                {
+                    "number": 93,
+                    "content": "\t\tmodlauncher-10.0.8.jar mixin TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 94,
+                    "content": "\t\tmodlauncher-10.0.8.jar fml TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 95,
+                    "content": "\tFML Language Providers: "
+                },
+                {
+                    "number": 96,
+                    "content": "\t\tminecraft@1.0"
+                },
+                {
+                    "number": 97,
+                    "content": "\t\tlowcodefml@null"
+                },
+                {
+                    "number": 98,
+                    "content": "\t\tjavafml@null"
+                },
+                {
+                    "number": 99,
+                    "content": "\tMod List: "
+                },
+                {
+                    "number": 100,
+                    "content": "\t\tserver-1.19.2-20220805.130853-srg.jar             |Minecraft                     |minecraft                     |1.19.2              |COMMON_SET|Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 101,
+                    "content": "\t\tforge-1.19.2-43.5.2-universal.jar                 |Forge                         |forge                         |43.5.2              |COMMON_SET|Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 102,
+                    "content": "\t\ttesta.jar                                         |Test TESTA                    |testa                         |1.0.0               |ERROR     |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 103,
+                    "content": "\tCrash Report UUID: ffbec0f3-b648-479c-b65b-94db0e40b61e"
+                },
+                {
+                    "number": 104,
+                    "content": "\tFML: 43.5"
+                },
+                {
+                    "number": 105,
+                    "content": "\tForge: net.minecraftforge:43.5.2[13:47:57] [main\/ERROR] [minecraft\/Main]: Failed to start the minecraft server"
+                },
+                {
+                    "number": 106,
+                    "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 107,
+                    "content": "\tTest TESTA (testa) has failed to load correctly"
+                },
+                {
+                    "number": 108,
+                    "content": "\u00a77java.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                },
+                {
+                    "number": 109,
+                    "content": "]"
+                },
+                {
+                    "number": 110,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod 'Test TESTA' cannot run on a server. It is either a client-only mod or uses client-only code.",
+                "counter": 2,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:47:57] [main\/FATAL] [ne.mi.co.ForgeMod\/]:",
+                    "lines": [
+                        {
+                            "number": 23,
+                            "content": "[13:47:57] [main\/FATAL] [ne.mi.co.ForgeMod\/]: Preparing crash report with UUID ffbec0f3-b648-479c-b65b-94db0e40b61e"
+                        },
+                        {
+                            "number": 24,
+                            "content": "---- Minecraft Crash Report ----"
+                        },
+                        {
+                            "number": 25,
+                            "content": "\/\/ Uh... Did I do that?"
+                        },
+                        {
+                            "number": 26,
+                            "content": ""
+                        },
+                        {
+                            "number": 27,
+                            "content": "Time: 2026-12-01 13:47:57"
+                        },
+                        {
+                            "number": 28,
+                            "content": "Description: Mod loading error has occurred"
+                        },
+                        {
+                            "number": 29,
+                            "content": ""
+                        },
+                        {
+                            "number": 30,
+                            "content": "java.lang.Exception: Mod Loading has failed"
+                        },
+                        {
+                            "number": 31,
+                            "content": ""
+                        },
+                        {
+                            "number": 32,
+                            "content": ""
+                        },
+                        {
+                            "number": 33,
+                            "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                        },
+                        {
+                            "number": 34,
+                            "content": "---------------------------------------------------------------------------------------"
+                        },
+                        {
+                            "number": 35,
+                            "content": ""
+                        },
+                        {
+                            "number": 36,
+                            "content": "-- Head --"
+                        },
+                        {
+                            "number": 37,
+                            "content": "Thread: main"
+                        },
+                        {
+                            "number": 38,
+                            "content": "Suspected Mods: NONE"
+                        },
+                        {
+                            "number": 39,
+                            "content": "Stacktrace:"
+                        },
+                        {
+                            "number": 40,
+                            "content": "-- MOD testa --"
+                        },
+                        {
+                            "number": 41,
+                            "content": "Details:"
+                        },
+                        {
+                            "number": 42,
+                            "content": "\tMod File: \/server\/mods\/testa.jar"
+                        },
+                        {
+                            "number": 43,
+                            "content": "\tFailure message: Test TESTA (testa) has failed to load correctly"
+                        },
+                        {
+                            "number": 44,
+                            "content": "\t\tjava.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                        },
+                        {
+                            "number": 45,
+                            "content": "\tMod Version: 1.0.0"
+                        },
+                        {
+                            "number": 46,
+                            "content": "\tMod Issue URL: NOT PROVIDED"
+                        },
+                        {
+                            "number": 47,
+                            "content": "\tException message: java.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                        },
+                        {
+                            "number": 48,
+                            "content": "Stacktrace:"
+                        },
+                        {
+                            "number": 49,
+                            "content": ""
+                        },
+                        {
+                            "number": 50,
+                            "content": ""
+                        },
+                        {
+                            "number": 51,
+                            "content": "-- System Details --"
+                        },
+                        {
+                            "number": 52,
+                            "content": "Details:"
+                        },
+                        {
+                            "number": 53,
+                            "content": "\tMinecraft Version: 1.19.2"
+                        },
+                        {
+                            "number": 54,
+                            "content": "\tMinecraft Version ID: 1.19.2"
+                        },
+                        {
+                            "number": 55,
+                            "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                        },
+                        {
+                            "number": 56,
+                            "content": "\tJava Version: 17.0.21.1, Homebrew"
+                        },
+                        {
+                            "number": 57,
+                            "content": "\tJava VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew"
+                        },
+                        {
+                            "number": 58,
+                            "content": "\tMemory: 219506288 bytes (209 MiB) \/ 444596224 bytes (424 MiB) up to 1073741824 bytes (1024 MiB)"
+                        },
+                        {
+                            "number": 59,
+                            "content": "\tCPUs: 18"
+                        },
+                        {
+                            "number": 60,
+                            "content": "\tProcessor Vendor: Apple Inc."
+                        },
+                        {
+                            "number": 61,
+                            "content": "\tProcessor Name: Apple M5 Pro"
+                        },
+                        {
+                            "number": 62,
+                            "content": "\tIdentifier: Apple Inc. Family 0xf76c5b1a Model 0 Stepping 0"
+                        },
+                        {
+                            "number": 63,
+                            "content": "\tMicroarchitecture: unknown"
+                        },
+                        {
+                            "number": 64,
+                            "content": "\tFrequency (GHz): 24.00"
+                        },
+                        {
+                            "number": 65,
+                            "content": "\tNumber of physical packages: 1"
+                        },
+                        {
+                            "number": 66,
+                            "content": "\tNumber of physical CPUs: 18"
+                        },
+                        {
+                            "number": 67,
+                            "content": "\tNumber of logical CPUs: 18"
+                        },
+                        {
+                            "number": 68,
+                            "content": "\tGraphics card #0 name: Apple M5 Pro"
+                        },
+                        {
+                            "number": 69,
+                            "content": "\tGraphics card #0 vendor: Apple (0x106b)"
+                        },
+                        {
+                            "number": 70,
+                            "content": "\tGraphics card #0 VRAM (MB): 0.00"
+                        },
+                        {
+                            "number": 71,
+                            "content": "\tGraphics card #0 deviceId: unknown"
+                        },
+                        {
+                            "number": 72,
+                            "content": "\tGraphics card #0 versionInfo: unknown"
+                        },
+                        {
+                            "number": 73,
+                            "content": "\tMemory slot #0 capacity (MB): 0.00"
+                        },
+                        {
+                            "number": 74,
+                            "content": "\tMemory slot #0 clockSpeed (GHz): 0.00"
+                        },
+                        {
+                            "number": 75,
+                            "content": "\tMemory slot #0 type: unknown"
+                        },
+                        {
+                            "number": 76,
+                            "content": "\tVirtual memory max (MB): 33792.00"
+                        },
+                        {
+                            "number": 77,
+                            "content": "\tVirtual memory used (MB): 27143.73"
+                        },
+                        {
+                            "number": 78,
+                            "content": "\tSwap memory total (MB): 9216.00"
+                        },
+                        {
+                            "number": 79,
+                            "content": "\tSwap memory used (MB): 8448.56"
+                        },
+                        {
+                            "number": 80,
+                            "content": "\tJVM Flags: 1 total; -Xmx1G"
+                        },
+                        {
+                            "number": 81,
+                            "content": "\tModLauncher: 10.0.8+10.0.8+main.0ef7e830"
+                        },
+                        {
+                            "number": 82,
+                            "content": "\tModLauncher launch target: forgeserver"
+                        },
+                        {
+                            "number": 83,
+                            "content": "\tModLauncher naming: srg"
+                        },
+                        {
+                            "number": 84,
+                            "content": "\tModLauncher services: "
+                        },
+                        {
+                            "number": 85,
+                            "content": "\t\tmixin-0.8.5.jar mixin PLUGINSERVICE "
+                        },
+                        {
+                            "number": 86,
+                            "content": "\t\teventbus-6.0.3.jar eventbus PLUGINSERVICE "
+                        },
+                        {
+                            "number": 87,
+                            "content": "\t\tfmlloader-1.19.2-43.5.2.jar slf4jfixer PLUGINSERVICE "
+                        },
+                        {
+                            "number": 88,
+                            "content": "\t\tfmlloader-1.19.2-43.5.2.jar object_holder_definalize PLUGINSERVICE "
+                        },
+                        {
+                            "number": 89,
+                            "content": "\t\tfmlloader-1.19.2-43.5.2.jar runtime_enum_extender PLUGINSERVICE "
+                        },
+                        {
+                            "number": 90,
+                            "content": "\t\tfmlloader-1.19.2-43.5.2.jar capability_token_subclass PLUGINSERVICE "
+                        },
+                        {
+                            "number": 91,
+                            "content": "\t\taccesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE "
+                        },
+                        {
+                            "number": 92,
+                            "content": "\t\tfmlloader-1.19.2-43.5.2.jar runtimedistcleaner PLUGINSERVICE "
+                        },
+                        {
+                            "number": 93,
+                            "content": "\t\tmodlauncher-10.0.8.jar mixin TRANSFORMATIONSERVICE "
+                        },
+                        {
+                            "number": 94,
+                            "content": "\t\tmodlauncher-10.0.8.jar fml TRANSFORMATIONSERVICE "
+                        },
+                        {
+                            "number": 95,
+                            "content": "\tFML Language Providers: "
+                        },
+                        {
+                            "number": 96,
+                            "content": "\t\tminecraft@1.0"
+                        },
+                        {
+                            "number": 97,
+                            "content": "\t\tlowcodefml@null"
+                        },
+                        {
+                            "number": 98,
+                            "content": "\t\tjavafml@null"
+                        },
+                        {
+                            "number": 99,
+                            "content": "\tMod List: "
+                        },
+                        {
+                            "number": 100,
+                            "content": "\t\tserver-1.19.2-20220805.130853-srg.jar             |Minecraft                     |minecraft                     |1.19.2              |COMMON_SET|Manifest: NOSIGNATURE"
+                        },
+                        {
+                            "number": 101,
+                            "content": "\t\tforge-1.19.2-43.5.2-universal.jar                 |Forge                         |forge                         |43.5.2              |COMMON_SET|Manifest: NOSIGNATURE"
+                        },
+                        {
+                            "number": 102,
+                            "content": "\t\ttesta.jar                                         |Test TESTA                    |testa                         |1.0.0               |ERROR     |Manifest: NOSIGNATURE"
+                        },
+                        {
+                            "number": 103,
+                            "content": "\tCrash Report UUID: ffbec0f3-b648-479c-b65b-94db0e40b61e"
+                        },
+                        {
+                            "number": 104,
+                            "content": "\tFML: 43.5"
+                        },
+                        {
+                            "number": 105,
+                            "content": "\tForge: net.minecraftforge:43.5.2[13:47:57] [main\/ERROR] [minecraft\/Main]: Failed to start the minecraft server"
+                        },
+                        {
+                            "number": 106,
+                            "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                        },
+                        {
+                            "number": 107,
+                            "content": "\tTest TESTA (testa) has failed to load correctly"
+                        },
+                        {
+                            "number": 108,
+                            "content": "\u00a77java.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                        },
+                        {
+                            "number": 109,
+                            "content": "]"
+                        },
+                        {
+                            "number": 110,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Remove the mod 'Test TESTA'."
+                    },
+                    {
+                        "message": "Install a different version of the mod 'Test TESTA'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.19.2",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 43.5.2, --fml.mcVersion, 1.19.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220805.130853, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.19.2"
+            },
+            {
+                "message": "Forge version: 43.5.2",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 43.5.2, --fml.mcVersion, 1.19.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220805.130853, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "43.5.2"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:47:53] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.8+10.0.8+main.0ef7e830 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}

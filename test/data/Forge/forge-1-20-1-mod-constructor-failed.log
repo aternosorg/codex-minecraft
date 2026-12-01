@@ -1,0 +1,115 @@
+2026-12-01 13:34:00,466 main WARN Advanced terminal features are not available in this environment
+[13:34:00] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[13:34:00] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1
+[13:34:00] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file /server/config/fml.toml is not correct. Correcting
+[13:34:00] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[13:34:00] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true
+[13:34:00] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[13:34:00] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[13:34:00] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[13:34:00] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/server/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[13:34:00] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/fmlcore/1.20.1-47.4.29/fmlcore-1.20.1-47.4.29.jar is missing mods.toml file
+[13:34:00] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.4.29/javafmllanguage-1.20.1-47.4.29.jar is missing mods.toml file
+[13:34:00] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.4.29/lowcodelanguage-1.20.1-47.4.29.jar is missing mods.toml file
+[13:34:00] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/mclanguage/1.20.1-47.4.29/mclanguage-1.20.1-47.4.29.jar is missing mods.toml file
+[13:34:00] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[13:34:01] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[13:34:02] [main/WARN] [os.ut.pl.ma.SysctlUtil/]: Failed sysctl call: hw.cpufrequency, Error code: 2
+[13:34:05] [modloading-worker-0/ERROR] [ne.mi.fm.ja.FMLModContainer/LOADING]: Failed to create mod instance. ModID: testa, class testmod.testa.Main
+java.lang.RuntimeException: test mod constructor failed
+[13:34:05] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.29, for MC 1.20.1 with MCP 20230612.114412
+[13:34:05] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.29 Initialized
+[13:34:05] [main/FATAL] [ne.mi.fm.ModLoader/LOADING]: Failed to complete lifecycle event CONSTRUCT, 1 errors found
+[13:34:05] [main/WARN] [os.ut.pl.ma.SysctlUtil/]: Failed sysctl call: hw.cpufrequency, Error code: 2
+Negative index in crash report handler (18/20)
+[13:34:05] [main/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID 572ae611-8979-448a-a109-4d79cbd4d895
+[13:34:05] [main/FATAL] [ne.mi.se.lo.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-01_13.34.05-fml.txt
+[13:34:05] [main/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID f6c476b8-cd90-4d92-be77-38b3cbf72ced
+---- Minecraft Crash Report ----
+// But it works on my machine.
+
+Time: 2026-12-01 13:34:05
+Description: Mod loading error has occurred
+
+java.lang.Exception: Mod Loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: main
+Suspected Mod: 
+	Test TESTA (testa), Version: 1.0.0
+		at TRANSFORMER/testa@1.0.0/testmod.testa.Main.<init>(Main.java:6)
+Stacktrace:
+-- MOD testa --
+Details:
+	Mod File: /server/mods/testa.jar
+	Failure message: Test TESTA (testa) has failed to load correctly
+		java.lang.RuntimeException: test mod constructor failed
+	Mod Version: 1.0.0
+	Mod Issue URL: NOT PROVIDED
+	Exception message: java.lang.RuntimeException: test mod constructor failed
+Stacktrace:
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Mac OS X (aarch64) version 27.2.1
+	Java Version: 17.0.21.1, Homebrew
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew
+	Memory: 111008064 bytes (105 MiB) / 281018368 bytes (268 MiB) up to 1073741824 bytes (1024 MiB)
+	CPUs: 18
+	Processor Vendor: Apple Inc.
+	Processor Name: Apple M5 Pro
+	Identifier: Apple Inc. Family 0xf76c5b1a Model 0 Stepping 0
+	Microarchitecture: unknown
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 18
+	Number of logical CPUs: 18
+	Graphics card #0 name: Apple M5 Pro
+	Graphics card #0 vendor: Apple (0x106b)
+	Graphics card #0 VRAM (MB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Memory slot #0 capacity (MB): 0.00
+	Memory slot #0 clockSpeed (GHz): 0.00
+	Memory slot #0 type: unknown
+	Virtual memory max (MB): 35840.00
+	Virtual memory used (MB): 29901.25
+	Swap memory total (MB): 11264.00
+	Swap memory used (MB): 9997.31
+	JVM Flags: 1 total; -Xmx1G
+	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
+	ModLauncher launch target: forgeserver
+	ModLauncher naming: srg
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.2.33.jar eventbus PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		lowcodefml@null
+		javafml@null
+	Mod List: 
+		server-1.20.1-20230612.114412-srg.jar             |Minecraft                     |minecraft                     |1.20.1              |COMMON_SET|Manifest: NOSIGNATURE
+		forge-1.20.1-47.4.29-universal.jar                |Forge                         |forge                         |47.4.29             |COMMON_SET|Manifest: NOSIGNATURE
+		testa.jar                                         |Test TESTA                    |testa                         |1.0.0               |ERROR     |Manifest: NOSIGNATURE
+	Crash Report UUID: f6c476b8-cd90-4d92-be77-38b3cbf72ced
+	FML: 47.4
+	Forge: net.minecraftforge:47.4.29[13:34:05] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server
+net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: [
+	Test TESTA (testa) has failed to load correctly
+§7java.lang.RuntimeException: test mod constructor failed
+]

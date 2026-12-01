@@ -1594,7 +1594,7 @@
         "problems": [
             {
                 "message": "The mod 'azurecompat' is missing the required mod 'mmorpg'.",
-                "counter": 1,
+                "counter": 2,
                 "entry": {
                     "level": 2,
                     "time": null,

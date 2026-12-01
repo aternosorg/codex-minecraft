@@ -42,13 +42,16 @@ class ForgeClientOnlyModProblem extends ForgeModProblem
      * "Backpacked (backpacked) has failed to load correctly" followed by CLIENT_ONLY_CAUSE,
      * or on NeoForge "\t- Controlify (controlify) has failed to load correctly" followed by CLIENT_ONLY_CAUSE
      *
+     * The crash report in the log repeats the line with a label in front of it,
+     * which is not part of the name: "\tFailure message: Backpacked (backpacked) has failed to load correctly"
+     *
      * @inheritDoc
      */
     public static function getPatterns(): array
     {
         return [
             // the name and id stay on one line, otherwise every "(" makes the pattern scan the rest of the entry
-            '/^\h*(?:- )?([^\(\n]+) \(([^\)\n]+)\) (?:has failed to load correctly|encountered an error during[^\n]*)\n' . static::CLIENT_ONLY_CAUSE . '/m'
+            '/^\h*(?:- |Failure message: )?([^\(\n]+) \(([^\)\n]+)\) (?:has failed to load correctly|encountered an error during[^\n]*)\n' . static::CLIENT_ONLY_CAUSE . '/m'
         ];
     }
 
