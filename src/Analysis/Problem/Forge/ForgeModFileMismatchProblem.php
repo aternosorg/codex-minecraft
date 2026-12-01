@@ -26,7 +26,10 @@ class ForgeModFileMismatchProblem extends ForgeProblem
      */
     public function getMessage(): string
     {
-        return Translator::getInstance()->getTranslation("mod-file-mismatch-problem", ["file-path" => $this->getPath()]);
+        return Translator::getInstance()->getTranslation("mod-file-mismatch-problem", [
+            "file-path" => $this->getPath(),
+            "metadata-file" => "mods.toml"
+        ]);
     }
 
     /**

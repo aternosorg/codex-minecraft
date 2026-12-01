@@ -104,7 +104,7 @@
   "type-network-protocol-error-report": "Network Protocol Error Report",
   "type-unknown": "Unknown Log",
   "forge-language-provider-version-problem": "The mod '{{mod-file}}' requires '{{required-version}}', but '{{found-version}}' is installed.",
-  "mod-file-mismatch-problem": "The mod file '{{file-path}}' does not contain the mod classes that its mods.toml declares, or they cannot be loaded.",
+  "mod-file-mismatch-problem": "The mod file '{{file-path}}' does not contain the mod classes that its {{metadata-file}} declares, or they cannot be loaded.",
   "plugin-api-version-lower-than-allowed-problem": "The plugin '{{plugin-name}}' has an API version specified that is lower than the minimum allowed version.",
   "change-minimum-api-version-solution": "Change 'minimum-api' in bukkit.yml to {{api-version}}, lower or even 'none'.",
   "auth-server-problem": "The Mojang/Microsoft authentication servers are currently unreachable!",
