@@ -1,0 +1,810 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01T12:38:52.937428Z main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:38:53] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:38:53] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forge_server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:38:53] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:\/\/\/server\/libraries\/org\/spongepowered\/mixin\/0.8.7\/mixin-0.8.7.jar!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:38:53] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:38:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:38:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]: Mod Sorting failed - Detected Cycles: "
+                },
+                {
+                    "number": 14,
+                    "content": "\tCycle:"
+                },
+                {
+                    "number": 15,
+                    "content": "\t\tMod: testa AFTER testb"
+                },
+                {
+                    "number": 16,
+                    "content": "\t\tMod: testb AFTER testa"
+                },
+                {
+                    "number": 17,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:53] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[13:38:53] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forge_server' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:38:56] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[13:38:56] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Error during pre-loading phase"
+                },
+                {
+                    "number": 20,
+                    "content": "net.minecraftforge.fml.ModLoadingException: Detected a mod dependency cycle: testa AFTER testb"
+                },
+                {
+                    "number": 21,
+                    "content": "Caused by: net.minecraftforge.fml.loading.toposort.CyclePresentException: Cycles present in graph: [[ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@4d33940d, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@43cf6ea3, getModId=testa, getNamespace=testa, getVersion=1.0.0, getDisplayName=Test TESTA, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@37c5fc56, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1c025cb, getModProperties={}], ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@6edc4161, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@5486887b, getModId=testb, getNamespace=testb, getVersion=1.0.0, getDisplayName=Test TESTB, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@5226e402, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1440c311, getModProperties={}]]]"
+                },
+                {
+                    "number": 22,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 23,
+                    "content": "  net.minecraft.server.Bootstrap"
+                },
+                {
+                    "number": 24,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 25,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 26,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 27,
+                    "content": "  net.minecraft.world.item.Item"
+                },
+                {
+                    "number": 28,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 29,
+                    "content": "  net.minecraft.world.item.Item$Properties"
+                },
+                {
+                    "number": 30,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 31,
+                    "content": "  net.minecraft.world.item.ItemStack"
+                },
+                {
+                    "number": 32,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 33,
+                    "content": "  net.minecraft.world.item.Items"
+                },
+                {
+                    "number": 34,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 35,
+                    "content": "    PLUGIN: object_holder_definalize:AFTER"
+                },
+                {
+                    "number": 36,
+                    "content": "  net.minecraft.world.level.block.ComposterBlock"
+                },
+                {
+                    "number": 37,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 38,
+                    "content": "  net.minecraftforge.common.ForgeHooks"
+                },
+                {
+                    "number": 39,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 40,
+                    "content": "  net.minecraftforge.event.ForgeEventFactory"
+                },
+                {
+                    "number": 41,
+                    "content": "    REASON: classloading"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:38:57] [main\/ERROR] [minecraft\/CrashReport]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[13:38:57] [main\/ERROR] [minecraft\/CrashReport]: Negative index in crash report handler (21\/23)"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:38:57] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[13:38:57] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]: Crash report saved to .\/crash-reports\/crash-2026-12-01_13.38.57-fml.txt"
+                },
+                {
+                    "number": 44,
+                    "content": "---- Minecraft Crash Report ----"
+                },
+                {
+                    "number": 45,
+                    "content": "\/\/ I let you down. Sorry :("
+                },
+                {
+                    "number": 46,
+                    "content": ""
+                },
+                {
+                    "number": 47,
+                    "content": "Time: 2026-12-01 13:38:57"
+                },
+                {
+                    "number": 48,
+                    "content": "Description: Mod loading error has occurred"
+                },
+                {
+                    "number": 49,
+                    "content": ""
+                },
+                {
+                    "number": 50,
+                    "content": "java.lang.Exception: Mod Loading has failed"
+                },
+                {
+                    "number": 51,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 52,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 53,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 54,
+                    "content": "  net.minecraftforge.logging.CrashReportExtender"
+                },
+                {
+                    "number": 55,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 56,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 57,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 58,
+                    "content": ""
+                },
+                {
+                    "number": 59,
+                    "content": ""
+                },
+                {
+                    "number": 60,
+                    "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                },
+                {
+                    "number": 61,
+                    "content": "---------------------------------------------------------------------------------------"
+                },
+                {
+                    "number": 62,
+                    "content": ""
+                },
+                {
+                    "number": 63,
+                    "content": "-- Head --"
+                },
+                {
+                    "number": 64,
+                    "content": "Thread: main"
+                },
+                {
+                    "number": 65,
+                    "content": "Suspected Mods: NONE"
+                },
+                {
+                    "number": 66,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 67,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 68,
+                    "content": "-- NO MOD INFO AVAILABLE --"
+                },
+                {
+                    "number": 69,
+                    "content": "Details:"
+                },
+                {
+                    "number": 70,
+                    "content": "\tMod File: NO FILE INFO"
+                },
+                {
+                    "number": 71,
+                    "content": "\tFailure message: Detected a mod dependency cycle: testa AFTER testb"
+                },
+                {
+                    "number": 72,
+                    "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                },
+                {
+                    "number": 73,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 74,
+                    "content": "\tException message: net.minecraftforge.fml.loading.toposort.CyclePresentException: Cycles present in graph: [[ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@4d33940d, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@43cf6ea3, getModId=testa, getNamespace=testa, getVersion=1.0.0, getDisplayName=Test TESTA, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@37c5fc56, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1c025cb, getModProperties={}], ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@6edc4161, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@5486887b, getModId=testb, getNamespace=testb, getVersion=1.0.0, getDisplayName=Test TESTB, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@5226e402, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1440c311, getModProperties={}]]]"
+                },
+                {
+                    "number": 75,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 76,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 77,
+                    "content": ""
+                },
+                {
+                    "number": 78,
+                    "content": ""
+                },
+                {
+                    "number": 79,
+                    "content": "-- NO MOD INFO AVAILABLE --"
+                },
+                {
+                    "number": 80,
+                    "content": "Details:"
+                },
+                {
+                    "number": 81,
+                    "content": "\tMod File: NO FILE INFO"
+                },
+                {
+                    "number": 82,
+                    "content": "\tFailure message: Detected a mod dependency cycle: testb AFTER testa"
+                },
+                {
+                    "number": 83,
+                    "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                },
+                {
+                    "number": 84,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 85,
+                    "content": "\tException message: net.minecraftforge.fml.loading.toposort.CyclePresentException: Cycles present in graph: [[ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@4d33940d, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@43cf6ea3, getModId=testa, getNamespace=testa, getVersion=1.0.0, getDisplayName=Test TESTA, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@37c5fc56, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1c025cb, getModProperties={}], ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@6edc4161, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@5486887b, getModId=testb, getNamespace=testb, getVersion=1.0.0, getDisplayName=Test TESTB, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@5226e402, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1440c311, getModProperties={}]]]"
+                },
+                {
+                    "number": 86,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 87,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 88,
+                    "content": ""
+                },
+                {
+                    "number": 89,
+                    "content": ""
+                },
+                {
+                    "number": 90,
+                    "content": "-- System Details --"
+                },
+                {
+                    "number": 91,
+                    "content": "Details:"
+                },
+                {
+                    "number": 92,
+                    "content": "\tMinecraft Version: 1.21.4"
+                },
+                {
+                    "number": 93,
+                    "content": "\tMinecraft Version ID: 1.21.4"
+                },
+                {
+                    "number": 94,
+                    "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                },
+                {
+                    "number": 95,
+                    "content": "\tJava Version: 21.0.13.1, Homebrew"
+                },
+                {
+                    "number": 96,
+                    "content": "\tJava VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew"
+                },
+                {
+                    "number": 97,
+                    "content": "\tMemory: 32428424 bytes (30 MiB) \/ 244318208 bytes (233 MiB) up to 1073741824 bytes (1024 MiB)"
+                },
+                {
+                    "number": 98,
+                    "content": "\tCPUs: 18"
+                },
+                {
+                    "number": 99,
+                    "content": "\tProcessor Vendor: Apple Inc."
+                },
+                {
+                    "number": 100,
+                    "content": "\tProcessor Name: Apple M5 Pro"
+                },
+                {
+                    "number": 101,
+                    "content": "\tIdentifier: Apple Inc. Family 0x1b588bb3 Model 0 Stepping 0"
+                },
+                {
+                    "number": 102,
+                    "content": "\tMicroarchitecture: ARM64 SoC: Firestorm + Icestorm"
+                },
+                {
+                    "number": 103,
+                    "content": "\tFrequency (GHz): 0.00"
+                },
+                {
+                    "number": 104,
+                    "content": "\tNumber of physical packages: 1"
+                },
+                {
+                    "number": 105,
+                    "content": "\tNumber of physical CPUs: 18"
+                },
+                {
+                    "number": 106,
+                    "content": "\tNumber of logical CPUs: 18"
+                },
+                {
+                    "number": 107,
+                    "content": "\tGraphics card #0 name: Apple M5 Pro"
+                },
+                {
+                    "number": 108,
+                    "content": "\tGraphics card #0 vendor: Apple (0x106b)"
+                },
+                {
+                    "number": 109,
+                    "content": "\tGraphics card #0 VRAM (MiB): 0.00"
+                },
+                {
+                    "number": 110,
+                    "content": "\tGraphics card #0 deviceId: unknown"
+                },
+                {
+                    "number": 111,
+                    "content": "\tGraphics card #0 versionInfo: unknown"
+                },
+                {
+                    "number": 112,
+                    "content": "\tMemory slot #0 capacity (MiB): 0.00"
+                },
+                {
+                    "number": 113,
+                    "content": "\tMemory slot #0 clockSpeed (GHz): 0.00"
+                },
+                {
+                    "number": 114,
+                    "content": "\tMemory slot #0 type: unknown"
+                },
+                {
+                    "number": 115,
+                    "content": "\tVirtual memory max (MiB): 35840.00"
+                },
+                {
+                    "number": 116,
+                    "content": "\tVirtual memory used (MiB): 31458.00"
+                },
+                {
+                    "number": 117,
+                    "content": "\tSwap memory total (MiB): 11264.00"
+                },
+                {
+                    "number": 118,
+                    "content": "\tSwap memory used (MiB): 10652.19"
+                },
+                {
+                    "number": 119,
+                    "content": "\tSpace in storage for jna.tmpdir (MiB): <path not set>"
+                },
+                {
+                    "number": 120,
+                    "content": "\tSpace in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>"
+                },
+                {
+                    "number": 121,
+                    "content": "\tSpace in storage for io.netty.native.workdir (MiB): <path not set>"
+                },
+                {
+                    "number": 122,
+                    "content": "\tSpace in storage for java.io.tmpdir (MiB): available: 165476.63, total: 948534.19"
+                },
+                {
+                    "number": 123,
+                    "content": "\tSpace in storage for workdir (MiB): available: 165476.63, total: 948534.19"
+                },
+                {
+                    "number": 124,
+                    "content": "\tJVM Flags: 1 total; -Xmx1G"
+                },
+                {
+                    "number": 125,
+                    "content": "\tModLauncher: 10.2.4"
+                },
+                {
+                    "number": 126,
+                    "content": "\tModLauncher launch target: forge_server"
+                },
+                {
+                    "number": 127,
+                    "content": "\tModLauncher naming: mcp"
+                },
+                {
+                    "number": 128,
+                    "content": "\tModLauncher services: "
+                },
+                {
+                    "number": 129,
+                    "content": "\t\t\/ slf4jfixer PLUGINSERVICE "
+                },
+                {
+                    "number": 130,
+                    "content": "\t\t\/ runtimedistcleaner PLUGINSERVICE "
+                },
+                {
+                    "number": 131,
+                    "content": "\t\t\/ runtime_enum_extender PLUGINSERVICE "
+                },
+                {
+                    "number": 132,
+                    "content": "\t\t\/ object_holder_definalize PLUGINSERVICE "
+                },
+                {
+                    "number": 133,
+                    "content": "\t\t\/ capability_token_subclass PLUGINSERVICE "
+                },
+                {
+                    "number": 134,
+                    "content": "\t\t\/ accesstransformer PLUGINSERVICE "
+                },
+                {
+                    "number": 135,
+                    "content": "\t\t\/ eventbus PLUGINSERVICE "
+                },
+                {
+                    "number": 136,
+                    "content": "\t\t\/ mixin PLUGINSERVICE "
+                },
+                {
+                    "number": 137,
+                    "content": "\t\t\/ fml TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 138,
+                    "content": "\t\t\/ mixin TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 139,
+                    "content": "\tFML Language Providers: "
+                },
+                {
+                    "number": 140,
+                    "content": "\t\tlowcodefml@54"
+                },
+                {
+                    "number": 141,
+                    "content": "\t\tminecraft@1.0"
+                },
+                {
+                    "number": 142,
+                    "content": "\t\tjavafml@54.1.22"
+                },
+                {
+                    "number": 143,
+                    "content": "\tMod List: "
+                },
+                {
+                    "number": 144,
+                    "content": "\t\tforge-1.21.4-54.1.22-server.jar                   |Minecraft                     |minecraft                     |1.21.4              |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 145,
+                    "content": "\t\tforge-1.21.4-54.1.22-universal.jar                |Forge                         |forge                         |54.1.22             |NONE      |Manifest: 84:CE:76:E8:45:35:E4:0E:63:86:DF:47:59:80:0F:67:6C:C1:5F:6E:5F:4D:B3:54:47:1A:9F:7F:ED:5E:F2:90[13:38:57] [main\/ERROR] [minecraft\/Main]: Failed to start the minecraft server"
+                },
+                {
+                    "number": 146,
+                    "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 147,
+                    "content": "\tDetected a mod dependency cycle: testa AFTER testb,"
+                },
+                {
+                    "number": 148,
+                    "content": "\tDetected a mod dependency cycle: testb AFTER testa"
+                },
+                {
+                    "number": 149,
+                    "content": "]"
+                },
+                {
+                    "number": 150,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 151,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 152,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 153,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 154,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 155,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "Mods depend on each other in a circle, so the mod loader cannot sort them.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:38:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]:",
+                    "lines": [
+                        {
+                            "number": 13,
+                            "content": "[13:38:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]: Mod Sorting failed - Detected Cycles: "
+                        },
+                        {
+                            "number": 14,
+                            "content": "\tCycle:"
+                        },
+                        {
+                            "number": 15,
+                            "content": "\t\tMod: testa AFTER testb"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\t\tMod: testb AFTER testa"
+                        },
+                        {
+                            "number": 17,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Remove the mod 'testa'."
+                    },
+                    {
+                        "message": "Remove the mod 'testb'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Java version: 21.0.13.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 4,
+                            "content": "[13:38:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "21.0.13.1"
+            }
+        ]
+    }
+}

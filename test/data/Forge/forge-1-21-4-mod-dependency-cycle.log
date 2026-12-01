@@ -1,0 +1,154 @@
+2026-12-01T12:38:52.937428Z main WARN Advanced terminal features are not available in this environment
+[13:38:52] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]
+[13:38:52] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1
+[13:38:52] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1
+[13:38:53] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file /server/config/fml.toml is not correct. Correcting
+[13:38:53] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[13:38:53] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true
+[13:38:53] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[13:38:53] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[13:38:53] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_server
+[13:38:53] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///server/libraries/org/spongepowered/mixin/0.8.7/mixin-0.8.7.jar!/ Service=ModLauncher Env=SERVER
+[13:38:53] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[13:38:53] [main/ERROR] [ne.mi.fm.lo.ModSorter/LOADING]: Mod Sorting failed - Detected Cycles: 
+	Cycle:
+		Mod: testa AFTER testb
+		Mod: testb AFTER testa
+
+[13:38:53] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_server' with arguments [nogui]
+[13:38:56] [main/FATAL] [ne.mi.fm.ModLoader/CORE]: Error during pre-loading phase
+net.minecraftforge.fml.ModLoadingException: Detected a mod dependency cycle: testa AFTER testb
+Caused by: net.minecraftforge.fml.loading.toposort.CyclePresentException: Cycles present in graph: [[ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@4d33940d, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@43cf6ea3, getModId=testa, getNamespace=testa, getVersion=1.0.0, getDisplayName=Test TESTA, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@37c5fc56, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1c025cb, getModProperties={}], ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@6edc4161, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@5486887b, getModId=testb, getNamespace=testb, getVersion=1.0.0, getDisplayName=Test TESTB, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@5226e402, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1440c311, getModProperties={}]]]
+Transformer Audit:
+  net.minecraft.server.Bootstrap
+    REASON: classloading
+  net.minecraft.server.Main
+    REASON: classloading
+  net.minecraft.world.item.Item
+    REASON: classloading
+  net.minecraft.world.item.Item$Properties
+    REASON: classloading
+  net.minecraft.world.item.ItemStack
+    REASON: classloading
+  net.minecraft.world.item.Items
+    REASON: classloading
+    PLUGIN: object_holder_definalize:AFTER
+  net.minecraft.world.level.block.ComposterBlock
+    REASON: classloading
+  net.minecraftforge.common.ForgeHooks
+    REASON: classloading
+  net.minecraftforge.event.ForgeEventFactory
+    REASON: classloading
+[13:38:57] [main/ERROR] [minecraft/CrashReport]: Negative index in crash report handler (21/23)
+[13:38:57] [main/FATAL] [ne.mi.se.lo.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-01_13.38.57-fml.txt
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-12-01 13:38:57
+Description: Mod loading error has occurred
+
+java.lang.Exception: Mod Loading has failed
+Transformer Audit:
+  net.minecraft.server.Main
+    REASON: classloading
+  net.minecraftforge.logging.CrashReportExtender
+    REASON: classloading
+  net.minecraftforge.server.loading.ServerModLoader
+    REASON: classloading
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: main
+Suspected Mods: NONE
+Stacktrace:
+Transformer Audit:
+-- NO MOD INFO AVAILABLE --
+Details:
+	Mod File: NO FILE INFO
+	Failure message: Detected a mod dependency cycle: testa AFTER testb
+	Mod Version: NO MOD INFO AVAILABLE
+	Mod Issue URL: NOT PROVIDED
+	Exception message: net.minecraftforge.fml.loading.toposort.CyclePresentException: Cycles present in graph: [[ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@4d33940d, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@43cf6ea3, getModId=testa, getNamespace=testa, getVersion=1.0.0, getDisplayName=Test TESTA, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@37c5fc56, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1c025cb, getModProperties={}], ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@6edc4161, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@5486887b, getModId=testb, getNamespace=testb, getVersion=1.0.0, getDisplayName=Test TESTB, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@5226e402, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1440c311, getModProperties={}]]]
+Stacktrace:
+Transformer Audit:
+
+
+-- NO MOD INFO AVAILABLE --
+Details:
+	Mod File: NO FILE INFO
+	Failure message: Detected a mod dependency cycle: testb AFTER testa
+	Mod Version: NO MOD INFO AVAILABLE
+	Mod Issue URL: NOT PROVIDED
+	Exception message: net.minecraftforge.fml.loading.toposort.CyclePresentException: Cycles present in graph: [[ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@4d33940d, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@43cf6ea3, getModId=testa, getNamespace=testa, getVersion=1.0.0, getDisplayName=Test TESTA, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@37c5fc56, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1c025cb, getModProperties={}], ModInfo[getOwningFile=net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@6edc4161, getConfig=net.minecraftforge.fml.loading.moddiscovery.NightConfigWrapper@5486887b, getModId=testb, getNamespace=testb, getVersion=1.0.0, getDisplayName=Test TESTB, getDescription=MISSING DESCRIPTION, getLogoFile=Optional.empty, getLogoBlur=true, getUpdateURL=Optional.empty, getModURL=Optional.empty, dependencies=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@5226e402, forgeFeatures=net.minecraftforge.fml.loading.moddiscovery.ModInfo$Holder@1440c311, getModProperties={}]]]
+Stacktrace:
+Transformer Audit:
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Mac OS X (aarch64) version 27.2.1
+	Java Version: 21.0.13.1, Homebrew
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew
+	Memory: 32428424 bytes (30 MiB) / 244318208 bytes (233 MiB) up to 1073741824 bytes (1024 MiB)
+	CPUs: 18
+	Processor Vendor: Apple Inc.
+	Processor Name: Apple M5 Pro
+	Identifier: Apple Inc. Family 0x1b588bb3 Model 0 Stepping 0
+	Microarchitecture: ARM64 SoC: Firestorm + Icestorm
+	Frequency (GHz): 0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 18
+	Number of logical CPUs: 18
+	Graphics card #0 name: Apple M5 Pro
+	Graphics card #0 vendor: Apple (0x106b)
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Memory slot #0 capacity (MiB): 0.00
+	Memory slot #0 clockSpeed (GHz): 0.00
+	Memory slot #0 type: unknown
+	Virtual memory max (MiB): 35840.00
+	Virtual memory used (MiB): 31458.00
+	Swap memory total (MiB): 11264.00
+	Swap memory used (MiB): 10652.19
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 165476.63, total: 948534.19
+	Space in storage for workdir (MiB): available: 165476.63, total: 948534.19
+	JVM Flags: 1 total; -Xmx1G
+	ModLauncher: 10.2.4
+	ModLauncher launch target: forge_server
+	ModLauncher naming: mcp
+	ModLauncher services: 
+		/ slf4jfixer PLUGINSERVICE 
+		/ runtimedistcleaner PLUGINSERVICE 
+		/ runtime_enum_extender PLUGINSERVICE 
+		/ object_holder_definalize PLUGINSERVICE 
+		/ capability_token_subclass PLUGINSERVICE 
+		/ accesstransformer PLUGINSERVICE 
+		/ eventbus PLUGINSERVICE 
+		/ mixin PLUGINSERVICE 
+		/ fml TRANSFORMATIONSERVICE 
+		/ mixin TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		lowcodefml@54
+		minecraft@1.0
+		javafml@54.1.22
+	Mod List: 
+		forge-1.21.4-54.1.22-server.jar                   |Minecraft                     |minecraft                     |1.21.4              |NONE      |Manifest: NOSIGNATURE
+		forge-1.21.4-54.1.22-universal.jar                |Forge                         |forge                         |54.1.22             |NONE      |Manifest: 84:CE:76:E8:45:35:E4:0E:63:86:DF:47:59:80:0F:67:6C:C1:5F:6E:5F:4D:B3:54:47:1A:9F:7F:ED:5E:F2:90[13:38:57] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server
+net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: [
+	Detected a mod dependency cycle: testa AFTER testb,
+	Detected a mod dependency cycle: testb AFTER testa
+]
+Transformer Audit:
+  net.minecraft.server.Main
+    REASON: classloading
+  net.minecraftforge.server.loading.ServerModLoader
+    REASON: classloading

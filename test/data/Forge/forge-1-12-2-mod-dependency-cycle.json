@@ -1,0 +1,737 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.12.2",
+    "title": "Forge 1.12.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:26:42,790 main WARN Disabling terminal, you're running in an unsupported environment."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:42] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:26:42] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:42] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:26:42] [main\/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:42] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:26:42] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:42] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:26:42] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:42] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:26:42] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:26:43] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:26:43] [main\/WARN] [FML]: The coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:26:43] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:26:43] [main\/WARN] [FML]: The coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:43] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:26:43] [main\/INFO] [FML]: Searching \/server\/.\/mods for mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:43] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:26:43] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:43] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:26:43] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:43] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:26:43] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:43] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:26:43] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:43] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:26:43] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:26:44] [main\/ERROR] [FML]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[13:26:44] [main\/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:44] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:26:44] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:44] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[13:26:44] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:45] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[13:26:45] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:45] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[13:26:45] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:45] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[13:26:45] [main\/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[13:26:48] [Server thread\/INFO] [minecraft\/DedicatedServer]: Starting minecraft server version 1.12.2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: Replaced 1227 ore ingredients"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 26,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: Config directory created successfully"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 27,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: Searching \/server\/.\/mods for mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 28,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: Forge Mod Loader has identified 6 mods to load"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 29,
+                    "content": "[13:26:48] [Server thread\/WARN] [FML]: Missing English translation for FML: assets\/fml\/lang\/en_us.lang"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 30,
+                    "content": "[13:26:48] [Server thread\/WARN] [FML]: Missing English translation for testa: assets\/testa\/lang\/en_us.lang"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "[13:26:48] [Server thread\/WARN] [FML]: Missing English translation for testb: assets\/testb\/lang\/en_us.lang"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Mod Sorting failed."
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Visiting node FMLMod:testa{1.0.0}"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 34,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Current sorted list : [Dummy Container (BeforeAll) @1925308643, minecraft, Wrapped{mcp}, Wrapped{FML}, Wrapped{forge}, Dummy Container (Before) @713241147]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 35,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Visited set for this node : [Dummy Container (AfterAll) @368741658, Wrapped{FML}, Dummy Container (BeforeAll) @1925308643, Dummy Container (Before) @713241147, Dummy Container (After) @1161606308, FMLMod:testa{1.0.0}, minecraft, Wrapped{mcp}, FMLMod:testb{1.0.0}, Wrapped{forge}]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 36,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Explored node set : [Wrapped{FML}, Dummy Container (BeforeAll) @1925308643, Dummy Container (Before) @713241147, minecraft, Wrapped{mcp}, Wrapped{forge}]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Likely cycle is in : [Dummy Container (AfterAll) @368741658, Dummy Container (After) @1161606308, FMLMod:testa{1.0.0}, FMLMod:testb{1.0.0}]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: A dependency cycle was detected in the input mod set so an ordering cannot be determined"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: The first mod in the cycle is FMLMod:testa{1.0.0}"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: The mod cycle involves"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Dummy Container (AfterAll) @368741658 : before: [], after: []"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: Dummy Container (After) @1161606308 : before: [], after: []"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: FMLMod:testa{1.0.0} : before: [], after: [testb]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 44,
+                    "content": "[13:26:48] [Server thread\/FATAL] [FML]: FMLMod:testb{1.0.0} : before: [], after: [testa]"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/ERROR] [FML]:",
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "[13:26:48] [Server thread\/ERROR] [FML]: The full error"
+                },
+                {
+                    "number": 46,
+                    "content": "net.minecraftforge.fml.common.toposort.ModSortingException: There was a cycle detected in the input graph, sorting is not possible"
+                },
+                {
+                    "number": 47,
+                    "content": "A dependency cycle was detected in the input mod set so an ordering cannot be determined"
+                },
+                {
+                    "number": 48,
+                    "content": "The first mod in the cycle is FMLMod:testa{1.0.0}"
+                },
+                {
+                    "number": 49,
+                    "content": "The mod cycle involves:"
+                },
+                {
+                    "number": 50,
+                    "content": "\tDummy Container (AfterAll) @368741658 : before: [], after: []"
+                },
+                {
+                    "number": 51,
+                    "content": "\tDummy Container (After) @1161606308 : before: [], after: []"
+                },
+                {
+                    "number": 52,
+                    "content": "\tFMLMod:testa{1.0.0} : before: [], after: [testb]"
+                },
+                {
+                    "number": 53,
+                    "content": "\tFMLMod:testb{1.0.0} : before: [], after: [testa]"
+                },
+                {
+                    "number": 54,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/ERROR] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 55,
+                    "content": "[13:26:48] [Server thread\/ERROR] [minecraft\/MinecraftServer]: Encountered an unexpected exception"
+                },
+                {
+                    "number": 56,
+                    "content": "net.minecraftforge.fml.common.toposort.ModSortingException: There was a cycle detected in the input graph, sorting is not possible"
+                },
+                {
+                    "number": 57,
+                    "content": "A dependency cycle was detected in the input mod set so an ordering cannot be determined"
+                },
+                {
+                    "number": 58,
+                    "content": "The first mod in the cycle is FMLMod:testa{1.0.0}"
+                },
+                {
+                    "number": 59,
+                    "content": "The mod cycle involves:"
+                },
+                {
+                    "number": 60,
+                    "content": "\tDummy Container (AfterAll) @368741658 : before: [], after: []"
+                },
+                {
+                    "number": 61,
+                    "content": "\tDummy Container (After) @1161606308 : before: [], after: []"
+                },
+                {
+                    "number": 62,
+                    "content": "\tFMLMod:testa{1.0.0} : before: [], after: [testb]"
+                },
+                {
+                    "number": 63,
+                    "content": "\tFMLMod:testb{1.0.0} : before: [], after: [testa]"
+                },
+                {
+                    "number": 64,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/ERROR] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 65,
+                    "content": "[13:26:48] [Server thread\/ERROR] [minecraft\/MinecraftServer]: This crash report has been saved to: \/server\/.\/crash-reports\/crash-2026-12-01_13.26.48-server.txt"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 66,
+                    "content": "[13:26:48] [Server thread\/INFO] [minecraft\/MinecraftServer]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 67,
+                    "content": "[13:26:48] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving worlds"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 68,
+                    "content": "[13:26:48] [Server thread\/INFO] [FML]: The state engine was in incorrect state CONSTRUCTING and forced into state SERVER_STOPPED. Errors may have been discarded."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 69,
+                    "content": "[13:26:48] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:26:48] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 70,
+                    "content": "[13:26:48] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]: Saving worlds"
+                },
+                {
+                    "number": 71,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "Mods depend on each other in a circle, so the mod loader cannot sort them.",
+                "counter": 1,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:26:48] [Server thread\/FATAL] [FML]:",
+                    "lines": [
+                        {
+                            "number": 37,
+                            "content": "[13:26:48] [Server thread\/FATAL] [FML]: Likely cycle is in : [Dummy Container (AfterAll) @368741658, Dummy Container (After) @1161606308, FMLMod:testa{1.0.0}, FMLMod:testb{1.0.0}]"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Remove the mod 'testa'."
+                    },
+                    {
+                        "message": "Remove the mod 'testb'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.12.2",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:26:42] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[13:26:42] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.12.2"
+            },
+            {
+                "message": "Java version: 1.8.0_514",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:26:42] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 6,
+                            "content": "[13:26:42] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_514"
+            },
+            {
+                "message": "Forge version: 14.23.5.2864",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:26:48] [Server thread\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 22,
+                            "content": "[13:26:48] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "14.23.5.2864"
+            }
+        ]
+    }
+}
