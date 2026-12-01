@@ -1,0 +1,529 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.16.5",
+    "title": "Forge 1.16.5 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:28:47,447 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 36.2.42, --fml.mcpVersion, 20210115.111550, --fml.mcVersion, 1.16.5, --fml.forgeGroup, net.minecraftforge, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 8.1.3+8.1.3+main-8.1.x.c94d18ec starting: java version 1.8.0_514 by Azul Systems, Inc."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:47] [main\/INFO] [ne.mi.fm.lo.FixSSL\/CORE]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:28:47] [main\/INFO] [ne.mi.fm.lo.FixSSL\/CORE]: Added Lets Encrypt root certificates as additional trust"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:47] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:28:47] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.4 Source=file:\/server\/libraries\/org\/spongepowered\/mixin\/0.8.4\/mixin-0.8.4.jar Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:47] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:28:47] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:47] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:28:47] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:49] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:28:49] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'fmlserver' with arguments [--gameDir, ., nogui]"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:55] [main\/ERROR] [ne.mi.fm.ja.FMLModContainer\/LOADING]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:28:55] [main\/ERROR] [ne.mi.fm.ja.FMLModContainer\/LOADING]: Failed to load class testmod.testa.Main"
+                },
+                {
+                    "number": 10,
+                    "content": "java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:55] [main\/FATAL] [ne.mi.fm.ja.FMLJavaModLanguageProvider\/LOADING]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:28:55] [main\/FATAL] [ne.mi.fm.ja.FMLJavaModLanguageProvider\/LOADING]: Failed to build mod"
+                },
+                {
+                    "number": 12,
+                    "content": "java.lang.reflect.InvocationTargetException: null"
+                },
+                {
+                    "number": 13,
+                    "content": "Caused by: net.minecraftforge.fml.ModLoadingException: Test TESTA has class loading errors"
+                },
+                {
+                    "number": 14,
+                    "content": "\u00a77java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                },
+                {
+                    "number": 15,
+                    "content": "Caused by: java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:55] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:28:55] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Failed to initialize mod containers"
+                },
+                {
+                    "number": 17,
+                    "content": "net.minecraftforge.fml.ModLoadingException: Test TESTA has class loading errors"
+                },
+                {
+                    "number": 18,
+                    "content": "\u00a77java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                },
+                {
+                    "number": 19,
+                    "content": "Caused by: java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [main\/INFO] [STDOUT\/]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[13:28:55] [main\/INFO] [STDOUT\/]: [net.minecraft.crash.CrashReport:func_85057_a:196]: Negative index in crash report handler (16\/18)"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:55] [main\/FATAL] [ne.mi.fm.se.ServerModLoader\/]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[13:28:55] [main\/FATAL] [ne.mi.fm.se.ServerModLoader\/]: Crash report saved to .\/crash-reports\/crash-2026-12-01_13.28.55-fml.txt"
+                },
+                {
+                    "number": 22,
+                    "content": "---- Minecraft Crash Report ----"
+                },
+                {
+                    "number": 23,
+                    "content": "\/\/ Don't do that."
+                },
+                {
+                    "number": 24,
+                    "content": ""
+                },
+                {
+                    "number": 25,
+                    "content": "Time: 01.12.26 13:28"
+                },
+                {
+                    "number": 26,
+                    "content": "Description: Mod loading error has occurred"
+                },
+                {
+                    "number": 27,
+                    "content": ""
+                },
+                {
+                    "number": 28,
+                    "content": "java.lang.Exception: Mod Loading has failed"
+                },
+                {
+                    "number": 29,
+                    "content": ""
+                },
+                {
+                    "number": 30,
+                    "content": ""
+                },
+                {
+                    "number": 31,
+                    "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                },
+                {
+                    "number": 32,
+                    "content": "---------------------------------------------------------------------------------------"
+                },
+                {
+                    "number": 33,
+                    "content": ""
+                },
+                {
+                    "number": 34,
+                    "content": "-- Head --"
+                },
+                {
+                    "number": 35,
+                    "content": "Thread: main"
+                },
+                {
+                    "number": 36,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 37,
+                    "content": "-- MOD testa --"
+                },
+                {
+                    "number": 38,
+                    "content": "Details:"
+                },
+                {
+                    "number": 39,
+                    "content": "\tMod File: testa.jar"
+                },
+                {
+                    "number": 40,
+                    "content": "\tFailure message: Test TESTA has class loading errors"
+                },
+                {
+                    "number": 41,
+                    "content": "\t\tjava.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                },
+                {
+                    "number": 42,
+                    "content": "\tMod Version: 1.0.0"
+                },
+                {
+                    "number": 43,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 44,
+                    "content": "\tException message: java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                },
+                {
+                    "number": 45,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 46,
+                    "content": ""
+                },
+                {
+                    "number": 47,
+                    "content": ""
+                },
+                {
+                    "number": 48,
+                    "content": "-- System Details --"
+                },
+                {
+                    "number": 49,
+                    "content": "Details:"
+                },
+                {
+                    "number": 50,
+                    "content": "\tMinecraft Version: 1.16.5"
+                },
+                {
+                    "number": 51,
+                    "content": "\tMinecraft Version ID: 1.16.5"
+                },
+                {
+                    "number": 52,
+                    "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                },
+                {
+                    "number": 53,
+                    "content": "\tJava Version: 1.8.0_514, Azul Systems, Inc."
+                },
+                {
+                    "number": 54,
+                    "content": "\tJava VM Version: OpenJDK 64-Bit Server VM (mixed mode), Azul Systems, Inc."
+                },
+                {
+                    "number": 55,
+                    "content": "\tMemory: 342928608 bytes (327 MB) \/ 756547584 bytes (721 MB) up to 954728448 bytes (910 MB)"
+                },
+                {
+                    "number": 56,
+                    "content": "\tCPUs: 18"
+                },
+                {
+                    "number": 57,
+                    "content": "\tJVM Flags: 1 total; -Xmx1G"
+                },
+                {
+                    "number": 58,
+                    "content": "\tModLauncher: 8.1.3+8.1.3+main-8.1.x.c94d18ec"
+                },
+                {
+                    "number": 59,
+                    "content": "\tModLauncher launch target: fmlserver"
+                },
+                {
+                    "number": 60,
+                    "content": "\tModLauncher naming: srg"
+                },
+                {
+                    "number": 61,
+                    "content": "\tModLauncher services: "
+                },
+                {
+                    "number": 62,
+                    "content": "\t\t\/mixin-0.8.4.jar mixin PLUGINSERVICE "
+                },
+                {
+                    "number": 63,
+                    "content": "\t\t\/eventbus-4.0.0.jar eventbus PLUGINSERVICE "
+                },
+                {
+                    "number": 64,
+                    "content": "\t\t\/forge-1.16.5-36.2.42.jar object_holder_definalize PLUGINSERVICE "
+                },
+                {
+                    "number": 65,
+                    "content": "\t\t\/forge-1.16.5-36.2.42.jar runtime_enum_extender PLUGINSERVICE "
+                },
+                {
+                    "number": 66,
+                    "content": "\t\t\/accesstransformers-3.0.1.jar accesstransformer PLUGINSERVICE "
+                },
+                {
+                    "number": 67,
+                    "content": "\t\t\/forge-1.16.5-36.2.42.jar capability_inject_definalize PLUGINSERVICE "
+                },
+                {
+                    "number": 68,
+                    "content": "\t\t\/forge-1.16.5-36.2.42.jar runtimedistcleaner PLUGINSERVICE "
+                },
+                {
+                    "number": 69,
+                    "content": "\t\t\/mixin-0.8.4.jar mixin TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 70,
+                    "content": "\t\t\/forge-1.16.5-36.2.42.jar fml TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 71,
+                    "content": "\tFML: 36.2"
+                },
+                {
+                    "number": 72,
+                    "content": "\tForge: net.minecraftforge:36.2.42"
+                },
+                {
+                    "number": 73,
+                    "content": "\tFML Language Providers: "
+                },
+                {
+                    "number": 74,
+                    "content": "\t\tjavafml@36.2"
+                },
+                {
+                    "number": 75,
+                    "content": "\t\tminecraft@1"
+                },
+                {
+                    "number": 76,
+                    "content": "\tMod List: "
+                },
+                {
+                    "number": 77,
+                    "content": "\t\tforge-1.16.5-36.2.42-server.jar                   |Minecraft                     |minecraft                     |1.16.5              |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 78,
+                    "content": "\t\tforge-1.16.5-36.2.42-universal.jar                |Forge                         |forge                         |36.2.42             |NONE      |Manifest: 22:af:21:d8:19:82:7f:93:94:fe:2b:ac:b7:e4:41:57:68:39:87:b1:a7:5c:c6:44:f9:25:74:21:14:f5:0d:90"
+                },
+                {
+                    "number": 79,
+                    "content": "\t\ttesta.jar                                         |Test TESTA                    |testa                         |1.0.0               |NONE      |Manifest: NOSIGNATURE[13:28:55] [main\/FATAL] [minecraft\/Main]: Failed to start the minecraft server"
+                },
+                {
+                    "number": 80,
+                    "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 81,
+                    "content": "\tTest TESTA has class loading errors"
+                },
+                {
+                    "number": 82,
+                    "content": "\u00a77java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                },
+                {
+                    "number": 83,
+                    "content": "]"
+                },
+                {
+                    "number": 84,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod 'Test TESTA' requires Java version 16 or later to run.",
+                "counter": 4,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:28:55] [main\/FATAL] [ne.mi.fm.ja.FMLJavaModLanguageProvider\/LOADING]:",
+                    "lines": [
+                        {
+                            "number": 11,
+                            "content": "[13:28:55] [main\/FATAL] [ne.mi.fm.ja.FMLJavaModLanguageProvider\/LOADING]: Failed to build mod"
+                        },
+                        {
+                            "number": 12,
+                            "content": "java.lang.reflect.InvocationTargetException: null"
+                        },
+                        {
+                            "number": 13,
+                            "content": "Caused by: net.minecraftforge.fml.ModLoadingException: Test TESTA has class loading errors"
+                        },
+                        {
+                            "number": 14,
+                            "content": "\u00a77java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                        },
+                        {
+                            "number": 15,
+                            "content": "Caused by: java.lang.UnsupportedClassVersionError: testmod\/testa\/Main has been compiled by a more recent version of the Java Runtime (class file version 60.0), this version of the Java Runtime only recognizes class file versions up to 52.0"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Change your Java version to 16 or later."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.16.5",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 36.2.42, --fml.mcpVersion, 20210115.111550, --fml.mcVersion, 1.16.5, --fml.forgeGroup, net.minecraftforge, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.16.5"
+            },
+            {
+                "message": "Forge version: 36.2.42",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 36.2.42, --fml.mcpVersion, 20210115.111550, --fml.mcVersion, 1.16.5, --fml.forgeGroup, net.minecraftforge, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "36.2.42"
+            },
+            {
+                "message": "Java version: 1.8.0_514",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:28:47] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 8.1.3+8.1.3+main-8.1.x.c94d18ec starting: java version 1.8.0_514 by Azul Systems, Inc."
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_514"
+            }
+        ]
+    }
+}
