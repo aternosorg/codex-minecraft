@@ -1,0 +1,816 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release"
+                },
+                {
+                    "number": 2,
+                    "content": "WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release"
+                },
+                {
+                    "number": 3,
+                    "content": "WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release"
+                },
+                {
+                    "number": 4,
+                    "content": "WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release"
+                },
+                {
+                    "number": 5,
+                    "content": "WARN StatusConsoleListener Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:38:07] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:38:07] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:38:07] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:38:07] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]: Error during early discovery"
+                },
+                {
+                    "number": 15,
+                    "content": "java.util.zip.ZipException: zip END header not found"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forge_server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[13:38:07] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:\/\/\/server\/libraries\/org\/spongepowered\/mixin\/0.8.7\/mixin-0.8.7.jar!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[13:38:07] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:38:07] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[13:38:07] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forge_server' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:38:07] [main\/WARN] [os.ut.FileUtil\/]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[13:38:07] [main\/WARN] [os.ut.FileUtil\/]: Configuration conflict: there is more than one oshi.properties file on the classpath: [jar:file:\/\/\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.properties, jar:file:\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.properties, jar:file:\/\/\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.properties, jar:file:\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.properties]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:38:08] [main\/WARN] [os.ut.FileUtil\/]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[13:38:08] [main\/WARN] [os.ut.FileUtil\/]: Configuration conflict: there is more than one oshi.architecture.properties file on the classpath: [jar:file:\/\/\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties, jar:file:\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties, jar:file:\/\/\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties, jar:file:\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:38:10] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[13:38:10] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Error during pre-loading phase"
+                },
+                {
+                    "number": 23,
+                    "content": "net.minecraftforge.fml.ModLoadingException: Failed to create secure jar for \"\/server\/mods\/testa.jar\" - zip END header not found"
+                },
+                {
+                    "number": 24,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 25,
+                    "content": "  net.minecraft.server.Bootstrap"
+                },
+                {
+                    "number": 26,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 27,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 28,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 29,
+                    "content": "  net.minecraft.world.food.FoodProperties$Builder"
+                },
+                {
+                    "number": 30,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 31,
+                    "content": "  net.minecraft.world.food.Foods"
+                },
+                {
+                    "number": 32,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 33,
+                    "content": "  net.minecraft.world.item.Item"
+                },
+                {
+                    "number": 34,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 35,
+                    "content": "  net.minecraft.world.item.ItemStack"
+                },
+                {
+                    "number": 36,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 37,
+                    "content": "  net.minecraft.world.item.Items"
+                },
+                {
+                    "number": 38,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 39,
+                    "content": "    PLUGIN: object_holder_definalize:AFTER"
+                },
+                {
+                    "number": 40,
+                    "content": "  net.minecraft.world.level.block.ComposterBlock"
+                },
+                {
+                    "number": 41,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 42,
+                    "content": "  net.minecraftforge.common.ForgeHooks"
+                },
+                {
+                    "number": 43,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 44,
+                    "content": "  net.minecraftforge.event.ForgeEventFactory"
+                },
+                {
+                    "number": 45,
+                    "content": "    REASON: classloading"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:38:10] [main\/WARN] [os.ut.FileUtil\/]:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "[13:38:10] [main\/WARN] [os.ut.FileUtil\/]: Configuration conflict: there is more than one oshi.architecture.properties file on the classpath: [jar:file:\/\/\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties, jar:file:\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties, jar:file:\/\/\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties, jar:file:\/server\/libraries\/com\/github\/oshi\/oshi-core\/6.4.10\/oshi-core-6.4.10.jar!\/oshi.architecture.properties]"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:38:11] [main\/ERROR] [minecraft\/CrashReport]:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "[13:38:11] [main\/ERROR] [minecraft\/CrashReport]: Negative index in crash report handler (21\/23)"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:38:11] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "[13:38:11] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]: Crash report saved to .\/crash-reports\/crash-2026-12-01_13.38.11-fml.txt"
+                },
+                {
+                    "number": 49,
+                    "content": "---- Minecraft Crash Report ----"
+                },
+                {
+                    "number": 50,
+                    "content": "\/\/ Everything's going to plan. No, really, that was supposed to happen."
+                },
+                {
+                    "number": 51,
+                    "content": ""
+                },
+                {
+                    "number": 52,
+                    "content": "Time: 2026-12-01 13:38:11"
+                },
+                {
+                    "number": 53,
+                    "content": "Description: Mod loading error has occurred"
+                },
+                {
+                    "number": 54,
+                    "content": ""
+                },
+                {
+                    "number": 55,
+                    "content": "java.lang.Exception: Mod Loading has failed"
+                },
+                {
+                    "number": 56,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 57,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 58,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 59,
+                    "content": "  net.minecraftforge.logging.CrashReportExtender"
+                },
+                {
+                    "number": 60,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 61,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 62,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 63,
+                    "content": ""
+                },
+                {
+                    "number": 64,
+                    "content": ""
+                },
+                {
+                    "number": 65,
+                    "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                },
+                {
+                    "number": 66,
+                    "content": "---------------------------------------------------------------------------------------"
+                },
+                {
+                    "number": 67,
+                    "content": ""
+                },
+                {
+                    "number": 68,
+                    "content": "-- Head --"
+                },
+                {
+                    "number": 69,
+                    "content": "Thread: main"
+                },
+                {
+                    "number": 70,
+                    "content": "Suspected Mods: NONE"
+                },
+                {
+                    "number": 71,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 72,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 73,
+                    "content": "  net.minecraftforge.logging.CrashReportExtender"
+                },
+                {
+                    "number": 74,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 75,
+                    "content": "-- NO MOD INFO AVAILABLE --"
+                },
+                {
+                    "number": 76,
+                    "content": "Details:"
+                },
+                {
+                    "number": 77,
+                    "content": "\tMod File: NO FILE INFO"
+                },
+                {
+                    "number": 78,
+                    "content": "\tFailure message: Failed to create secure jar for \"\/server\/mods\/testa.jar\" - zip END header not found"
+                },
+                {
+                    "number": 79,
+                    "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                },
+                {
+                    "number": 80,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 81,
+                    "content": "\tException message: MISSING EXCEPTION MESSAGE"
+                },
+                {
+                    "number": 82,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 83,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 84,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 85,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 86,
+                    "content": "  net.minecraftforge.logging.CrashReportExtender"
+                },
+                {
+                    "number": 87,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 88,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 89,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 90,
+                    "content": ""
+                },
+                {
+                    "number": 91,
+                    "content": ""
+                },
+                {
+                    "number": 92,
+                    "content": "-- System Details --"
+                },
+                {
+                    "number": 93,
+                    "content": "Details:"
+                },
+                {
+                    "number": 94,
+                    "content": "\tMinecraft Version: 1.21.1"
+                },
+                {
+                    "number": 95,
+                    "content": "\tMinecraft Version ID: 1.21.1"
+                },
+                {
+                    "number": 96,
+                    "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                },
+                {
+                    "number": 97,
+                    "content": "\tJava Version: 21.0.13.1, Homebrew"
+                },
+                {
+                    "number": 98,
+                    "content": "\tJava VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew"
+                },
+                {
+                    "number": 99,
+                    "content": "\tMemory: 26822952 bytes (25 MiB) \/ 232783872 bytes (222 MiB) up to 1073741824 bytes (1024 MiB)"
+                },
+                {
+                    "number": 100,
+                    "content": "\tCPUs: 18"
+                },
+                {
+                    "number": 101,
+                    "content": "\tProcessor Vendor: Apple Inc."
+                },
+                {
+                    "number": 102,
+                    "content": "\tProcessor Name: Apple M5 Pro"
+                },
+                {
+                    "number": 103,
+                    "content": "\tIdentifier: Apple Inc. Family 0x1b588bb3 Model 0 Stepping 0"
+                },
+                {
+                    "number": 104,
+                    "content": "\tMicroarchitecture: ARM64 SoC: Firestorm + Icestorm"
+                },
+                {
+                    "number": 105,
+                    "content": "\tFrequency (GHz): 0.00"
+                },
+                {
+                    "number": 106,
+                    "content": "\tNumber of physical packages: 1"
+                },
+                {
+                    "number": 107,
+                    "content": "\tNumber of physical CPUs: 18"
+                },
+                {
+                    "number": 108,
+                    "content": "\tNumber of logical CPUs: 18"
+                },
+                {
+                    "number": 109,
+                    "content": "\tGraphics card #0 name: Apple M5 Pro"
+                },
+                {
+                    "number": 110,
+                    "content": "\tGraphics card #0 vendor: Apple (0x106b)"
+                },
+                {
+                    "number": 111,
+                    "content": "\tGraphics card #0 VRAM (MiB): 0.00"
+                },
+                {
+                    "number": 112,
+                    "content": "\tGraphics card #0 deviceId: unknown"
+                },
+                {
+                    "number": 113,
+                    "content": "\tGraphics card #0 versionInfo: unknown"
+                },
+                {
+                    "number": 114,
+                    "content": "\tMemory slot #0 capacity (MiB): 0.00"
+                },
+                {
+                    "number": 115,
+                    "content": "\tMemory slot #0 clockSpeed (GHz): 0.00"
+                },
+                {
+                    "number": 116,
+                    "content": "\tMemory slot #0 type: unknown"
+                },
+                {
+                    "number": 117,
+                    "content": "\tVirtual memory max (MiB): 35840.00"
+                },
+                {
+                    "number": 118,
+                    "content": "\tVirtual memory used (MiB): 29823.66"
+                },
+                {
+                    "number": 119,
+                    "content": "\tSwap memory total (MiB): 11264.00"
+                },
+                {
+                    "number": 120,
+                    "content": "\tSwap memory used (MiB): 9977.13"
+                },
+                {
+                    "number": 121,
+                    "content": "\tSpace in storage for jna.tmpdir (MiB): <path not set>"
+                },
+                {
+                    "number": 122,
+                    "content": "\tSpace in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>"
+                },
+                {
+                    "number": 123,
+                    "content": "\tSpace in storage for io.netty.native.workdir (MiB): <path not set>"
+                },
+                {
+                    "number": 124,
+                    "content": "\tSpace in storage for java.io.tmpdir (MiB): available: 165717.61, total: 948534.19"
+                },
+                {
+                    "number": 125,
+                    "content": "\tSpace in storage for workdir (MiB): available: 165717.61, total: 948534.19"
+                },
+                {
+                    "number": 126,
+                    "content": "\tJVM Flags: 1 total; -Xmx1G"
+                },
+                {
+                    "number": 127,
+                    "content": "\tModLauncher: 10.2.4"
+                },
+                {
+                    "number": 128,
+                    "content": "\tModLauncher launch target: forge_server"
+                },
+                {
+                    "number": 129,
+                    "content": "\tModLauncher naming: mcp"
+                },
+                {
+                    "number": 130,
+                    "content": "\tModLauncher services: "
+                },
+                {
+                    "number": 131,
+                    "content": "\t\t\/ slf4jfixer PLUGINSERVICE "
+                },
+                {
+                    "number": 132,
+                    "content": "\t\t\/ runtimedistcleaner PLUGINSERVICE "
+                },
+                {
+                    "number": 133,
+                    "content": "\t\t\/ runtime_enum_extender PLUGINSERVICE "
+                },
+                {
+                    "number": 134,
+                    "content": "\t\t\/ object_holder_definalize PLUGINSERVICE "
+                },
+                {
+                    "number": 135,
+                    "content": "\t\t\/ capability_token_subclass PLUGINSERVICE "
+                },
+                {
+                    "number": 136,
+                    "content": "\t\t\/ accesstransformer PLUGINSERVICE "
+                },
+                {
+                    "number": 137,
+                    "content": "\t\t\/ eventbus PLUGINSERVICE "
+                },
+                {
+                    "number": 138,
+                    "content": "\t\t\/ mixin PLUGINSERVICE "
+                },
+                {
+                    "number": 139,
+                    "content": "\t\t\/ fml TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 140,
+                    "content": "\t\t\/ mixin TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 141,
+                    "content": "\tFML Language Providers: "
+                },
+                {
+                    "number": 142,
+                    "content": "\t\tminecraft@1.0"
+                },
+                {
+                    "number": 143,
+                    "content": "\t\tlowcodefml@52"
+                },
+                {
+                    "number": 144,
+                    "content": "\t\tjavafml@52.1.21"
+                },
+                {
+                    "number": 145,
+                    "content": "\tMod List: "
+                },
+                {
+                    "number": 146,
+                    "content": "\t\tforge-1.21.1-52.1.21-server.jar                   |Minecraft                     |minecraft                     |1.21.1              |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 147,
+                    "content": "\t\tforge-1.21.1-52.1.21-universal.jar                |Forge                         |forge                         |52.1.21             |NONE      |Manifest: 84:CE:76:E8:45:35:E4:0E:63:86:DF:47:59:80:0F:67:6C:C1:5F:6E:5F:4D:B3:54:47:1A:9F:7F:ED:5E:F2:90[13:38:11] [main\/ERROR] [minecraft\/Main]: Failed to start the minecraft server"
+                },
+                {
+                    "number": 148,
+                    "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 149,
+                    "content": "\tFailed to create secure jar for \"\/server\/mods\/testa.jar\" - zip END header not found"
+                },
+                {
+                    "number": 150,
+                    "content": "]"
+                },
+                {
+                    "number": 151,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 152,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 153,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 154,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 155,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 156,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "A file in the mods folder is corrupt or incomplete.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:38:07] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]:",
+                    "lines": [
+                        {
+                            "number": 14,
+                            "content": "[13:38:07] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]: Error during early discovery"
+                        },
+                        {
+                            "number": 15,
+                            "content": "java.util.zip.ZipException: zip END header not found"
+                        }
+                    ]
+                },
+                "solutions": []
+            }
+        ],
+        "information": [
+            {
+                "message": "Java version: 21.0.13.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 8,
+                            "content": "[13:38:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "21.0.13.1"
+            }
+        ]
+    }
+}

@@ -1,0 +1,183 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.18.2",
+    "title": "Forge 1.18.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:28:26,846 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 40.3.12, --fml.mcVersion, 1.18.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220404.173914, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 9.1.3+9.1.3+main.9b69c82a starting: java version 17.0.21.1 by Homebrew"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:26] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:28:26] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]: Zip Error when loading jar file \/server\/mods\/testa.jar"
+                },
+                {
+                    "number": 5,
+                    "content": "java.util.zip.ZipException: zip END header not found"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:26] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:28:26] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:\/server\/libraries\/org\/spongepowered\/mixin\/0.8.5\/mixin-0.8.5.jar%2314!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:27] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:28:27] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:27] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:28:27] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs"
+                },
+                {
+                    "number": 9,
+                    "content": "Exception in thread \"main\" cpw.mods.niofs.union.UnionFileSystem$UncheckedIOException: java.util.zip.ZipException: zip END header not found"
+                },
+                {
+                    "number": 10,
+                    "content": "Caused by: java.util.zip.ZipException: zip END header not found"
+                },
+                {
+                    "number": 11,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod file '\/server\/mods\/testa.jar' is corrupt or incomplete.",
+                "counter": 2,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:28:26] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]:",
+                    "lines": [
+                        {
+                            "number": 4,
+                            "content": "[13:28:26] [main\/ERROR] [ne.mi.fm.lo.ModDirTransformerDiscoverer\/]: Zip Error when loading jar file \/server\/mods\/testa.jar"
+                        },
+                        {
+                            "number": 5,
+                            "content": "java.util.zip.ZipException: zip END header not found"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testa.jar'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.18.2",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 40.3.12, --fml.mcVersion, 1.18.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220404.173914, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.18.2"
+            },
+            {
+                "message": "Forge version: 40.3.12",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 40.3.12, --fml.mcVersion, 1.18.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220404.173914, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "40.3.12"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:28:26] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 9.1.3+9.1.3+main.9b69c82a starting: java version 17.0.21.1 by Homebrew"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}
