@@ -1,0 +1,12 @@
+[21:25:47] [main/INFO] [FML/]: Forge Mod Loader version 11.15.1.2318 for Minecraft 1.8.9 loading
+[21:25:48] [main/INFO] [LaunchWrapper/]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}
+[21:25:49] [Server thread/INFO] [FML/]: MinecraftForge v11.15.1.2318 Initialized
+[21:25:49] [Server thread/INFO] [FML/]: Replaced 229 ore recipies
+[21:25:49] [Server thread/INFO] [FML/]: Found 0 mods from the command line. Injecting into mod discoverer
+[21:25:49] [Server thread/INFO] [FML/]: Searching /server/mods for mods
+[21:25:49] [Server thread/INFO] [FML/]: Forge Mod Loader has identified 3 mods to load
+[21:25:50] [Server thread/INFO] [FML/]: Forge Mod Loader has successfully loaded 3 mods
+[21:25:50] [Server thread/INFO] [fml.ModTracker/]: This world was saved with mod Forge version 12.16.1.1938 and it is now at version 11.15.1.2318, things may not work well
+[21:25:50] [Server thread/INFO] [FML/]: Injecting existing block and item data into this server instance
+[21:25:50] [Server thread/ERROR] [FML/]: An unknown persistent registry type "minecraft:potiontypes" has been encountered. This Forge instance cannot understand it.
+[21:25:50] [Server thread/INFO] [FML/]: The state engine was in incorrect state SERVER_STARTING and forced into state SERVER_STOPPED. Errors may have been discarded.

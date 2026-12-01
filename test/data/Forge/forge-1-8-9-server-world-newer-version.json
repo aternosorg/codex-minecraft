@@ -1,0 +1,231 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.8.9",
+    "title": "Forge 1.8.9 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:47] [main\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[21:25:47] [main\/INFO] [FML\/]: Forge Mod Loader version 11.15.1.2318 for Minecraft 1.8.9 loading"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:48] [main\/INFO] [LaunchWrapper\/]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[21:25:48] [main\/INFO] [LaunchWrapper\/]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:49] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[21:25:49] [Server thread\/INFO] [FML\/]: MinecraftForge v11.15.1.2318 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:49] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[21:25:49] [Server thread\/INFO] [FML\/]: Replaced 229 ore recipies"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:49] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[21:25:49] [Server thread\/INFO] [FML\/]: Found 0 mods from the command line. Injecting into mod discoverer"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:49] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[21:25:49] [Server thread\/INFO] [FML\/]: Searching \/server\/mods for mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:49] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[21:25:49] [Server thread\/INFO] [FML\/]: Forge Mod Loader has identified 3 mods to load"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:50] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[21:25:50] [Server thread\/INFO] [FML\/]: Forge Mod Loader has successfully loaded 3 mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:50] [Server thread\/INFO] [fml.ModTracker\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[21:25:50] [Server thread\/INFO] [fml.ModTracker\/]: This world was saved with mod Forge version 12.16.1.1938 and it is now at version 11.15.1.2318, things may not work well"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:50] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[21:25:50] [Server thread\/INFO] [FML\/]: Injecting existing block and item data into this server instance"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[21:25:50] [Server thread\/ERROR] [FML\/]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[21:25:50] [Server thread\/ERROR] [FML\/]: An unknown persistent registry type \"minecraft:potiontypes\" has been encountered. This Forge instance cannot understand it."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:25:50] [Server thread\/INFO] [FML\/]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[21:25:50] [Server thread\/INFO] [FML\/]: The state engine was in incorrect state SERVER_STARTING and forced into state SERVER_STOPPED. Errors may have been discarded."
+                },
+                {
+                    "number": 13,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "This world was saved with mod 'Forge' version 12.16.1.1938 and it is now at version 11.15.1.2318.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[21:25:50] [Server thread\/INFO] [fml.ModTracker\/]:",
+                    "lines": [
+                        {
+                            "number": 9,
+                            "content": "[21:25:50] [Server thread\/INFO] [fml.ModTracker\/]: This world was saved with mod Forge version 12.16.1.1938 and it is now at version 11.15.1.2318, things may not work well"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'Forge' with version 12.16.1.1938."
+                    },
+                    {
+                        "message": "Do nothing. This problem might fix itself."
+                    }
+                ]
+            },
+            {
+                "message": "The world contains the registry type 'minecraft:potiontypes', which this Forge version does not know, so the server cannot load it. The world was probably saved with a newer version.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[21:25:50] [Server thread\/ERROR] [FML\/]:",
+                    "lines": [
+                        {
+                            "number": 11,
+                            "content": "[21:25:50] [Server thread\/ERROR] [FML\/]: An unknown persistent registry type \"minecraft:potiontypes\" has been encountered. This Forge instance cannot understand it."
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install a different Forge version."
+                    },
+                    {
+                        "message": "Generate a new world."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.8.9",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[21:25:47] [main\/INFO] [FML\/]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[21:25:47] [main\/INFO] [FML\/]: Forge Mod Loader version 11.15.1.2318 for Minecraft 1.8.9 loading"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.8.9"
+            },
+            {
+                "message": "Forge version: 11.15.1.2318",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[21:25:49] [Server thread\/INFO] [FML\/]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[21:25:49] [Server thread\/INFO] [FML\/]: MinecraftForge v11.15.1.2318 Initialized"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "11.15.1.2318"
+            }
+        ]
+    }
+}
