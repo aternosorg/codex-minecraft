@@ -36,8 +36,9 @@ class ForgeModDependencyProblem extends ForgeModProblem
             'requires-mods' => '/The mod \S+ \(([^\)]+)\) requires mods \[([^\]]+)\] to be available/',
             'missing-mods-exception' => '/net\.minecraftforge\.fml\.common\.MissingModsException: Mod \S+ \((.+)\) requires (.+)/',
             'mod-loading-exception' => '/net\.minecraftforge\.fml\.ModLoadingException: Mod §.([^§]+)§. requires §.([^§]+)§. §.([^ §]+)[^§]*§./',
-            // whole lines are skipped possessively, so a long stack trace doesn't exhaust the backtrack limit
-            'loading-failed-exception' => '/net\.minecraftforge\.fml\.LoadingFailedException: Loading errors encountered: \[\n(?:.*+\n)*Mod §.([^§]+)§. requires §.([^§]+)§. §.([^ §]+)[^§]*§./'
+            // every requirement in the list of loading errors is on its own line, with or without indentation
+            // (a pattern that starts at the header of the list has to skip all lines in between and exhausts the JIT stack)
+            'loading-failed-exception' => '/^\h*Mod §.([^§]+)§. requires §.([^§]+)§. §.([^ §]+)[^§]*§./m'
         ];
     }
 

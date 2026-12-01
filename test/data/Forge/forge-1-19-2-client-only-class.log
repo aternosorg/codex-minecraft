@@ -1,0 +1,109 @@
+2026-12-01 13:47:53,305 main WARN Advanced terminal features are not available in this environment
+[13:47:53] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 43.5.2, --fml.mcVersion, 1.19.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220805.130853, nogui]
+[13:47:53] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.8+10.0.8+main.0ef7e830 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1
+[13:47:53] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/server/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2364!/ Service=ModLauncher Env=SERVER
+[13:47:53] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file /server/config/fml.toml is not correct. Correcting
+[13:47:53] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs
+[13:47:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/fmlcore/1.19.2-43.5.2/fmlcore-1.19.2-43.5.2.jar is missing mods.toml file
+[13:47:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/javafmllanguage/1.19.2-43.5.2/javafmllanguage-1.19.2-43.5.2.jar is missing mods.toml file
+[13:47:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/lowcodelanguage/1.19.2-43.5.2/lowcodelanguage-1.19.2-43.5.2.jar is missing mods.toml file
+[13:47:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /server/libraries/net/minecraftforge/mclanguage/1.19.2-43.5.2/mclanguage-1.19.2-43.5.2.jar is missing mods.toml file
+[13:47:53] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[13:47:54] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[13:47:55] [main/INFO] [minecraft/DataFixers]: Building unoptimized datafixer
+[13:47:56] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class testmod/testa/ClientHelper for invalid dist DEDICATED_SERVER
+[13:47:56] [modloading-worker-0/ERROR] [ne.mi.fm.ja.FMLModContainer/LOADING]: Failed to create mod instance. ModID: testa, class testmod.testa.Main
+java.lang.RuntimeException: Attempted to load class testmod/testa/ClientHelper for invalid dist DEDICATED_SERVER
+[13:47:56] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 43.5.2, for MC 1.19.2 with MCP 20220805.130853
+[13:47:56] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v43.5.2 Initialized
+[13:47:56] [main/FATAL] [ne.mi.fm.ModLoader/LOADING]: Failed to complete lifecycle event CONSTRUCT, 1 errors found
+Negative index in crash report handler (16/18)
+[13:47:57] [main/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID 2e470196-ee58-4b67-8475-64d7670fd2d6
+[13:47:57] [main/FATAL] [ne.mi.se.lo.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-01_13.47.57-fml.txt
+[13:47:57] [main/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID ffbec0f3-b648-479c-b65b-94db0e40b61e
+---- Minecraft Crash Report ----
+// Uh... Did I do that?
+
+Time: 2026-12-01 13:47:57
+Description: Mod loading error has occurred
+
+java.lang.Exception: Mod Loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: main
+Suspected Mods: NONE
+Stacktrace:
+-- MOD testa --
+Details:
+	Mod File: /server/mods/testa.jar
+	Failure message: Test TESTA (testa) has failed to load correctly
+		java.lang.RuntimeException: Attempted to load class testmod/testa/ClientHelper for invalid dist DEDICATED_SERVER
+	Mod Version: 1.0.0
+	Mod Issue URL: NOT PROVIDED
+	Exception message: java.lang.RuntimeException: Attempted to load class testmod/testa/ClientHelper for invalid dist DEDICATED_SERVER
+Stacktrace:
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.19.2
+	Minecraft Version ID: 1.19.2
+	Operating System: Mac OS X (aarch64) version 27.2.1
+	Java Version: 17.0.21.1, Homebrew
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew
+	Memory: 219506288 bytes (209 MiB) / 444596224 bytes (424 MiB) up to 1073741824 bytes (1024 MiB)
+	CPUs: 18
+	Processor Vendor: Apple Inc.
+	Processor Name: Apple M5 Pro
+	Identifier: Apple Inc. Family 0xf76c5b1a Model 0 Stepping 0
+	Microarchitecture: unknown
+	Frequency (GHz): 24.00
+	Number of physical packages: 1
+	Number of physical CPUs: 18
+	Number of logical CPUs: 18
+	Graphics card #0 name: Apple M5 Pro
+	Graphics card #0 vendor: Apple (0x106b)
+	Graphics card #0 VRAM (MB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Memory slot #0 capacity (MB): 0.00
+	Memory slot #0 clockSpeed (GHz): 0.00
+	Memory slot #0 type: unknown
+	Virtual memory max (MB): 33792.00
+	Virtual memory used (MB): 27143.73
+	Swap memory total (MB): 9216.00
+	Swap memory used (MB): 8448.56
+	JVM Flags: 1 total; -Xmx1G
+	ModLauncher: 10.0.8+10.0.8+main.0ef7e830
+	ModLauncher launch target: forgeserver
+	ModLauncher naming: srg
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.0.3.jar eventbus PLUGINSERVICE 
+		fmlloader-1.19.2-43.5.2.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.19.2-43.5.2.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.19.2-43.5.2.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.19.2-43.5.2.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.19.2-43.5.2.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.8.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.8.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		lowcodefml@null
+		javafml@null
+	Mod List: 
+		server-1.19.2-20220805.130853-srg.jar             |Minecraft                     |minecraft                     |1.19.2              |COMMON_SET|Manifest: NOSIGNATURE
+		forge-1.19.2-43.5.2-universal.jar                 |Forge                         |forge                         |43.5.2              |COMMON_SET|Manifest: NOSIGNATURE
+		testa.jar                                         |Test TESTA                    |testa                         |1.0.0               |ERROR     |Manifest: NOSIGNATURE
+	Crash Report UUID: ffbec0f3-b648-479c-b65b-94db0e40b61e
+	FML: 43.5
+	Forge: net.minecraftforge:43.5.2[13:47:57] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server
+net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: [
+	Test TESTA (testa) has failed to load correctly
+§7java.lang.RuntimeException: Attempted to load class testmod/testa/ClientHelper for invalid dist DEDICATED_SERVER
+]
