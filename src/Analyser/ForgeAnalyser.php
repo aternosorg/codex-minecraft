@@ -20,6 +20,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMultipleModulesExportPro
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgePtrLibDependencyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldMissingModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldModVersionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldUnidentifiedMappingsProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldUnknownRegistryTypeProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaModOutOfMemoryErrorProblem;
@@ -38,6 +39,7 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeWorldMissingModProblem::class);
         $this->addPossibleInsightClass(ForgeWorldModVersionProblem::class);
         $this->addPossibleInsightClass(ForgeWorldUnknownRegistryTypeProblem::class);
+        $this->addPossibleInsightClass(ForgeWorldUnidentifiedMappingsProblem::class);
         $this->addPossibleInsightClass(ForgeModDependencyProblem::class);
         $this->addPossibleInsightClass(ForgeModDuplicateProblem::class);
         $this->addPossibleInsightClass(ForgeModFatalProblem::class);

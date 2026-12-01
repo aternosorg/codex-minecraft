@@ -1,0 +1,365 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.20.1",
+    "title": "Forge 1.20.1 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]: Forge mod loading, version 47.4.29, for MC 1.20.1 with MCP 20230612.114412"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]: MinecraftForge v47.4.29 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:block"
+                },
+                {
+                    "number": 6,
+                    "content": "\tminecraft:chiseled_copper: 945"
+                },
+                {
+                    "number": 7,
+                    "content": "\tminecraft:chiseled_tuff: 917"
+                },
+                {
+                    "number": 8,
+                    "content": "\tminecraft:chiseled_tuff_bricks: 922"
+                },
+                {
+                    "number": 9,
+                    "content": "\tminecraft:copper_bulb: 998"
+                },
+                {
+                    "number": 10,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:entity_type"
+                },
+                {
+                    "number": 12,
+                    "content": "\tminecraft:breeze: 10"
+                },
+                {
+                    "number": 13,
+                    "content": "\tminecraft:wind_charge: 113"
+                },
+                {
+                    "number": 14,
+                    "content": ""
+                },
+                {
+                    "number": 15,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:item"
+                },
+                {
+                    "number": 17,
+                    "content": "\tminecraft:breeze_spawn_egg: 1010"
+                },
+                {
+                    "number": 18,
+                    "content": "\tminecraft:chiseled_copper: 95"
+                },
+                {
+                    "number": 19,
+                    "content": "\tminecraft:chiseled_tuff: 16"
+                },
+                {
+                    "number": 20,
+                    "content": "\tminecraft:chiseled_tuff_bricks: 25"
+                },
+                {
+                    "number": 21,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:memory_module_type"
+                },
+                {
+                    "number": 23,
+                    "content": "\tminecraft:breeze_jump_cooldown: 97"
+                },
+                {
+                    "number": 24,
+                    "content": "\tminecraft:breeze_jump_inhaling: 102"
+                },
+                {
+                    "number": 25,
+                    "content": "\tminecraft:breeze_jump_target: 103"
+                },
+                {
+                    "number": 26,
+                    "content": "\tminecraft:breeze_shoot: 98"
+                },
+                {
+                    "number": 27,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 28,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:sound_event"
+                },
+                {
+                    "number": 29,
+                    "content": "\tminecraft:block.copper_bulb.break: 310"
+                },
+                {
+                    "number": 30,
+                    "content": "\tminecraft:block.copper_bulb.fall: 314"
+                },
+                {
+                    "number": 31,
+                    "content": "\tminecraft:block.copper_bulb.hit: 313"
+                },
+                {
+                    "number": 32,
+                    "content": "\tminecraft:block.copper_bulb.place: 312"
+                },
+                {
+                    "number": 33,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:53:36] [main\/WARN] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 34,
+                    "content": "[13:53:36] [main\/WARN] [ne.mi.re.GameData\/REGISTRIES]: Forge Mod Loader detected missing registry entries."
+                },
+                {
+                    "number": 35,
+                    "content": ""
+                },
+                {
+                    "number": 36,
+                    "content": "There are 188 missing entries in this save."
+                },
+                {
+                    "number": 37,
+                    "content": "If you continue the missing entries will get removed."
+                },
+                {
+                    "number": 38,
+                    "content": "A world backup will be automatically created in your saves directory."
+                },
+                {
+                    "number": 39,
+                    "content": ""
+                },
+                {
+                    "number": 40,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: There are unidentified mappings in this world - we are going to attempt to process anyway"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:41] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[13:53:41] [Server thread\/INFO] [minecraft\/DedicatedServer]: Done (3.280s)! For help, type \"help\""
+                },
+                {
+                    "number": 43,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The world contains blocks, items or other entries that this Minecraft version does not know, probably because the world was saved with a newer version. Forge removes them from the world.",
+                "counter": 5,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:block"
+                        },
+                        {
+                            "number": 6,
+                            "content": "\tminecraft:chiseled_copper: 945"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\tminecraft:chiseled_tuff: 917"
+                        },
+                        {
+                            "number": 8,
+                            "content": "\tminecraft:chiseled_tuff_bricks: 922"
+                        },
+                        {
+                            "number": 9,
+                            "content": "\tminecraft:copper_bulb: 998"
+                        },
+                        {
+                            "number": 10,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install a different Forge version."
+                    },
+                    {
+                        "message": "Generate a new world."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.20.1",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.20.1"
+            },
+            {
+                "message": "Forge version: 47.4.29",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "47.4.29"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}

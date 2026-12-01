@@ -1,0 +1,268 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.20.1",
+    "title": "Forge 1.20.1 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]: Forge mod loading, version 47.4.29, for MC 1.20.1 with MCP 20230612.114412"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:53:35] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]: MinecraftForge v47.4.29 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:block"
+                },
+                {
+                    "number": 6,
+                    "content": "\texamplemod:example_block: 1001"
+                },
+                {
+                    "number": 7,
+                    "content": "\texamplemod:example_ore: 1002"
+                },
+                {
+                    "number": 8,
+                    "content": "\tothermod:other_block: 1010"
+                },
+                {
+                    "number": 9,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:item"
+                },
+                {
+                    "number": 11,
+                    "content": "\texamplemod:example_block: 1100"
+                },
+                {
+                    "number": 12,
+                    "content": "\texamplemod:example_ore: 1101"
+                },
+                {
+                    "number": 13,
+                    "content": "\texamplemod:example_pickaxe: 1102"
+                },
+                {
+                    "number": 14,
+                    "content": "\tothermod:other_block: 1110"
+                },
+                {
+                    "number": 15,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:53:36] [main\/WARN] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:53:36] [main\/WARN] [ne.mi.re.GameData\/REGISTRIES]: Forge Mod Loader detected missing registry entries."
+                },
+                {
+                    "number": 17,
+                    "content": ""
+                },
+                {
+                    "number": 18,
+                    "content": "There are 7 missing entries in this save."
+                },
+                {
+                    "number": 19,
+                    "content": "If you continue the missing entries will get removed."
+                },
+                {
+                    "number": 20,
+                    "content": "A world backup will be automatically created in your saves directory."
+                },
+                {
+                    "number": 21,
+                    "content": ""
+                },
+                {
+                    "number": 22,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: There are unidentified mappings in this world - we are going to attempt to process anyway"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:53:41] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[13:53:41] [Server thread\/INFO] [minecraft\/DedicatedServer]: Done (3.280s)! For help, type \"help\""
+                },
+                {
+                    "number": 25,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The world contains blocks, items or other entries of the mods 'examplemod', 'othermod', which are missing. Forge removes them from the world.",
+                "counter": 2,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[13:53:36] [main\/ERROR] [ne.mi.re.GameData\/REGISTRIES]: Unidentified mapping from registry minecraft:block"
+                        },
+                        {
+                            "number": 6,
+                            "content": "\texamplemod:example_block: 1001"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\texamplemod:example_ore: 1002"
+                        },
+                        {
+                            "number": 8,
+                            "content": "\tothermod:other_block: 1010"
+                        },
+                        {
+                            "number": 9,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'examplemod'."
+                    },
+                    {
+                        "message": "Install the mod 'othermod'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.20.1",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.20.1"
+            },
+            {
+                "message": "Forge version: 47.4.29",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "47.4.29"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:53:32] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}

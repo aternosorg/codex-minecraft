@@ -1,0 +1,42 @@
+[13:53:32] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[13:53:32] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1
+[13:53:35] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.29, for MC 1.20.1 with MCP 20230612.114412
+[13:53:35] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.29 Initialized
+[13:53:36] [main/ERROR] [ne.mi.re.GameData/REGISTRIES]: Unidentified mapping from registry minecraft:block
+	minecraft:chiseled_copper: 945
+	minecraft:chiseled_tuff: 917
+	minecraft:chiseled_tuff_bricks: 922
+	minecraft:copper_bulb: 998
+
+[13:53:36] [main/ERROR] [ne.mi.re.GameData/REGISTRIES]: Unidentified mapping from registry minecraft:entity_type
+	minecraft:breeze: 10
+	minecraft:wind_charge: 113
+
+
+[13:53:36] [main/ERROR] [ne.mi.re.GameData/REGISTRIES]: Unidentified mapping from registry minecraft:item
+	minecraft:breeze_spawn_egg: 1010
+	minecraft:chiseled_copper: 95
+	minecraft:chiseled_tuff: 16
+	minecraft:chiseled_tuff_bricks: 25
+
+[13:53:36] [main/ERROR] [ne.mi.re.GameData/REGISTRIES]: Unidentified mapping from registry minecraft:memory_module_type
+	minecraft:breeze_jump_cooldown: 97
+	minecraft:breeze_jump_inhaling: 102
+	minecraft:breeze_jump_target: 103
+	minecraft:breeze_shoot: 98
+
+[13:53:36] [main/ERROR] [ne.mi.re.GameData/REGISTRIES]: Unidentified mapping from registry minecraft:sound_event
+	minecraft:block.copper_bulb.break: 310
+	minecraft:block.copper_bulb.fall: 314
+	minecraft:block.copper_bulb.hit: 313
+	minecraft:block.copper_bulb.place: 312
+
+[13:53:36] [main/WARN] [ne.mi.re.GameData/REGISTRIES]: Forge Mod Loader detected missing registry entries.
+
+There are 188 missing entries in this save.
+If you continue the missing entries will get removed.
+A world backup will be automatically created in your saves directory.
+
+
+[13:53:36] [main/ERROR] [ne.mi.re.GameData/REGISTRIES]: There are unidentified mappings in this world - we are going to attempt to process anyway
+[13:53:41] [Server thread/INFO] [minecraft/DedicatedServer]: Done (3.280s)! For help, type "help"
