@@ -10,6 +10,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeCorruptModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfirmProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeInvalidModFileProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderMissingProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMissingDatapackModProblem;
@@ -54,6 +55,7 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgePtrLibDependencyProblem::class);
         $this->addPossibleInsightClass(ForgeMultipleModulesExportProblem::class);
         $this->addPossibleInsightClass(ForgeLanguageProviderVersionProblem::class);
+        $this->addPossibleInsightClass(ForgeLanguageProviderMissingProblem::class);
         $this->addPossibleInsightClass(ForgeMissingDatapackModProblem::class);
         $this->addPossibleInsightClass(ForgeClientOnlyModProblem::class);
         $this->addPossibleInsightClass(ForgeMixinApplyProblem::class);
