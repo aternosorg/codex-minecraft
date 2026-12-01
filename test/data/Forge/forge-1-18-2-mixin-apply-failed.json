@@ -1,0 +1,265 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.18.2",
+    "title": "Forge 1.18.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:33:38,378 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 40.3.12, --fml.mcVersion, 1.18.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220404.173914, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 9.1.3+9.1.3+main.9b69c82a starting: java version 17.0.21.1 by Homebrew"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:38] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:33:38] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:\/server\/libraries\/org\/spongepowered\/mixin\/0.8.5\/mixin-0.8.5.jar%2314!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/fmlcore\/1.18.2-40.3.12\/fmlcore-1.18.2-40.3.12.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/javafmllanguage\/1.18.2-40.3.12\/javafmllanguage-1.18.2-40.3.12.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/lowcodelanguage\/1.18.2-40.3.12\/lowcodelanguage-1.18.2-40.3.12.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:33:38] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/mclanguage\/1.18.2-40.3.12\/mclanguage-1.18.2-40.3.12.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:38] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:33:38] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:39] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:33:39] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:33:39] [main\/FATAL] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:33:39] [main\/FATAL] [mixin\/]: Mixin apply failed testmixin.mixins.json:BrokenMixin -> net.minecraft.server.MinecraftServer: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException Critical injection failure: @Inject annotation on test could not find any targets matching 'thisMethodDoesNotExist' in net.minecraft.server.MinecraftServer. No refMap loaded. [PREINJECT Applicator Phase -> testmixin.mixins.json:BrokenMixin -> Prepare Injections ->  -> handler$zza000$test(Lorg\/spongepowered\/asm\/mixin\/injection\/callback\/CallbackInfo;)V -> Parse]"
+                },
+                {
+                    "number": 14,
+                    "content": "org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: Critical injection failure: @Inject annotation on test could not find any targets matching 'thisMethodDoesNotExist' in net.minecraft.server.MinecraftServer. No refMap loaded. [PREINJECT Applicator Phase -> testmixin.mixins.json:BrokenMixin -> Prepare Injections ->  -> handler$zza000$test(Lorg\/spongepowered\/asm\/mixin\/injection\/callback\/CallbackInfo;)V -> Parse]"
+                },
+                {
+                    "number": 15,
+                    "content": "Exception in thread \"main\" org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered"
+                },
+                {
+                    "number": 16,
+                    "content": "Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [testmixin.mixins.json:BrokenMixin] from phase [DEFAULT] in config [testmixin.mixins.json] FAILED during APPLY"
+                },
+                {
+                    "number": 17,
+                    "content": "Caused by: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: Critical injection failure: @Inject annotation on test could not find any targets matching 'thisMethodDoesNotExist' in net.minecraft.server.MinecraftServer. No refMap loaded. [PREINJECT Applicator Phase -> testmixin.mixins.json:BrokenMixin -> Prepare Injections ->  -> handler$zza000$test(Lorg\/spongepowered\/asm\/mixin\/injection\/callback\/CallbackInfo;)V -> Parse]"
+                },
+                {
+                    "number": 18,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod with the mixin config 'testmixin.mixins.json' has a fatal error.",
+                "counter": 2,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:33:39] [main\/FATAL] [mixin\/]:",
+                    "lines": [
+                        {
+                            "number": 13,
+                            "content": "[13:33:39] [main\/FATAL] [mixin\/]: Mixin apply failed testmixin.mixins.json:BrokenMixin -> net.minecraft.server.MinecraftServer: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException Critical injection failure: @Inject annotation on test could not find any targets matching 'thisMethodDoesNotExist' in net.minecraft.server.MinecraftServer. No refMap loaded. [PREINJECT Applicator Phase -> testmixin.mixins.json:BrokenMixin -> Prepare Injections ->  -> handler$zza000$test(Lorg\/spongepowered\/asm\/mixin\/injection\/callback\/CallbackInfo;)V -> Parse]"
+                        },
+                        {
+                            "number": 14,
+                            "content": "org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: Critical injection failure: @Inject annotation on test could not find any targets matching 'thisMethodDoesNotExist' in net.minecraft.server.MinecraftServer. No refMap loaded. [PREINJECT Applicator Phase -> testmixin.mixins.json:BrokenMixin -> Prepare Injections ->  -> handler$zza000$test(Lorg\/spongepowered\/asm\/mixin\/injection\/callback\/CallbackInfo;)V -> Parse]"
+                        },
+                        {
+                            "number": 15,
+                            "content": "Exception in thread \"main\" org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered"
+                        },
+                        {
+                            "number": 16,
+                            "content": "Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [testmixin.mixins.json:BrokenMixin] from phase [DEFAULT] in config [testmixin.mixins.json] FAILED during APPLY"
+                        },
+                        {
+                            "number": 17,
+                            "content": "Caused by: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: Critical injection failure: @Inject annotation on test could not find any targets matching 'thisMethodDoesNotExist' in net.minecraft.server.MinecraftServer. No refMap loaded. [PREINJECT Applicator Phase -> testmixin.mixins.json:BrokenMixin -> Prepare Injections ->  -> handler$zza000$test(Lorg\/spongepowered\/asm\/mixin\/injection\/callback\/CallbackInfo;)V -> Parse]"
+                        },
+                        {
+                            "number": 18,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": []
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.18.2",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 40.3.12, --fml.mcVersion, 1.18.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220404.173914, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.18.2"
+            },
+            {
+                "message": "Forge version: 40.3.12",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 40.3.12, --fml.mcVersion, 1.18.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220404.173914, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "40.3.12"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:33:38] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 9.1.3+9.1.3+main.9b69c82a starting: java version 17.0.21.1 by Homebrew"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}

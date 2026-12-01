@@ -11,9 +11,12 @@ use Aternos\Codex\Minecraft\Translator\Translator;
  * A mixin of a mod could not be applied and the game crashed, usually because the mod
  * does not fit the installed Minecraft version or the version of the mod it changes.
  *
- * Only the fatal case is detected, where Mixin throws a MixinApplyError.
- * The "Mixin apply for mod X failed" line is not matched on its own, because Mixin also logs it as a warning
+ * Only the fatal case is detected, where Mixin throws a MixinApplyError or logs the failure at the fatal level.
+ * The "Mixin apply for mod X failed" line is not matched at other levels, because Mixin also logs it as a warning
  * for optional mixins that it skips, and the game keeps running then.
+ *
+ * Mixin only knows the mod of a mixin config when the loader tells it (Fabric Loader and the Fabric loader of Connector),
+ * Forge does not, so the problem names the mixin config then.
  */
 class ForgeMixinApplyProblem extends ForgeModProblem
 {
@@ -26,7 +29,15 @@ class ForgeMixinApplyProblem extends ForgeModProblem
      * Matches the error Mixin throws when a mixin fails to apply, e.g.
      * "Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [fabric-resource-loader-v0.mixins.json:ReloadableResourceManagerImplMixin from mod fabric_resource_loader_v0] from phase [DEFAULT] in config [fabric-resource-loader-v0.mixins.json] FAILED during APPLY"
      */
-    protected const string MIXIN_APPLY_ERROR = 'MixinApplyError: Mixin \[(?<mixinConfig>[^:\]\n]+):[^ \]\n]+ from mod (?<modId>[^\]\n]+)\] from phase';
+    protected const string MIXIN_APPLY_ERROR = 'MixinApplyError: Mixin \[(?<mixinConfig>[^:\]\n]+):[^ \]\n]+(?: from mod (?<modId>[^\]\n]+))?\] from phase';
+
+    /**
+     * Matches the line Mixin logs at the fatal level for a mixin that is required, e.g.
+     * "[main/FATAL] [mixin/]: Mixin apply failed testmixin.mixins.json:BrokenMixin -> net.minecraft.server.MinecraftServer: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException Critical injection failure: …"
+     * or with the mod: "[main/FATAL] [mixin/]: Mixin apply for mod fabric-api failed fabric-resource-loader-v0.mixins.json:ReloadableResourceManagerImplMixin -> net.minecraft.class_3304: …"
+     * The same line is a warning for an optional mixin that is skipped, so the level has to be fatal.
+     */
+    protected const string MIXIN_APPLY_FAILED = '\/FATAL\] \[mixin\/\]: Mixin apply (?:for mod (?<modId>\S+) )?failed (?<mixinConfig>[^:\s]+):\S+ -> ';
 
     protected string $mixinConfig;
 
@@ -47,7 +58,8 @@ class ForgeMixinApplyProblem extends ForgeModProblem
     public static function getPatterns(): array
     {
         return [
-            '/' . static::MIXIN_APPLY_ERROR . '/'
+            'apply-error' => '/' . static::MIXIN_APPLY_ERROR . '/',
+            'apply-failed' => '/' . static::MIXIN_APPLY_FAILED . '/'
         ];
     }
 
@@ -57,7 +69,7 @@ class ForgeMixinApplyProblem extends ForgeModProblem
     public function setMatches(array $matches, mixed $patternKey): void
     {
         $this->mixinConfig = $matches['mixinConfig'];
-        $this->modName = $matches['modId'];
+        $this->modName = ($matches['modId'] ?? '') !== '' ? $matches['modId'] : static::UNKNOWN_MOD_ID;
 
         if ($this->isModUnknown()) {
             return;
