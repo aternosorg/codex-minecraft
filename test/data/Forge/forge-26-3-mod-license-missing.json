@@ -1,0 +1,882 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "WARNING: A terminally deprecated method in sun.misc.Unsafe has been called"
+                },
+                {
+                    "number": 2,
+                    "content": "WARNING: sun.misc.Unsafe::objectFieldOffset has been called by net.minecraftforge.unsafe.UnsafeHacks (file:\/server\/libraries\/net\/minecraftforge\/unsafe\/0.9.2\/unsafe-0.9.2.jar)"
+                },
+                {
+                    "number": 3,
+                    "content": "WARNING: Please consider reporting this to the maintainers of class net.minecraftforge.unsafe.UnsafeHacks"
+                },
+                {
+                    "number": 4,
+                    "content": "WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release"
+                },
+                {
+                    "number": 5,
+                    "content": "2026-12-01T12:42:59.013798Z main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: JVM identified as Oracle Corporation Java HotSpot(TM) 64-Bit Server VM 25.0.5.1+4-LTS-20"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.6 starting: java version 25.0.5.1 by Oracle Corporation; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:42:59] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:42:59] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forge_server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[13:42:59] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:\/\/\/server\/libraries\/org\/spongepowered\/mixin\/0.8.7\/mixin-0.8.7.jar!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:42:59] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:42:59] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[13:42:59] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forge_server' with arguments [nogui]"
+                },
+                {
+                    "number": 18,
+                    "content": "WARNING: A restricted method in java.lang.System has been called"
+                },
+                {
+                    "number": 19,
+                    "content": "WARNING: java.lang.System::load has been called by com.sun.jna.Native in module com.sun.jna (jar:file:\/\/\/server\/libraries\/net\/java\/dev\/jna\/jna\/5.17.0\/jna-5.17.0.jar!\/)"
+                },
+                {
+                    "number": 20,
+                    "content": "WARNING: Use --enable-native-access=com.sun.jna to avoid a warning for callers in this module"
+                },
+                {
+                    "number": 21,
+                    "content": "WARNING: Restricted methods will be blocked in a future release unless native access is enabled"
+                },
+                {
+                    "number": 22,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:42:59] [main\/WARN] [os.so.os.ma.MacOperatingSystem\/]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[13:42:59] [main\/WARN] [os.so.os.ma.MacOperatingSystem\/]: Unable to parse version 27.2 to a codename."
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:43:01] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[13:43:01] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Error during pre-loading phase"
+                },
+                {
+                    "number": 25,
+                    "content": "net.minecraftforge.fml.ModLoadingException: Missing License Information in file file:\/\/\/server\/mods\/testa.jar"
+                },
+                {
+                    "number": 26,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 27,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 28,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 29,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 30,
+                    "content": "    REASON: classloading"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:43:01] [main\/WARN] [os.so.os.ma.MacOperatingSystem\/]:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "[13:43:01] [main\/WARN] [os.so.os.ma.MacOperatingSystem\/]: Unable to parse version 27.2 to a codename."
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:43:01] [main\/ERROR] [minecraft\/CrashReport]:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "[13:43:01] [main\/ERROR] [minecraft\/CrashReport]: Negative index in crash report handler (21\/23)"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:43:01] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "[13:43:01] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]: Crash report saved to .\/crash-reports\/crash-2026-12-01_13.43.01-fml.txt"
+                },
+                {
+                    "number": 34,
+                    "content": "---- Minecraft Crash Report ----"
+                },
+                {
+                    "number": 35,
+                    "content": "\/\/ You're mean."
+                },
+                {
+                    "number": 36,
+                    "content": ""
+                },
+                {
+                    "number": 37,
+                    "content": "Time: 2026-12-01 13:43:01"
+                },
+                {
+                    "number": 38,
+                    "content": "Description: Mod loading error has occurred"
+                },
+                {
+                    "number": 39,
+                    "content": ""
+                },
+                {
+                    "number": 40,
+                    "content": "java.lang.Exception: Mod Loading has failed"
+                },
+                {
+                    "number": 41,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 42,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 43,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 44,
+                    "content": "  net.minecraftforge.logging.CrashReportExtender"
+                },
+                {
+                    "number": 45,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 46,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 47,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 48,
+                    "content": ""
+                },
+                {
+                    "number": 49,
+                    "content": ""
+                },
+                {
+                    "number": 50,
+                    "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                },
+                {
+                    "number": 51,
+                    "content": "---------------------------------------------------------------------------------------"
+                },
+                {
+                    "number": 52,
+                    "content": ""
+                },
+                {
+                    "number": 53,
+                    "content": "-- Head --"
+                },
+                {
+                    "number": 54,
+                    "content": "Thread: main"
+                },
+                {
+                    "number": 55,
+                    "content": "Suspected Mods: NONE"
+                },
+                {
+                    "number": 56,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 57,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 58,
+                    "content": "  net.minecraftforge.logging.CrashReportExtender"
+                },
+                {
+                    "number": 59,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 60,
+                    "content": "-- NO MOD INFO AVAILABLE --"
+                },
+                {
+                    "number": 61,
+                    "content": "Details:"
+                },
+                {
+                    "number": 62,
+                    "content": "\tMod File: NO FILE INFO"
+                },
+                {
+                    "number": 63,
+                    "content": "\tFailure message: Missing License Information in file file:\/\/\/server\/mods\/testa.jar"
+                },
+                {
+                    "number": 64,
+                    "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                },
+                {
+                    "number": 65,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 66,
+                    "content": "\tException message: MISSING EXCEPTION MESSAGE"
+                },
+                {
+                    "number": 67,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 68,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 69,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 70,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 71,
+                    "content": "  net.minecraftforge.logging.CrashReportExtender"
+                },
+                {
+                    "number": 72,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 73,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 74,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 75,
+                    "content": ""
+                },
+                {
+                    "number": 76,
+                    "content": ""
+                },
+                {
+                    "number": 77,
+                    "content": "-- System Details --"
+                },
+                {
+                    "number": 78,
+                    "content": "Details:"
+                },
+                {
+                    "number": 79,
+                    "content": "\tMinecraft Version: 26.3"
+                },
+                {
+                    "number": 80,
+                    "content": "\tMinecraft Version ID: 26.3"
+                },
+                {
+                    "number": 81,
+                    "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                },
+                {
+                    "number": 82,
+                    "content": "\tJava Version: 25.0.5.1, Oracle Corporation"
+                },
+                {
+                    "number": 83,
+                    "content": "\tJava VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation"
+                },
+                {
+                    "number": 84,
+                    "content": "\tMemory: 72001456 bytes (68 MiB) \/ 201326592 bytes (192 MiB) up to 1073741824 bytes (1024 MiB)"
+                },
+                {
+                    "number": 85,
+                    "content": "\tMemory (heap): init: 384MiB, used: 122MiB, committed: 192MiB, max: 1024MiB"
+                },
+                {
+                    "number": 86,
+                    "content": "\tMemory (non-heap): init: 007MiB, used: 109MiB, committed: 112MiB, max: 000MiB"
+                },
+                {
+                    "number": 87,
+                    "content": "\tCPUs: 18"
+                },
+                {
+                    "number": 88,
+                    "content": "\tProcessor Vendor: Apple Inc."
+                },
+                {
+                    "number": 89,
+                    "content": "\tProcessor Name: Apple M5 Pro"
+                },
+                {
+                    "number": 90,
+                    "content": "\tIdentifier: Apple Inc. Family 0x1b588bb3 Model 0 Stepping 0"
+                },
+                {
+                    "number": 91,
+                    "content": "\tMicroarchitecture: ARM64 SoC: Firestorm + Icestorm"
+                },
+                {
+                    "number": 92,
+                    "content": "\tFrequency (GHz): 0.00"
+                },
+                {
+                    "number": 93,
+                    "content": "\tNumber of physical packages: 1"
+                },
+                {
+                    "number": 94,
+                    "content": "\tNumber of physical CPUs: 18"
+                },
+                {
+                    "number": 95,
+                    "content": "\tNumber of logical CPUs: 18"
+                },
+                {
+                    "number": 96,
+                    "content": "\tGraphics card #0 name: Apple M5 Pro"
+                },
+                {
+                    "number": 97,
+                    "content": "\tGraphics card #0 vendor: Apple (0x106b)"
+                },
+                {
+                    "number": 98,
+                    "content": "\tGraphics card #0 VRAM (MiB): 0.00"
+                },
+                {
+                    "number": 99,
+                    "content": "\tGraphics card #0 deviceId: unknown"
+                },
+                {
+                    "number": 100,
+                    "content": "\tGraphics card #0 versionInfo: unknown"
+                },
+                {
+                    "number": 101,
+                    "content": "\tMemory slot #0 capacity (MiB): 0.00"
+                },
+                {
+                    "number": 102,
+                    "content": "\tMemory slot #0 clockSpeed (GHz): 0.00"
+                },
+                {
+                    "number": 103,
+                    "content": "\tMemory slot #0 type: unknown"
+                },
+                {
+                    "number": 104,
+                    "content": "\tVirtual memory max (MiB): 34816.00"
+                },
+                {
+                    "number": 105,
+                    "content": "\tVirtual memory used (MiB): 26957.33"
+                },
+                {
+                    "number": 106,
+                    "content": "\tSwap memory total (MiB): 10240.00"
+                },
+                {
+                    "number": 107,
+                    "content": "\tSwap memory used (MiB): 8805.25"
+                },
+                {
+                    "number": 108,
+                    "content": "\tSpace in storage for jna.tmpdir (MiB): <path not set>"
+                },
+                {
+                    "number": 109,
+                    "content": "\tSpace in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>"
+                },
+                {
+                    "number": 110,
+                    "content": "\tSpace in storage for io.netty.native.workdir (MiB): <path not set>"
+                },
+                {
+                    "number": 111,
+                    "content": "\tSpace in storage for java.io.tmpdir (MiB): available: 167023.75, total: 948534.19"
+                },
+                {
+                    "number": 112,
+                    "content": "\tSpace in storage for workdir (MiB): available: 167023.75, total: 948534.19"
+                },
+                {
+                    "number": 113,
+                    "content": "\tOperating System Version: Apple macOS 27.2.1 build 26B131"
+                },
+                {
+                    "number": 114,
+                    "content": "\tProcess Elevated: false"
+                },
+                {
+                    "number": 115,
+                    "content": "\tProcess Loads: Uptime: 3s, user: 7s (238.93%), kernel: 0s (12.68%), total: 8s (251.61%)"
+                },
+                {
+                    "number": 116,
+                    "content": "\tProcess Virtual Size (MiB): 480191.19"
+                },
+                {
+                    "number": 117,
+                    "content": "\tProcess Resident Size (MiB): 418.02"
+                },
+                {
+                    "number": 118,
+                    "content": "\tJVM Flags: 3 total; -Xmx1G -XX:+UseCompactObjectHeaders -XX:StackShadowPages=32"
+                },
+                {
+                    "number": 119,
+                    "content": "\tDebug Flags: 0 total; "
+                },
+                {
+                    "number": 120,
+                    "content": "\tModLauncher: 10.2"
+                },
+                {
+                    "number": 121,
+                    "content": "\tModLauncher launch target: forge_server"
+                },
+                {
+                    "number": 122,
+                    "content": "\tModLauncher naming: mcp"
+                },
+                {
+                    "number": 123,
+                    "content": "\tModLauncher services: "
+                },
+                {
+                    "number": 124,
+                    "content": "\t\t\/ slf4jfixer PLUGINSERVICE "
+                },
+                {
+                    "number": 125,
+                    "content": "\t\t\/ runtimedistcleaner PLUGINSERVICE "
+                },
+                {
+                    "number": 126,
+                    "content": "\t\t\/ runtime_enum_extender PLUGINSERVICE "
+                },
+                {
+                    "number": 127,
+                    "content": "\t\t\/ capability_token_subclass PLUGINSERVICE "
+                },
+                {
+                    "number": 128,
+                    "content": "\t\t\/ accesstransformer PLUGINSERVICE "
+                },
+                {
+                    "number": 129,
+                    "content": "\t\t\/ mixin PLUGINSERVICE "
+                },
+                {
+                    "number": 130,
+                    "content": "\t\t\/ fml TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 131,
+                    "content": "\t\t\/ forge TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 132,
+                    "content": "\t\t\/ mixin TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 133,
+                    "content": "\tFML Language Providers: "
+                },
+                {
+                    "number": 134,
+                    "content": "\t\tminecraft@66.1.9"
+                },
+                {
+                    "number": 135,
+                    "content": "\t\tlowcodefml@66.1.9"
+                },
+                {
+                    "number": 136,
+                    "content": "\t\tjavafml@66.1.9"
+                },
+                {
+                    "number": 137,
+                    "content": "\tMod List: "
+                },
+                {
+                    "number": 138,
+                    "content": "\t\tforge-26.3-66.1.9-server.jar                      |Minecraft                     |minecraft                     |26.3                |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 139,
+                    "content": "\t\tforge-26.3-66.1.9-universal.jar                   |Forge                         |forge                         |66.1.9              |NONE      |Manifest: 84:CE:76:E8:45:35:E4:0E:63:86:DF:47:59:80:0F:67:6C:C1:5F:6E:5F:4D:B3:54:47:1A:9F:7F:ED:5E:F2:90"
+                },
+                {
+                    "number": 140,
+                    "content": "\t\ttesta.jar                                         |Test TESTA                    |testa                         |1.0.0               |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 141,
+                    "content": "\tModLauncher: 10.2"
+                },
+                {
+                    "number": 142,
+                    "content": "\tModLauncher launch target: forge_server"
+                },
+                {
+                    "number": 143,
+                    "content": "\tModLauncher naming: mcp"
+                },
+                {
+                    "number": 144,
+                    "content": "\tModLauncher services: "
+                },
+                {
+                    "number": 145,
+                    "content": "\t\t\/ slf4jfixer PLUGINSERVICE "
+                },
+                {
+                    "number": 146,
+                    "content": "\t\t\/ runtimedistcleaner PLUGINSERVICE "
+                },
+                {
+                    "number": 147,
+                    "content": "\t\t\/ runtime_enum_extender PLUGINSERVICE "
+                },
+                {
+                    "number": 148,
+                    "content": "\t\t\/ capability_token_subclass PLUGINSERVICE "
+                },
+                {
+                    "number": 149,
+                    "content": "\t\t\/ accesstransformer PLUGINSERVICE "
+                },
+                {
+                    "number": 150,
+                    "content": "\t\t\/ mixin PLUGINSERVICE "
+                },
+                {
+                    "number": 151,
+                    "content": "\t\t\/ fml TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 152,
+                    "content": "\t\t\/ forge TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 153,
+                    "content": "\t\t\/ mixin TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 154,
+                    "content": "\tFML Language Providers: "
+                },
+                {
+                    "number": 155,
+                    "content": "\t\tminecraft@66.1.9"
+                },
+                {
+                    "number": 156,
+                    "content": "\t\tlowcodefml@66.1.9"
+                },
+                {
+                    "number": 157,
+                    "content": "\t\tjavafml@66.1.9"
+                },
+                {
+                    "number": 158,
+                    "content": "\tMod List: "
+                },
+                {
+                    "number": 159,
+                    "content": "\t\tforge-26.3-66.1.9-server.jar                      |Minecraft                     |minecraft                     |26.3                |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 160,
+                    "content": "\t\tforge-26.3-66.1.9-universal.jar                   |Forge                         |forge                         |66.1.9              |NONE      |Manifest: 84:CE:76:E8:45:35:E4:0E:63:86:DF:47:59:80:0F:67:6C:C1:5F:6E:5F:4D:B3:54:47:1A:9F:7F:ED:5E:F2:90"
+                },
+                {
+                    "number": 161,
+                    "content": "\t\ttesta.jar                                         |Test TESTA                    |testa                         |1.0.0               |NONE      |Manifest: NOSIGNATURE[13:43:01] [main\/ERROR] [minecraft\/Main]: Failed to start the minecraft server"
+                },
+                {
+                    "number": 162,
+                    "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 163,
+                    "content": "\tMissing License Information in file file:\/\/\/server\/mods\/testa.jar"
+                },
+                {
+                    "number": 164,
+                    "content": "]"
+                },
+                {
+                    "number": 165,
+                    "content": "Transformer Audit:"
+                },
+                {
+                    "number": 166,
+                    "content": "  net.minecraft.server.Main"
+                },
+                {
+                    "number": 167,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 168,
+                    "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                },
+                {
+                    "number": 169,
+                    "content": "    REASON: classloading"
+                },
+                {
+                    "number": 170,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod file '\/server\/mods\/testa.jar' has invalid mod information (mods.toml), for example a missing license, an invalid mod ID or a syntax error, and cannot be loaded.",
+                "counter": 3,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:43:01] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+                    "lines": [
+                        {
+                            "number": 24,
+                            "content": "[13:43:01] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Error during pre-loading phase"
+                        },
+                        {
+                            "number": 25,
+                            "content": "net.minecraftforge.fml.ModLoadingException: Missing License Information in file file:\/\/\/server\/mods\/testa.jar"
+                        },
+                        {
+                            "number": 26,
+                            "content": "Transformer Audit:"
+                        },
+                        {
+                            "number": 27,
+                            "content": "  net.minecraft.server.Main"
+                        },
+                        {
+                            "number": 28,
+                            "content": "    REASON: classloading"
+                        },
+                        {
+                            "number": 29,
+                            "content": "  net.minecraftforge.server.loading.ServerModLoader"
+                        },
+                        {
+                            "number": 30,
+                            "content": "    REASON: classloading"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testa.jar'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Java version: 25.0.5.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 8,
+                            "content": "[13:42:59] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.6 starting: java version 25.0.5.1 by Oracle Corporation; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "25.0.5.1"
+            }
+        ]
+    }
+}

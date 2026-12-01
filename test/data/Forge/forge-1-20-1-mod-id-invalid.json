@@ -1,0 +1,1084 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.20.1",
+    "title": "Forge 1.20.1 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:36:49,186 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forgeserver"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:36:49] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:\/server\/libraries\/org\/spongepowered\/mixin\/0.8.5\/mixin-0.8.5.jar%2365!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:36:49] [main\/ERROR] [ne.mi.fm.lo.mo.ModInfo\/FATAL]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:36:49] [main\/ERROR] [ne.mi.fm.lo.mo.ModInfo\/FATAL]: Invalid modId found in file \/server\/mods\/testa.jar - Bad-Id does not match the standard: ^[a-z][a-z0-9_]{1,63}$"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:36:49] [main\/ERROR] [ne.mi.fm.lo.mo.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:36:49] [main\/ERROR] [ne.mi.fm.lo.mo.ModDiscoverer\/SCAN]: Locator {mods folder locator at \/server\/mods} found an invalid mod file net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@314b8f2d"
+                },
+                {
+                    "number": 13,
+                    "content": "net.minecraftforge.fml.loading.moddiscovery.InvalidModFileException: Invalid modId found : Bad-Id (testa.jar)"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/fmlcore\/1.20.1-47.4.29\/fmlcore-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/javafmllanguage\/1.20.1-47.4.29\/javafmllanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/lowcodelanguage\/1.20.1-47.4.29\/lowcodelanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[13:36:49] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/mclanguage\/1.20.1-47.4.29\/mclanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[13:36:49] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:50] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[13:36:50] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:50] [main\/WARN] [os.ut.pl.ma.SysctlUtil\/]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[13:36:50] [main\/WARN] [os.ut.pl.ma.SysctlUtil\/]: Failed sysctl call: hw.cpufrequency, Error code: 2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:53] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[13:36:53] [modloading-worker-0\/INFO] [ne.mi.co.ForgeMod\/FORGEMOD]: Forge mod loading, version 47.4.29, for MC 1.20.1 with MCP 20230612.114412"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:53] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[13:36:53] [modloading-worker-0\/INFO] [ne.mi.co.MinecraftForge\/FORGE]: MinecraftForge v47.4.29 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:53] [Forge Version Check\/INFO] [ne.mi.fm.VersionChecker\/]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[13:36:53] [Forge Version Check\/INFO] [ne.mi.fm.VersionChecker\/]: [forge] Starting version check at https:\/\/files.minecraftforge.net\/net\/minecraftforge\/forge\/promotions_slim.json"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:53] [Forge Version Check\/INFO] [ne.mi.fm.VersionChecker\/]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[13:36:53] [Forge Version Check\/INFO] [ne.mi.fm.VersionChecker\/]: [forge] Found status: AHEAD Current: 47.4.29 Target: null"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:54] [main\/WARN] [ne.mi.se.lo.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[13:36:54] [main\/WARN] [ne.mi.se.lo.ServerModLoader\/LOADING]: Mods loaded with 1 warnings"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:54] [main\/WARN] [ne.mi.se.lo.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 26,
+                    "content": "[13:36:54] [main\/WARN] [ne.mi.se.lo.ServerModLoader\/LOADING]: File testa.jar is not a valid mod file"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:54] [main\/INFO] [mojang\/YggdrasilAuthenticationService]:",
+            "lines": [
+                {
+                    "number": 27,
+                    "content": "[13:36:54] [main\/INFO] [mojang\/YggdrasilAuthenticationService]: Environment: authHost='https:\/\/authserver.mojang.com', accountsHost='https:\/\/api.mojang.com', sessionHost='https:\/\/sessionserver.mojang.com', servicesHost='https:\/\/api.minecraftservices.com', name='PROD'"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:54] [main\/WARN] [minecraft\/VanillaPackResourcesBuilder]:",
+            "lines": [
+                {
+                    "number": 28,
+                    "content": "[13:36:54] [main\/WARN] [minecraft\/VanillaPackResourcesBuilder]: Assets URL 'union:\/server\/libraries\/net\/minecraft\/server\/1.20.1-20230612.114412\/server-1.20.1-20230612.114412-srg.jar%23103!\/assets\/.mcassetsroot' uses unexpected schema"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:54] [main\/WARN] [minecraft\/VanillaPackResourcesBuilder]:",
+            "lines": [
+                {
+                    "number": 29,
+                    "content": "[13:36:54] [main\/WARN] [minecraft\/VanillaPackResourcesBuilder]: Assets URL 'union:\/server\/libraries\/net\/minecraft\/server\/1.20.1-20230612.114412\/server-1.20.1-20230612.114412-srg.jar%23103!\/data\/.mcassetsroot' uses unexpected schema"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:54] [main\/INFO] [minecraft\/RecipeManager]:",
+            "lines": [
+                {
+                    "number": 30,
+                    "content": "[13:36:54] [main\/INFO] [minecraft\/RecipeManager]: Loaded 7 recipes"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:54] [main\/INFO] [minecraft\/AdvancementList]:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "[13:36:54] [main\/INFO] [minecraft\/AdvancementList]: Loaded 1271 advancements"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]: Starting minecraft server version 1.20.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]: Loading properties"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 34,
+                    "content": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]: Default game type: SURVIVAL"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 35,
+                    "content": "[13:36:55] [Server thread\/INFO] [minecraft\/MinecraftServer]: Generating keypair"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 36,
+                    "content": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]: Starting Minecraft server on *:25604"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/INFO] [minecraft\/ServerConnectionListener]:",
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "[13:36:55] [Server thread\/INFO] [minecraft\/ServerConnectionListener]: Using default channel type"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE\/INSECURE MODE!"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[13:36:55] [Server thread\/WARN] [minecraft\/DedicatedServer]: To change this, set \"online-mode\" to \"true\" in the server.properties file."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Configuration file .\/world\/serverconfig\/forge-server.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 44,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 49,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 50,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. "
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 51,
+                    "content": "[13:36:55] [Server thread\/WARN] [ne.mi.co.ForgeConfigSpec\/CORE]: Incorrect key server.useItemWithDurationZero was corrected from null to its default, false. "
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 52,
+                    "content": "[13:36:55] [Server thread\/INFO] [minecraft\/DedicatedServer]: Preparing level \"world\""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:58] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 53,
+                    "content": "[13:36:58] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing start region for dimension minecraft:overworld"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:58] [Worker-Main-9\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 54,
+                    "content": "[13:36:58] [Worker-Main-9\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 0%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:58] [Worker-Main-5\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 55,
+                    "content": "[13:36:58] [Worker-Main-5\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 0%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:59] [Worker-Main-5\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 56,
+                    "content": "[13:36:59] [Worker-Main-5\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 0%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:59] [Worker-Main-6\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 57,
+                    "content": "[13:36:59] [Worker-Main-6\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 0%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:00] [Worker-Main-2\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 58,
+                    "content": "[13:37:00] [Worker-Main-2\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 1%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:00] [Worker-Main-2\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 59,
+                    "content": "[13:37:00] [Worker-Main-2\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 2%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:01] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 60,
+                    "content": "[13:37:01] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 4%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:01] [Worker-Main-1\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 61,
+                    "content": "[13:37:01] [Worker-Main-1\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 5%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:02] [Worker-Main-3\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 62,
+                    "content": "[13:37:02] [Worker-Main-3\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 10%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:02] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 63,
+                    "content": "[13:37:02] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 15%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:03] [Worker-Main-14\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 64,
+                    "content": "[13:37:03] [Worker-Main-14\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 18%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:03] [Worker-Main-10\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 65,
+                    "content": "[13:37:03] [Worker-Main-10\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 23%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:04] [Worker-Main-1\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 66,
+                    "content": "[13:37:04] [Worker-Main-1\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 29%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:04] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 67,
+                    "content": "[13:37:04] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 35%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:05] [Worker-Main-11\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 68,
+                    "content": "[13:37:05] [Worker-Main-11\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 42%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:05] [Worker-Main-2\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 69,
+                    "content": "[13:37:05] [Worker-Main-2\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 47%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:06] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 70,
+                    "content": "[13:37:06] [Worker-Main-15\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 55%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:06] [Worker-Main-16\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 71,
+                    "content": "[13:37:06] [Worker-Main-16\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 62%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:07] [Worker-Main-8\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 72,
+                    "content": "[13:37:07] [Worker-Main-8\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 68%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:07] [Worker-Main-1\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 73,
+                    "content": "[13:37:07] [Worker-Main-1\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 70%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:08] [Worker-Main-17\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 74,
+                    "content": "[13:37:08] [Worker-Main-17\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 78%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:08] [Worker-Main-3\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 75,
+                    "content": "[13:37:08] [Worker-Main-3\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 84%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:09] [Worker-Main-10\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 76,
+                    "content": "[13:37:09] [Worker-Main-10\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 90%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:09] [Worker-Main-8\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 77,
+                    "content": "[13:37:09] [Worker-Main-8\/INFO] [minecraft\/LoggerChunkProgressListener]: Preparing spawn area: 98%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:09] [Server thread\/INFO] [minecraft\/LoggerChunkProgressListener]:",
+            "lines": [
+                {
+                    "number": 78,
+                    "content": "[13:37:09] [Server thread\/INFO] [minecraft\/LoggerChunkProgressListener]: Time elapsed: 11560 ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:09] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 79,
+                    "content": "[13:37:09] [Server thread\/INFO] [minecraft\/DedicatedServer]: Done (14.325s)! For help, type \"help\""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:09] [Server thread\/INFO] [ne.mi.se.pe.PermissionAPI\/]:",
+            "lines": [
+                {
+                    "number": 80,
+                    "content": "[13:37:09] [Server thread\/INFO] [ne.mi.se.pe.PermissionAPI\/]: Successfully initialized permission handler forge:default_handler"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 81,
+                    "content": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]: Stopping the server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 82,
+                    "content": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 83,
+                    "content": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving players"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 84,
+                    "content": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving worlds"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 85,
+                    "content": "[13:37:12] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'\/minecraft:overworld"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 86,
+                    "content": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'\/minecraft:the_nether"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 87,
+                    "content": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'\/minecraft:the_end"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 88,
+                    "content": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 89,
+                    "content": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 90,
+                    "content": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 91,
+                    "content": "[13:37:13] [Server thread\/INFO] [minecraft\/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved"
+                },
+                {
+                    "number": 92,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod file '\/server\/mods\/testa.jar' has invalid mod information (mods.toml), for example a missing license, an invalid mod ID or a syntax error, and cannot be loaded.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:36:49] [main\/ERROR] [ne.mi.fm.lo.mo.ModInfo\/FATAL]:",
+                    "lines": [
+                        {
+                            "number": 11,
+                            "content": "[13:36:49] [main\/ERROR] [ne.mi.fm.lo.mo.ModInfo\/FATAL]: Invalid modId found in file \/server\/mods\/testa.jar - Bad-Id does not match the standard: ^[a-z][a-z0-9_]{1,63}$"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testa.jar'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.20.1",
+                "counter": 3,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.20.1"
+            },
+            {
+                "message": "Forge version: 47.4.29",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "47.4.29"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:36:49] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}
