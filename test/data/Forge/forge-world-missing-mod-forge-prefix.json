@@ -3793,6 +3793,29 @@
                         "message": "Do nothing. This problem might fix itself."
                     }
                 ]
+            },
+            {
+                "message": "The world contains the registry type 'minecraft:potiontypes', which this Forge version does not know, so the server cannot load it. The world was probably saved with a newer version.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[21:33:34] [Server thread\/ERROR] [FML\/]:",
+                    "lines": [
+                        {
+                            "number": 331,
+                            "content": "[21:33:34] [Server thread\/ERROR] [FML\/]: An unknown persistent registry type \"minecraft:potiontypes\" has been encountered. This Forge instance cannot understand it."
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install a different Forge version."
+                    },
+                    {
+                        "message": "Generate a new world."
+                    }
+                ]
             }
         ],
         "information": [

@@ -35,6 +35,7 @@
   "mixin-config-fatal-problem": "The mod with the mixin config '{{mixin-config}}' has a fatal error.",
   "world-missing-mod-problem": "The world was saved with mod '{{mod-name}}' which appears to be missing.",
   "world-mod-version-problem": "This world was saved with mod '{{mod-name}}' version {{mod-expected-version}} and it is now at version {{mod-current-version}}.",
+  "world-unknown-registry-type-problem": "The world contains the registry type '{{registry-name}}', which this Forge version does not know, so the server cannot load it. The world was probably saved with a newer version.",
   "plugin-incompatible-problem": "The plugin '{{plugin-name}}' is incompatible with your current server version.",
   "aquatic-world-on-older-version-problem": "The current world was created/loaded with Minecraft 1.13 or higher. The new format cannot be loaded in any older version.",
   "old-player-directory-problem": "The server has detected an old player directory in the world save.",
