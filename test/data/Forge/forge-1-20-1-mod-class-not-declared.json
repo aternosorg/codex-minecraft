@@ -1,0 +1,711 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.20.1",
+    "title": "Forge 1.20.1 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:36:41,975 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forgeserver"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:36:42] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:\/server\/libraries\/org\/spongepowered\/mixin\/0.8.5\/mixin-0.8.5.jar%2365!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/fmlcore\/1.20.1-47.4.29\/fmlcore-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/javafmllanguage\/1.20.1-47.4.29\/javafmllanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/lowcodelanguage\/1.20.1-47.4.29\/lowcodelanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:36:42] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/mclanguage\/1.20.1-47.4.29\/mclanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[13:36:42] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:42] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:36:42] [main\/INFO] [cp.mo.mo.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:43] [main\/WARN] [os.ut.pl.ma.SysctlUtil\/]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[13:36:43] [main\/WARN] [os.ut.pl.ma.SysctlUtil\/]: Failed sysctl call: hw.cpufrequency, Error code: 2"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]: File \/server\/mods\/testa.jar constructed 2 mods: [BROKEN, testa], but had 1 mods specified: [testa]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]: The following classes are missing, but are reported in the mods.toml: []"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]: The following mods are missing, but have classes in the jar: [BROKEN]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Failed to initialize mod containers"
+                },
+                {
+                    "number": 22,
+                    "content": "net.minecraftforge.fml.ModLoadingException: mods.toml missing metadata for modid other"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:36:46] [main\/WARN] [os.ut.pl.ma.SysctlUtil\/]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[13:36:46] [main\/WARN] [os.ut.pl.ma.SysctlUtil\/]: Failed sysctl call: hw.cpufrequency, Error code: 2"
+                },
+                {
+                    "number": 24,
+                    "content": "Negative index in crash report handler (18\/20)"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:36:47] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[13:36:47] [main\/FATAL] [ne.mi.se.lo.ServerModLoader\/]: Crash report saved to .\/crash-reports\/crash-2026-12-01_13.36.47-fml.txt"
+                },
+                {
+                    "number": 26,
+                    "content": "---- Minecraft Crash Report ----"
+                },
+                {
+                    "number": 27,
+                    "content": "\/\/ Ooh. Shiny."
+                },
+                {
+                    "number": 28,
+                    "content": ""
+                },
+                {
+                    "number": 29,
+                    "content": "Time: 2026-12-01 13:36:47"
+                },
+                {
+                    "number": 30,
+                    "content": "Description: Mod loading error has occurred"
+                },
+                {
+                    "number": 31,
+                    "content": ""
+                },
+                {
+                    "number": 32,
+                    "content": "java.lang.Exception: Mod Loading has failed"
+                },
+                {
+                    "number": 33,
+                    "content": ""
+                },
+                {
+                    "number": 34,
+                    "content": ""
+                },
+                {
+                    "number": 35,
+                    "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                },
+                {
+                    "number": 36,
+                    "content": "---------------------------------------------------------------------------------------"
+                },
+                {
+                    "number": 37,
+                    "content": ""
+                },
+                {
+                    "number": 38,
+                    "content": "-- Head --"
+                },
+                {
+                    "number": 39,
+                    "content": "Thread: main"
+                },
+                {
+                    "number": 40,
+                    "content": "Suspected Mods: NONE"
+                },
+                {
+                    "number": 41,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 42,
+                    "content": "-- NO MOD INFO AVAILABLE --"
+                },
+                {
+                    "number": 43,
+                    "content": "Details:"
+                },
+                {
+                    "number": 44,
+                    "content": "\tMod File: NO FILE INFO"
+                },
+                {
+                    "number": 45,
+                    "content": "\tFailure message: mods.toml missing metadata for modid other"
+                },
+                {
+                    "number": 46,
+                    "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                },
+                {
+                    "number": 47,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 48,
+                    "content": "\tException message: MISSING EXCEPTION MESSAGE"
+                },
+                {
+                    "number": 49,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 50,
+                    "content": ""
+                },
+                {
+                    "number": 51,
+                    "content": ""
+                },
+                {
+                    "number": 52,
+                    "content": "-- NO MOD INFO AVAILABLE --"
+                },
+                {
+                    "number": 53,
+                    "content": "Details:"
+                },
+                {
+                    "number": 54,
+                    "content": "\tMod File: NO FILE INFO"
+                },
+                {
+                    "number": 55,
+                    "content": "\tFailure message: The Mod File \/server\/mods\/testa.jar has mods that were not found"
+                },
+                {
+                    "number": 56,
+                    "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                },
+                {
+                    "number": 57,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 58,
+                    "content": "\tException message: MISSING EXCEPTION MESSAGE"
+                },
+                {
+                    "number": 59,
+                    "content": ""
+                },
+                {
+                    "number": 60,
+                    "content": "-- System Details --"
+                },
+                {
+                    "number": 61,
+                    "content": "Details:"
+                },
+                {
+                    "number": 62,
+                    "content": "\tMinecraft Version: 1.20.1"
+                },
+                {
+                    "number": 63,
+                    "content": "\tMinecraft Version ID: 1.20.1"
+                },
+                {
+                    "number": 64,
+                    "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                },
+                {
+                    "number": 65,
+                    "content": "\tJava Version: 17.0.21.1, Homebrew"
+                },
+                {
+                    "number": 66,
+                    "content": "\tJava VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew"
+                },
+                {
+                    "number": 67,
+                    "content": "\tMemory: 89514624 bytes (85 MiB) \/ 402653184 bytes (384 MiB) up to 1073741824 bytes (1024 MiB)"
+                },
+                {
+                    "number": 68,
+                    "content": "\tCPUs: 18"
+                },
+                {
+                    "number": 69,
+                    "content": "\tProcessor Vendor: Apple Inc."
+                },
+                {
+                    "number": 70,
+                    "content": "\tProcessor Name: Apple M5 Pro"
+                },
+                {
+                    "number": 71,
+                    "content": "\tIdentifier: Apple Inc. Family 0xf76c5b1a Model 0 Stepping 0"
+                },
+                {
+                    "number": 72,
+                    "content": "\tMicroarchitecture: unknown"
+                },
+                {
+                    "number": 73,
+                    "content": "\tFrequency (GHz): -0.00"
+                },
+                {
+                    "number": 74,
+                    "content": "\tNumber of physical packages: 1"
+                },
+                {
+                    "number": 75,
+                    "content": "\tNumber of physical CPUs: 18"
+                },
+                {
+                    "number": 76,
+                    "content": "\tNumber of logical CPUs: 18"
+                },
+                {
+                    "number": 77,
+                    "content": "\tGraphics card #0 name: Apple M5 Pro"
+                },
+                {
+                    "number": 78,
+                    "content": "\tGraphics card #0 vendor: Apple (0x106b)"
+                },
+                {
+                    "number": 79,
+                    "content": "\tGraphics card #0 VRAM (MB): 0.00"
+                },
+                {
+                    "number": 80,
+                    "content": "\tGraphics card #0 deviceId: unknown"
+                },
+                {
+                    "number": 81,
+                    "content": "\tGraphics card #0 versionInfo: unknown"
+                },
+                {
+                    "number": 82,
+                    "content": "\tMemory slot #0 capacity (MB): 0.00"
+                },
+                {
+                    "number": 83,
+                    "content": "\tMemory slot #0 clockSpeed (GHz): 0.00"
+                },
+                {
+                    "number": 84,
+                    "content": "\tMemory slot #0 type: unknown"
+                },
+                {
+                    "number": 85,
+                    "content": "\tVirtual memory max (MB): 35840.00"
+                },
+                {
+                    "number": 86,
+                    "content": "\tVirtual memory used (MB): 29538.48"
+                },
+                {
+                    "number": 87,
+                    "content": "\tSwap memory total (MB): 11264.00"
+                },
+                {
+                    "number": 88,
+                    "content": "\tSwap memory used (MB): 10177.13"
+                },
+                {
+                    "number": 89,
+                    "content": "\tJVM Flags: 1 total; -Xmx1G"
+                },
+                {
+                    "number": 90,
+                    "content": "\tModLauncher: 10.0.9+10.0.9+main.dcd20f30"
+                },
+                {
+                    "number": 91,
+                    "content": "\tModLauncher launch target: forgeserver"
+                },
+                {
+                    "number": 92,
+                    "content": "\tModLauncher naming: srg"
+                },
+                {
+                    "number": 93,
+                    "content": "\tModLauncher services: "
+                },
+                {
+                    "number": 94,
+                    "content": "\t\tmixin-0.8.5.jar mixin PLUGINSERVICE "
+                },
+                {
+                    "number": 95,
+                    "content": "\t\teventbus-6.2.33.jar eventbus PLUGINSERVICE "
+                },
+                {
+                    "number": 96,
+                    "content": "\t\tfmlloader-1.20.1-47.4.29.jar slf4jfixer PLUGINSERVICE "
+                },
+                {
+                    "number": 97,
+                    "content": "\t\tfmlloader-1.20.1-47.4.29.jar object_holder_definalize PLUGINSERVICE "
+                },
+                {
+                    "number": 98,
+                    "content": "\t\tfmlloader-1.20.1-47.4.29.jar runtime_enum_extender PLUGINSERVICE "
+                },
+                {
+                    "number": 99,
+                    "content": "\t\tfmlloader-1.20.1-47.4.29.jar capability_token_subclass PLUGINSERVICE "
+                },
+                {
+                    "number": 100,
+                    "content": "\t\taccesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE "
+                },
+                {
+                    "number": 101,
+                    "content": "\t\tfmlloader-1.20.1-47.4.29.jar runtimedistcleaner PLUGINSERVICE "
+                },
+                {
+                    "number": 102,
+                    "content": "\t\tmodlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 103,
+                    "content": "\t\tmodlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE "
+                },
+                {
+                    "number": 104,
+                    "content": "\tFML Language Providers: "
+                },
+                {
+                    "number": 105,
+                    "content": "\t\tminecraft@1.0"
+                },
+                {
+                    "number": 106,
+                    "content": "\t\tlowcodefml@null"
+                },
+                {
+                    "number": 107,
+                    "content": "\t\tjavafml@null"
+                },
+                {
+                    "number": 108,
+                    "content": "\tMod List: "
+                },
+                {
+                    "number": 109,
+                    "content": "\t\tserver-1.20.1-20230612.114412-srg.jar             |Minecraft                     |minecraft                     |1.20.1              |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 110,
+                    "content": "\t\tforge-1.20.1-47.4.29-universal.jar                |Forge                         |forge                         |47.4.29             |NONE      |Manifest: NOSIGNATURE"
+                },
+                {
+                    "number": 111,
+                    "content": "\t\ttesta.jar                                         |Test TESTA                    |testa                         |1.0.0               |NONE      |Manifest: NOSIGNATURE[13:36:47] [main\/ERROR] [minecraft\/Main]: Failed to start the minecraft server"
+                },
+                {
+                    "number": 112,
+                    "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 113,
+                    "content": "\tmods.toml missing metadata for modid other,"
+                },
+                {
+                    "number": 114,
+                    "content": "\tThe Mod File \/server\/mods\/testa.jar has mods that were not found"
+                },
+                {
+                    "number": 115,
+                    "content": "]"
+                },
+                {
+                    "number": 116,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod file '\/server\/mods\/testa.jar' does not contain the mod classes that its mods.toml declares, or they cannot be loaded.",
+                "counter": 1,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]:",
+                    "lines": [
+                        {
+                            "number": 18,
+                            "content": "[13:36:46] [main\/FATAL] [ne.mi.fm.ModLoader\/LOADING]: File \/server\/mods\/testa.jar constructed 2 mods: [BROKEN, testa], but had 1 mods specified: [testa]"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install a different version of the mod 'testa'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.20.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.20.1"
+            },
+            {
+                "message": "Forge version: 47.4.29",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "47.4.29"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:36:42] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}
