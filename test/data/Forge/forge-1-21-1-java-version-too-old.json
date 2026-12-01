@@ -1,0 +1,61 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "Exception in thread \"main\" java.lang.IllegalStateException: Current Java is 17 but we require at least 21"
+                },
+                {
+                    "number": 2,
+                    "content": "\tat net.minecraftforge.bootstrap.shim.Main.main(Main.java:32)"
+                },
+                {
+                    "number": 3,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The server software requires Java version 21 or later, but Java version 17 is used.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": null,
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "Exception in thread \"main\" java.lang.IllegalStateException: Current Java is 17 but we require at least 21"
+                        },
+                        {
+                            "number": 2,
+                            "content": "\tat net.minecraftforge.bootstrap.shim.Main.main(Main.java:32)"
+                        },
+                        {
+                            "number": 3,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Change your Java version to 21 or later."
+                    }
+                ]
+            }
+        ],
+        "information": []
+    }
+}
