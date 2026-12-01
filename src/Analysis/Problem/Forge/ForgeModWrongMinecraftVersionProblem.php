@@ -30,11 +30,21 @@ class ForgeModWrongMinecraftVersionProblem extends ForgeModProblem
     }
 
     /**
+     * Matches the mod and the installed Minecraft version, in the old format of Forge 1.12:
+     * The mod testa does not wish to run in Minecraft version Minecraft 1.12.2. You will have to remove it to play.
+     *
+     * and in the format of newer Forge versions, where Minecraft is a dependency of the mod:
+     * net.minecraftforge.fml.ModLoadingException: Mod §etesta§r requires §6minecraft§r §o1.0 or above, and below 1.1§r
+     * §7Currently, §6minecraft§r§7 is §o1.20.1
+     *
      * @inheritDoc
      */
     public static function getPatterns(): array
     {
-        return ['/The mod (\S+) does not wish to run in Minecraft version Minecraft ([0-9.]+)\. You will have to remove it to play\./'];
+        return [
+            'does-not-wish-to-run' => '/The mod (?<mod>\S+) does not wish to run in Minecraft version Minecraft (?<version>[0-9.]+)\. You will have to remove it to play\./',
+            'requires-minecraft' => '/Mod §.(?<mod>[^§]+)§. requires §.minecraft§. §.[^§\n]*§.\n§7Currently, §.minecraft§.§7 is §.(?<version>[^,§\n]+)/'
+        ];
     }
 
     /**
@@ -42,8 +52,8 @@ class ForgeModWrongMinecraftVersionProblem extends ForgeModProblem
      */
     public function setMatches(array $matches, mixed $patternKey): void
     {
-        $this->modName = $matches[1];
-        $this->minecraftVersion = $matches[2];
+        $this->modName = $matches["mod"];
+        $this->minecraftVersion = $matches["version"];
 
         $this->addSolution(new ModRemoveSolution($this->getModName()));
         $this->addSolution(new ForgeInstallDifferentVersionSolution());
