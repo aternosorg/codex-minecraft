@@ -1,0 +1,70 @@
+2026-12-01 13:26:42,790 main WARN Disabling terminal, you're running in an unsupported environment.
+[13:26:42] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[13:26:42] [main/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[13:26:42] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[13:26:42] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading
+[13:26:42] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at /Library/Java/JavaVirtualMachines/zulu-8.jdk/Contents/Home/jre
+[13:26:43] [main/WARN] [FML]: The coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin) is not signed!
+[13:26:43] [main/WARN] [FML]: The coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin) is not signed!
+[13:26:43] [main/INFO] [FML]: Searching /server/./mods for mods
+[13:26:43] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[13:26:43] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[13:26:43] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[13:26:43] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[13:26:43] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[13:26:44] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[13:26:44] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[13:26:44] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[13:26:45] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
+[13:26:45] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
+[13:26:45] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}
+[13:26:48] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.12.2
+[13:26:48] [Server thread/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized
+[13:26:48] [Server thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.
+[13:26:48] [Server thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...
+[13:26:48] [Server thread/INFO] [FML]: Replaced 1227 ore ingredients
+[13:26:48] [Server thread/INFO] [FML]: Config directory created successfully
+[13:26:48] [Server thread/INFO] [FML]: Searching /server/./mods for mods
+[13:26:48] [Server thread/INFO] [FML]: Forge Mod Loader has identified 6 mods to load
+[13:26:48] [Server thread/WARN] [FML]: Missing English translation for FML: assets/fml/lang/en_us.lang
+[13:26:48] [Server thread/WARN] [FML]: Missing English translation for testa: assets/testa/lang/en_us.lang
+[13:26:48] [Server thread/WARN] [FML]: Missing English translation for testb: assets/testb/lang/en_us.lang
+[13:26:48] [Server thread/FATAL] [FML]: Mod Sorting failed.
+[13:26:48] [Server thread/FATAL] [FML]: Visiting node FMLMod:testa{1.0.0}
+[13:26:48] [Server thread/FATAL] [FML]: Current sorted list : [Dummy Container (BeforeAll) @1925308643, minecraft, Wrapped{mcp}, Wrapped{FML}, Wrapped{forge}, Dummy Container (Before) @713241147]
+[13:26:48] [Server thread/FATAL] [FML]: Visited set for this node : [Dummy Container (AfterAll) @368741658, Wrapped{FML}, Dummy Container (BeforeAll) @1925308643, Dummy Container (Before) @713241147, Dummy Container (After) @1161606308, FMLMod:testa{1.0.0}, minecraft, Wrapped{mcp}, FMLMod:testb{1.0.0}, Wrapped{forge}]
+[13:26:48] [Server thread/FATAL] [FML]: Explored node set : [Wrapped{FML}, Dummy Container (BeforeAll) @1925308643, Dummy Container (Before) @713241147, minecraft, Wrapped{mcp}, Wrapped{forge}]
+[13:26:48] [Server thread/FATAL] [FML]: Likely cycle is in : [Dummy Container (AfterAll) @368741658, Dummy Container (After) @1161606308, FMLMod:testa{1.0.0}, FMLMod:testb{1.0.0}]
+[13:26:48] [Server thread/FATAL] [FML]: A dependency cycle was detected in the input mod set so an ordering cannot be determined
+[13:26:48] [Server thread/FATAL] [FML]: The first mod in the cycle is FMLMod:testa{1.0.0}
+[13:26:48] [Server thread/FATAL] [FML]: The mod cycle involves
+[13:26:48] [Server thread/FATAL] [FML]: Dummy Container (AfterAll) @368741658 : before: [], after: []
+[13:26:48] [Server thread/FATAL] [FML]: Dummy Container (After) @1161606308 : before: [], after: []
+[13:26:48] [Server thread/FATAL] [FML]: FMLMod:testa{1.0.0} : before: [], after: [testb]
+[13:26:48] [Server thread/FATAL] [FML]: FMLMod:testb{1.0.0} : before: [], after: [testa]
+[13:26:48] [Server thread/ERROR] [FML]: The full error
+net.minecraftforge.fml.common.toposort.ModSortingException: There was a cycle detected in the input graph, sorting is not possible
+A dependency cycle was detected in the input mod set so an ordering cannot be determined
+The first mod in the cycle is FMLMod:testa{1.0.0}
+The mod cycle involves:
+	Dummy Container (AfterAll) @368741658 : before: [], after: []
+	Dummy Container (After) @1161606308 : before: [], after: []
+	FMLMod:testa{1.0.0} : before: [], after: [testb]
+	FMLMod:testb{1.0.0} : before: [], after: [testa]
+
+[13:26:48] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception
+net.minecraftforge.fml.common.toposort.ModSortingException: There was a cycle detected in the input graph, sorting is not possible
+A dependency cycle was detected in the input mod set so an ordering cannot be determined
+The first mod in the cycle is FMLMod:testa{1.0.0}
+The mod cycle involves:
+	Dummy Container (AfterAll) @368741658 : before: [], after: []
+	Dummy Container (After) @1161606308 : before: [], after: []
+	FMLMod:testa{1.0.0} : before: [], after: [testb]
+	FMLMod:testb{1.0.0} : before: [], after: [testa]
+
+[13:26:48] [Server thread/ERROR] [minecraft/MinecraftServer]: This crash report has been saved to: /server/./crash-reports/crash-2026-12-01_13.26.48-server.txt
+[13:26:48] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[13:26:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[13:26:48] [Server thread/INFO] [FML]: The state engine was in incorrect state CONSTRUCTING and forced into state SERVER_STOPPED. Errors may have been discarded.
+[13:26:48] [Server Shutdown Thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[13:26:48] [Server Shutdown Thread/INFO] [minecraft/MinecraftServer]: Saving worlds

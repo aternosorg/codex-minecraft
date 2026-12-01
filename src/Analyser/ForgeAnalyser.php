@@ -14,6 +14,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderMissingP
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMissingDatapackModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDependencyCycleProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDependencyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDependencyVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDuplicateProblem;
@@ -47,6 +48,7 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeWorldUnidentifiedMappingsProblem::class);
         $this->addPossibleInsightClass(ForgeModDependencyProblem::class);
         $this->addPossibleInsightClass(ForgeModDependencyVersionProblem::class);
+        $this->addPossibleInsightClass(ForgeModDependencyCycleProblem::class);
         $this->addPossibleInsightClass(ForgeModDuplicateProblem::class);
         $this->addPossibleInsightClass(ForgeModFatalProblem::class);
         $this->addPossibleInsightClass(ForgeModExceptionProblem::class);

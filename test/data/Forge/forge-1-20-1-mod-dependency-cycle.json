@@ -1,0 +1,290 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.20.1",
+    "title": "Forge 1.20.1 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:33:52,570 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:52] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:33:52] [main\/WARN] [ne.mi.fm.lo.FMLConfig\/CORE]: Configuration file \/server\/config\/fml.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.FMLConfig\/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:33:52] [main\/INFO] [ne.mi.fm.lo.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forgeserver"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:52] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:33:52] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:\/server\/libraries\/org\/spongepowered\/mixin\/0.8.5\/mixin-0.8.5.jar%2365!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/fmlcore\/1.20.1-47.4.29\/fmlcore-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/javafmllanguage\/1.20.1-47.4.29\/javafmllanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/lowcodelanguage\/1.20.1-47.4.29\/lowcodelanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:33:53] [main\/WARN] [ne.mi.fm.lo.mo.ModFileParser\/LOADING]: Mod file \/server\/libraries\/net\/minecraftforge\/mclanguage\/1.20.1-47.4.29\/mclanguage-1.20.1-47.4.29.jar is missing mods.toml file"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:33:53] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[13:33:53] [main\/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator\/]: No dependencies to load found. Skipping!"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:33:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:33:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]: Mod Sorting failed."
+                },
+                {
+                    "number": 17,
+                    "content": "Detected Cycles: [[net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@535b8c24, net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@676f0a60]]"
+                },
+                {
+                    "number": 18,
+                    "content": ""
+                },
+                {
+                    "number": 19,
+                    "content": "Exception in thread \"main\" java.lang.NullPointerException: Cannot invoke \"java.util.List.stream()\" because \"sortedList\" is null"
+                },
+                {
+                    "number": 20,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "Mods depend on each other in a circle, so the mod loader cannot sort them.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:33:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]:",
+                    "lines": [
+                        {
+                            "number": 16,
+                            "content": "[13:33:53] [main\/ERROR] [ne.mi.fm.lo.ModSorter\/LOADING]: Mod Sorting failed."
+                        },
+                        {
+                            "number": 17,
+                            "content": "Detected Cycles: [[net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@535b8c24, net.minecraftforge.fml.loading.moddiscovery.ModFileInfo@676f0a60]]"
+                        },
+                        {
+                            "number": 18,
+                            "content": ""
+                        },
+                        {
+                            "number": 19,
+                            "content": "Exception in thread \"main\" java.lang.NullPointerException: Cannot invoke \"java.util.List.stream()\" because \"sortedList\" is null"
+                        },
+                        {
+                            "number": 20,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": []
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.20.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.20.1"
+            },
+            {
+                "message": "Forge version: 47.4.29",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.29, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "47.4.29"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:33:52] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}

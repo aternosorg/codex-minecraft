@@ -24,6 +24,7 @@
   "mod-dependency-problem": "The mod '{{mod-name}}' is missing the required mod {{dependency-mod-name}}.",
   "mod-dependency-problem-plural": "The mod '{{mod-name}}' is missing the required mods {{dependency-mod-list}}.",
   "mod-dependency-version-problem": "The mod '{{mod-name}}' requires the mod '{{dependency-mod-name}}' in version {{required-version}}, but another version is installed: {{installed-version}}.",
+  "mod-dependency-cycle-problem": "Mods depend on each other in a circle, so the mod loader cannot sort them.",
   "mod-language-adapter-problem": "The mod '{{mod-name}}' needs the language adapter '{{adapter}}', which is not installed.",
   "mod-duplicate-problem": "There are multiple mod files for the mod name '{{mod-name}}': '{{first-mod-path}}' and '{{second-mod-path}}'.",
   "mod-duplicate-problem-no-path": "There are multiple mod files for the mod name '{{mod-name}}'.",
