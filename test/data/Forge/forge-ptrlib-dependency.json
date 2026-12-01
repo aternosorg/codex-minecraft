@@ -8020,6 +8020,23 @@
                 "value": "1.12.2"
             },
             {
+                "message": "Java version: 1.8.0_232",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[17:03:23] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 6,
+                            "content": "[17:03:23] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_232, running on Linux:amd64:4.4.0-171-generic, installed at \/usr\/local\/openjdk-8\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_232"
+            },
+            {
                 "message": "Forge version: 14.23.5.2847",
                 "counter": 1,
                 "entry": {

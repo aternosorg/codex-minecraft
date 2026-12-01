@@ -1,0 +1,6 @@
+[21:18:30] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading
+[21:18:30] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.12.115+deb13.1-amd64, installed at /opt/java/openjdk/jre
+[21:18:31] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}
+[21:18:32] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Starting minecraft server version 1.12.2
+[21:18:32] [Server thread/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized
+[21:18:32] [Server thread/INFO] [FML]: Forge Mod Loader has identified 4 mods to load

@@ -1,0 +1,135 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.12.2",
+    "title": "Forge 1.12.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:18:30] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[21:18:30] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:18:30] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[21:18:30] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.12.115+deb13.1-amd64, installed at \/opt\/java\/openjdk\/jre"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:18:31] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[21:18:31] [main\/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:18:32] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[21:18:32] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Starting minecraft server version 1.12.2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:18:32] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[21:18:32] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[21:18:32] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[21:18:32] [Server thread\/INFO] [FML]: Forge Mod Loader has identified 4 mods to load"
+                },
+                {
+                    "number": 7,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [],
+        "information": [
+            {
+                "message": "Minecraft version: 1.12.2",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[21:18:30] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[21:18:30] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.12.2"
+            },
+            {
+                "message": "Java version: 1.8.0_514",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[21:18:30] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[21:18:30] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.12.115+deb13.1-amd64, installed at \/opt\/java\/openjdk\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_514"
+            },
+            {
+                "message": "Forge version: 14.23.5.2864",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[21:18:32] [Server thread\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[21:18:32] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "14.23.5.2864"
+            }
+        ]
+    }
+}

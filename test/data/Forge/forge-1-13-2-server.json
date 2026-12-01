@@ -1,0 +1,927 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.13.2",
+    "title": "Forge 1.13.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:27.149] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[30Nov2026 21:17:27.149] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 25.0.219, --fml.mcpVersion, 20190213.203750, --fml.mcVersion, 1.13.2, --fml.forgeGroup, net.minecraftforge, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:27.151] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[30Nov2026 21:17:27.151] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher starting: java version 1.8.0_514"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:27.190] [main\/INFO] [net.minecraftforge.fml.loading.FixSSL\/CORE]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[30Nov2026 21:17:27.190] [main\/INFO] [net.minecraftforge.fml.loading.FixSSL\/CORE]: Added Lets Encrypt root certificates as additional trust"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:27.371] [main\/INFO] [cpw.mods.modlauncher.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[30Nov2026 21:17:27.371] [main\/INFO] [cpw.mods.modlauncher.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'fmlserver' with arguments [--gameDir, ., nogui]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.517] [main\/WARN] [net.minecraft.command.Commands\/]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[30Nov2026 21:17:30.517] [main\/WARN] [net.minecraft.command.Commands\/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.518] [main\/WARN] [net.minecraft.command.Commands\/]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[30Nov2026 21:17:30.518] [main\/WARN] [net.minecraft.command.Commands\/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.518] [main\/WARN] [net.minecraft.command.Commands\/]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[30Nov2026 21:17:30.518] [main\/WARN] [net.minecraft.command.Commands\/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.519] [main\/WARN] [net.minecraft.command.Commands\/]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[30Nov2026 21:17:30.519] [main\/WARN] [net.minecraft.command.Commands\/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.519] [main\/WARN] [net.minecraft.command.Commands\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[30Nov2026 21:17:30.519] [main\/WARN] [net.minecraft.command.Commands\/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.583] [main\/INFO] [net.minecraft.item.crafting.RecipeManager\/]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[30Nov2026 21:17:30.583] [main\/INFO] [net.minecraft.item.crafting.RecipeManager\/]: Loaded 0 recipes"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.585] [main\/INFO] [net.minecraft.advancements.AdvancementList\/]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[30Nov2026 21:17:30.585] [main\/INFO] [net.minecraft.advancements.AdvancementList\/]: Loaded 0 advancements"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.591] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[30Nov2026 21:17:30.591] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Starting minecraft server version 1.13.2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.626] [Server thread\/INFO] [net.minecraftforge.fml.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[30Nov2026 21:17:30.626] [Server thread\/INFO] [net.minecraftforge.fml.ModLoader\/CORE]: Loading Network data for FML net version: FML2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.678] [modloading-worker-1\/INFO] [net.minecraftforge.common.ForgeMod\/FORGEMOD]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[30Nov2026 21:17:30.678] [modloading-worker-1\/INFO] [net.minecraftforge.common.ForgeMod\/FORGEMOD]: Forge mod loading, version 25.0.219, for MC 1.13.2 with MCP 20190213.203750"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.678] [modloading-worker-1\/INFO] [net.minecraftforge.common.MinecraftForge\/FORGE]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[30Nov2026 21:17:30.678] [modloading-worker-1\/INFO] [net.minecraftforge.common.MinecraftForge\/FORGE]: MinecraftForge v25.0.219 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.905] [Forge Version Check\/INFO] [net.minecraftforge.fml.VersionChecker\/]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[30Nov2026 21:17:30.905] [Forge Version Check\/INFO] [net.minecraftforge.fml.VersionChecker\/]: [forge] Starting version check at https:\/\/files.minecraftforge.net\/maven\/net\/minecraftforge\/forge\/promotions_slim.json"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.905] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[30Nov2026 21:17:30.905] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Loading properties"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.909] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[30Nov2026 21:17:30.909] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Default game type: SURVIVAL"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.909] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[30Nov2026 21:17:30.909] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Generating keypair"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.943] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[30Nov2026 21:17:30.943] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Starting Minecraft server on *:56121"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:30.961] [Server thread\/INFO] [net.minecraft.network.NetworkSystem\/]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[30Nov2026 21:17:30.961] [Server thread\/INFO] [net.minecraft.network.NetworkSystem\/]: Using epoll channel type"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.048] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[30Nov2026 21:17:31.048] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Configuration file .\/world\/serverconfig\/forge-server.toml is not correct. Correcting"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server was corrected from null to SimpleCommentedConfig:{}"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.removeErroringEntities was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.removeErroringTileEntities was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 26,
+                    "content": "[30Nov2026 21:17:31.049] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 27,
+                    "content": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to 0.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 28,
+                    "content": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.zombieBabyChance was corrected from null to 0.05"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 29,
+                    "content": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.logCascadingWorldGeneration was corrected from null to true"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 30,
+                    "content": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.fixVanillaCascading was corrected from null to false"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.dimensionUnloadQueueDelay was corrected from null to 0"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "[30Nov2026 21:17:31.050] [Server thread\/WARN] [net.minecraftforge.common.ForgeConfigSpec\/CORE]: Incorrect key server.clumpingThreshold was corrected from null to 64"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.059] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "[30Nov2026 21:17:31.059] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Preparing level \"world\""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.066] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 34,
+                    "content": "[30Nov2026 21:17:31.066] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Found new data pack vanilla, loading it automatically"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.067] [Server thread\/INFO] [net.minecraft.resources.SimpleReloadableResourceManager\/]:",
+            "lines": [
+                {
+                    "number": 35,
+                    "content": "[30Nov2026 21:17:31.067] [Server thread\/INFO] [net.minecraft.resources.SimpleReloadableResourceManager\/]: Reloading ResourceManager: Default, forge-1.13.2-25.0.219-universal.jar"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.098] [Forge Version Check\/INFO] [net.minecraftforge.fml.VersionChecker\/]:",
+            "lines": [
+                {
+                    "number": 36,
+                    "content": "[30Nov2026 21:17:31.098] [Forge Version Check\/INFO] [net.minecraftforge.fml.VersionChecker\/]: [forge] Found status: BETA_OUTDATED Current: 25.0.219 Target: 25.0.223"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.220] [Server thread\/INFO] [net.minecraft.item.crafting.RecipeManager\/]:",
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "[30Nov2026 21:17:31.220] [Server thread\/INFO] [net.minecraft.item.crafting.RecipeManager\/]: Loaded 524 recipes"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:31.362] [Server thread\/INFO] [net.minecraft.advancements.AdvancementList\/]:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "[30Nov2026 21:17:31.362] [Server thread\/INFO] [net.minecraft.advancements.AdvancementList\/]: Loaded 571 advancements"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:33.038] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "[30Nov2026 21:17:33.038] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing start region for dimension minecraft:overworld"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:33.697] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "[30Nov2026 21:17:33.697] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 4%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:33.842] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[30Nov2026 21:17:33.842] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 8%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:33.984] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[30Nov2026 21:17:33.984] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 12%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:34.127] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[30Nov2026 21:17:34.127] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 16%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:34.278] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 44,
+                    "content": "[30Nov2026 21:17:34.278] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 20%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:34.435] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "[30Nov2026 21:17:34.435] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 24%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:34.576] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "[30Nov2026 21:17:34.576] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 28%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:34.713] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "[30Nov2026 21:17:34.713] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 32%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:34.851] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "[30Nov2026 21:17:34.851] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 36%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:34.990] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 49,
+                    "content": "[30Nov2026 21:17:34.990] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 40%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:35.126] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 50,
+                    "content": "[30Nov2026 21:17:35.126] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 44%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:35.251] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 51,
+                    "content": "[30Nov2026 21:17:35.251] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 48%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:35.391] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 52,
+                    "content": "[30Nov2026 21:17:35.391] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 52%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:35.535] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 53,
+                    "content": "[30Nov2026 21:17:35.535] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 56%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:35.677] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 54,
+                    "content": "[30Nov2026 21:17:35.677] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 60%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:35.815] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 55,
+                    "content": "[30Nov2026 21:17:35.815] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 64%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:35.947] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 56,
+                    "content": "[30Nov2026 21:17:35.947] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 68%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:36.071] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 57,
+                    "content": "[30Nov2026 21:17:36.071] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 72%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:36.201] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 58,
+                    "content": "[30Nov2026 21:17:36.201] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 76%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:36.334] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 59,
+                    "content": "[30Nov2026 21:17:36.334] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 80%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:36.469] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 60,
+                    "content": "[30Nov2026 21:17:36.469] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 84%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:36.613] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 61,
+                    "content": "[30Nov2026 21:17:36.613] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 88%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:36.758] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 62,
+                    "content": "[30Nov2026 21:17:36.758] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 92%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:36.908] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 63,
+                    "content": "[30Nov2026 21:17:36.908] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 96%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:37.061] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 64,
+                    "content": "[30Nov2026 21:17:37.061] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing spawn area: 100%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:37.061] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 65,
+                    "content": "[30Nov2026 21:17:37.061] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Time elapsed: 4022 ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:37.062] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 66,
+                    "content": "[30Nov2026 21:17:37.062] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Done (6.025s)! For help, type \"help\""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:37.063] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 67,
+                    "content": "[30Nov2026 21:17:37.063] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Starting GS4 status listener"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:17:37.065] [Query Listener #1\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 68,
+                    "content": "[30Nov2026 21:17:37.065] [Query Listener #1\/INFO] [net.minecraft.server.MinecraftServer\/]: Query running on 0.0.0.0:9898"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:10.487] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 69,
+                    "content": "[30Nov2026 21:18:10.487] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Stopping the server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:10.536] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 70,
+                    "content": "[30Nov2026 21:18:10.536] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:10.537] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 71,
+                    "content": "[30Nov2026 21:18:10.537] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving players"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:10.537] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 72,
+                    "content": "[30Nov2026 21:18:10.537] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving worlds"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:10.537] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 73,
+                    "content": "[30Nov2026 21:18:10.537] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving chunks for level 'world'\/minecraft:overworld"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:11.340] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 74,
+                    "content": "[30Nov2026 21:18:11.340] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:11.341] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 75,
+                    "content": "[30Nov2026 21:18:11.341] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving players"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:11.341] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 76,
+                    "content": "[30Nov2026 21:18:11.341] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving worlds"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:11.341] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 77,
+                    "content": "[30Nov2026 21:18:11.341] [Server Shutdown Thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving chunks for level 'world'\/minecraft:overworld"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[30Nov2026 21:18:11.341] [Thread-7\/FATAL] [net.minecraftforge.fml.packs.ModFileResourcePack\/]:",
+            "lines": [
+                {
+                    "number": 78,
+                    "content": "[30Nov2026 21:18:11.341] [Thread-7\/FATAL] [net.minecraftforge.fml.packs.ModFileResourcePack\/]: Failed to clean up tempdir \/tmp\/modpacktmp6063550771062354956"
+                },
+                {
+                    "number": 79,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [],
+        "information": [
+            {
+                "message": "Minecraft version: 1.13.2",
+                "counter": 3,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[30Nov2026 21:17:27.149] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[30Nov2026 21:17:27.149] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 25.0.219, --fml.mcpVersion, 20190213.203750, --fml.mcVersion, 1.13.2, --fml.forgeGroup, net.minecraftforge, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.13.2"
+            },
+            {
+                "message": "Forge version: 25.0.219",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[30Nov2026 21:17:27.149] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[30Nov2026 21:17:27.149] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 25.0.219, --fml.mcpVersion, 20190213.203750, --fml.mcVersion, 1.13.2, --fml.forgeGroup, net.minecraftforge, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "25.0.219"
+            },
+            {
+                "message": "Java version: 1.8.0_514",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[30Nov2026 21:17:27.151] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[30Nov2026 21:17:27.151] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher starting: java version 1.8.0_514"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_514"
+            }
+        ]
+    }
+}

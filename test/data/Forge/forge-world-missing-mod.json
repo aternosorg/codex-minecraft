@@ -3814,6 +3814,23 @@
                 "value": "1.8.9"
             },
             {
+                "message": "Java version: 1.8.0_144",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[21:32:33] [main\/INFO] [FML\/]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[21:32:33] [main\/INFO] [FML\/]: Java is Java HotSpot(TM) 64-Bit Server VM, version 1.8.0_144, running on Linux:amd64:4.4.0-141-generic, installed at \/aternos\/bin\/jdk1.8.0_144\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_144"
+            },
+            {
                 "message": "Forge version: 11.15.1.2318",
                 "counter": 1,
                 "entry": {
