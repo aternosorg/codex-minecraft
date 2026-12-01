@@ -104,7 +104,6 @@
   "type-network-protocol-error-report": "Network Protocol Error Report",
   "type-unknown": "Unknown Log",
   "forge-language-provider-version-problem": "The mod '{{mod-file}}' requires '{{required-version}}', but '{{found-version}}' is installed.",
-  "forge-language-provider-missing-problem": "The mod '{{mod-file}}' requires '{{language-provider}}', which is not installed.",
   "plugin-api-version-lower-than-allowed-problem": "The plugin '{{plugin-name}}' has an API version specified that is lower than the minimum allowed version.",
   "change-minimum-api-version-solution": "Change 'minimum-api' in bukkit.yml to {{api-version}}, lower or even 'none'.",
   "auth-server-problem": "The Mojang/Microsoft authentication servers are currently unreachable!",

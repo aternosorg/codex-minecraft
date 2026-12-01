@@ -21,9 +21,9 @@ class ForgeLanguageProviderMissingProblem extends ForgeModProblem
      */
     public function getMessage(): string
     {
-        return Translator::getInstance()->getTranslation("forge-language-provider-missing-problem", [
-            "mod-file" => $this->getModName(),
-            "language-provider" => $this->getLanguageProvider()
+        return Translator::getInstance()->getTranslation("mod-language-adapter-problem", [
+            "mod-name" => $this->getModName(),
+            "adapter" => $this->getLanguageProvider()
         ]);
     }
 

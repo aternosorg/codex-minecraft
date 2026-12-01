@@ -584,7 +584,7 @@
     "analysis": {
         "problems": [
             {
-                "message": "The mod 'testa.jar' requires 'nosuchloader', which is not installed.",
+                "message": "The mod 'testa.jar' needs the language adapter 'nosuchloader', which is not installed.",
                 "counter": 3,
                 "entry": {
                     "level": 2,
