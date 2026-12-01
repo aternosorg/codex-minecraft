@@ -815,7 +815,7 @@
     "analysis": {
         "problems": [
             {
-                "message": "The mod file '\/server\/mods\/testa.jar' has invalid mod information (mods.toml), for example a missing license, an invalid mod ID or a syntax error, and cannot be loaded.",
+                "message": "The mod file '\/server\/mods\/testa.jar' has an invalid mods.toml.",
                 "counter": 3,
                 "entry": {
                     "level": 2,

@@ -32,7 +32,10 @@ class FabricInvalidModMetadataProblem extends FabricProblem
      */
     public function getMessage(): string
     {
-        return Translator::getInstance()->getTranslation("mod-metadata-invalid-problem", ["file-path" => $this->getPath()]);
+        return Translator::getInstance()->getTranslation("mod-metadata-invalid-problem", [
+            "file-path" => $this->getPath(),
+            "metadata-file" => "fabric.mod.json"
+        ]);
     }
 
     /**

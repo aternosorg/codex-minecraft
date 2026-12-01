@@ -32,7 +32,10 @@ class ForgeInvalidModFileProblem extends ForgeProblem
      */
     public function getMessage(): string
     {
-        return Translator::getInstance()->getTranslation("mod-file-invalid-problem", ["file-path" => $this->getPath()]);
+        return Translator::getInstance()->getTranslation("mod-metadata-invalid-problem", [
+            "file-path" => $this->getPath(),
+            "metadata-file" => "mods.toml"
+        ]);
     }
 
     /**
