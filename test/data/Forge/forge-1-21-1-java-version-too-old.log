@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.IllegalStateException: Current Java is 17 but we require at least 21
+	at net.minecraftforge.bootstrap.shim.Main.main(Main.java:32)
