@@ -1,0 +1,870 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.12.2",
+    "title": "Forge 1.12.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:27:28,308 main WARN Disabling terminal, you're running in an unsupported environment."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:27:28] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:27:28] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:27:28] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:27:28] [main\/WARN] [FML]: The coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:27:28] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:27:28] [main\/WARN] [FML]: The coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:27:28] [main\/INFO] [FML]: Searching \/server\/.\/mods for mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:28] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:27:28] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:27:30] [main\/ERROR] [FML]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[13:27:30] [main\/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:30] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[13:27:30] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:30] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[13:27:30] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:30] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[13:27:30] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:30] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[13:27:30] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:30] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[13:27:30] [main\/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:36] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[13:27:36] [Server thread\/INFO] [minecraft\/DedicatedServer]: Starting minecraft server version 1.12.2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:36] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[13:27:36] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:36] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[13:27:36] [Server thread\/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:36] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[13:27:36] [Server thread\/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:36] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[13:27:36] [Server thread\/INFO] [FML]: Replaced 1227 ore ingredients"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:36] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 26,
+                    "content": "[13:27:36] [Server thread\/INFO] [FML]: Config directory created successfully"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:37] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 27,
+                    "content": "[13:27:37] [Server thread\/INFO] [FML]: Searching \/server\/.\/mods for mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:37] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 28,
+                    "content": "[13:27:37] [Server thread\/INFO] [FML]: Forge Mod Loader has identified 5 mods to load"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:27:37] [Server thread\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 29,
+                    "content": "[13:27:37] [Server thread\/WARN] [FML]: Missing English translation for FML: assets\/fml\/lang\/en_us.lang"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:27:37] [Server thread\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 30,
+                    "content": "[13:27:37] [Server thread\/WARN] [FML]: Missing English translation for testa: assets\/testa\/lang\/en_us.lang"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:38] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "[13:27:38] [Server thread\/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, testa] at CLIENT"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:38] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "[13:27:38] [Server thread\/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, testa] at SERVER"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:27:38] [Server thread\/ERROR] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "[13:27:38] [Server thread\/ERROR] [minecraft\/MinecraftServer]: Encountered an unexpected exception"
+                },
+                {
+                    "number": 34,
+                    "content": "net.minecraftforge.fml.common.LoaderException: testa Failed to load new mod instance."
+                },
+                {
+                    "number": 35,
+                    "content": ""
+                },
+                {
+                    "number": 36,
+                    "content": "\tat net.minecraftforge.fml.common.FMLModContainer.constructMod(FMLModContainer.java:604) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 37,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 38,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 39,
+                    "content": "\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 40,
+                    "content": "\tat java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 41,
+                    "content": "\tat com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:91) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 42,
+                    "content": "\tat com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:150) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 43,
+                    "content": "\tat com.google.common.eventbus.Subscriber$1.run(Subscriber.java:76) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 44,
+                    "content": "\tat com.google.common.util.concurrent.MoreExecutors$DirectExecutor.execute(MoreExecutors.java:399) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 45,
+                    "content": "\tat com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:71) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 46,
+                    "content": "\tat com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:116) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 47,
+                    "content": "\tat com.google.common.eventbus.EventBus.post(EventBus.java:217) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 48,
+                    "content": "\tat net.minecraftforge.fml.common.LoadController.sendEventToModContainer(LoadController.java:219) ~[LoadController.class:?]"
+                },
+                {
+                    "number": 49,
+                    "content": "\tat net.minecraftforge.fml.common.LoadController.propogateStateMessage(LoadController.java:197) ~[LoadController.class:?]"
+                },
+                {
+                    "number": 50,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 51,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 52,
+                    "content": "\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 53,
+                    "content": "\tat java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 54,
+                    "content": "\tat com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:91) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 55,
+                    "content": "\tat com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:150) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 56,
+                    "content": "\tat com.google.common.eventbus.Subscriber$1.run(Subscriber.java:76) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 57,
+                    "content": "\tat com.google.common.util.concurrent.MoreExecutors$DirectExecutor.execute(MoreExecutors.java:399) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 58,
+                    "content": "\tat com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:71) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 59,
+                    "content": "\tat com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:116) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 60,
+                    "content": "\tat com.google.common.eventbus.EventBus.post(EventBus.java:217) ~[minecraft_server.1.12.2.jar:?]"
+                },
+                {
+                    "number": 61,
+                    "content": "\tat net.minecraftforge.fml.common.LoadController.distributeStateMessage(LoadController.java:136) ~[LoadController.class:?]"
+                },
+                {
+                    "number": 62,
+                    "content": "\tat net.minecraftforge.fml.common.Loader.loadMods(Loader.java:595) ~[Loader.class:?]"
+                },
+                {
+                    "number": 63,
+                    "content": "\tat net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:98) ~[FMLServerHandler.class:?]"
+                },
+                {
+                    "number": 64,
+                    "content": "\tat net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:333) ~[FMLCommonHandler.class:?]"
+                },
+                {
+                    "number": 65,
+                    "content": "\tat net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:125) ~[nz.class:?]"
+                },
+                {
+                    "number": 66,
+                    "content": "\tat net.minecraft.server.MinecraftServer.run(MinecraftServer.java:486) [MinecraftServer.class:?]"
+                },
+                {
+                    "number": 67,
+                    "content": "\tat java.lang.Thread.run(Thread.java:750) [?:1.8.0_514]"
+                },
+                {
+                    "number": 68,
+                    "content": "Caused by: java.lang.RuntimeException: test mod constructor failed"
+                },
+                {
+                    "number": 69,
+                    "content": "\tat testmod.testa.Main.<init>(Main.java:6) ~[Main.class:?]"
+                },
+                {
+                    "number": 70,
+                    "content": "\tat sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 71,
+                    "content": "\tat sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 72,
+                    "content": "\tat sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 73,
+                    "content": "\tat java.lang.reflect.Constructor.newInstance(Constructor.java:423) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 74,
+                    "content": "\tat java.lang.Class.newInstance(Class.java:442) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 75,
+                    "content": "\tat net.minecraftforge.fml.common.ILanguageAdapter$JavaAdapter.getNewInstance(ILanguageAdapter.java:191) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 76,
+                    "content": "\tat net.minecraftforge.fml.common.FMLModContainer.constructMod(FMLModContainer.java:599) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 77,
+                    "content": "\t... 31 more"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:27:38] [Server thread\/ERROR] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 78,
+                    "content": "[13:27:38] [Server thread\/ERROR] [minecraft\/MinecraftServer]: This crash report has been saved to: \/server\/.\/crash-reports\/crash-2026-12-01_13.27.38-server.txt"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:38] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 79,
+                    "content": "[13:27:38] [Server thread\/INFO] [minecraft\/MinecraftServer]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:38] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 80,
+                    "content": "[13:27:38] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving worlds"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:38] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 81,
+                    "content": "[13:27:38] [Server thread\/INFO] [FML]: The state engine was in incorrect state PREINITIALIZATION and forced into state SERVER_STOPPED. Errors may have been discarded."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:39] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 82,
+                    "content": "[13:27:39] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:27:39] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 83,
+                    "content": "[13:27:39] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]: Saving worlds"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod 'testa' has a fatal error.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:27:38] [Server thread\/ERROR] [minecraft\/MinecraftServer]:",
+                    "lines": [
+                        {
+                            "number": 33,
+                            "content": "[13:27:38] [Server thread\/ERROR] [minecraft\/MinecraftServer]: Encountered an unexpected exception"
+                        },
+                        {
+                            "number": 34,
+                            "content": "net.minecraftforge.fml.common.LoaderException: testa Failed to load new mod instance."
+                        },
+                        {
+                            "number": 35,
+                            "content": ""
+                        },
+                        {
+                            "number": 36,
+                            "content": "\tat net.minecraftforge.fml.common.FMLModContainer.constructMod(FMLModContainer.java:604) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 37,
+                            "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 38,
+                            "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 39,
+                            "content": "\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 40,
+                            "content": "\tat java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 41,
+                            "content": "\tat com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:91) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 42,
+                            "content": "\tat com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:150) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 43,
+                            "content": "\tat com.google.common.eventbus.Subscriber$1.run(Subscriber.java:76) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 44,
+                            "content": "\tat com.google.common.util.concurrent.MoreExecutors$DirectExecutor.execute(MoreExecutors.java:399) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 45,
+                            "content": "\tat com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:71) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 46,
+                            "content": "\tat com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:116) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 47,
+                            "content": "\tat com.google.common.eventbus.EventBus.post(EventBus.java:217) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 48,
+                            "content": "\tat net.minecraftforge.fml.common.LoadController.sendEventToModContainer(LoadController.java:219) ~[LoadController.class:?]"
+                        },
+                        {
+                            "number": 49,
+                            "content": "\tat net.minecraftforge.fml.common.LoadController.propogateStateMessage(LoadController.java:197) ~[LoadController.class:?]"
+                        },
+                        {
+                            "number": 50,
+                            "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 51,
+                            "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 52,
+                            "content": "\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 53,
+                            "content": "\tat java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 54,
+                            "content": "\tat com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:91) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 55,
+                            "content": "\tat com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:150) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 56,
+                            "content": "\tat com.google.common.eventbus.Subscriber$1.run(Subscriber.java:76) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 57,
+                            "content": "\tat com.google.common.util.concurrent.MoreExecutors$DirectExecutor.execute(MoreExecutors.java:399) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 58,
+                            "content": "\tat com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:71) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 59,
+                            "content": "\tat com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:116) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 60,
+                            "content": "\tat com.google.common.eventbus.EventBus.post(EventBus.java:217) ~[minecraft_server.1.12.2.jar:?]"
+                        },
+                        {
+                            "number": 61,
+                            "content": "\tat net.minecraftforge.fml.common.LoadController.distributeStateMessage(LoadController.java:136) ~[LoadController.class:?]"
+                        },
+                        {
+                            "number": 62,
+                            "content": "\tat net.minecraftforge.fml.common.Loader.loadMods(Loader.java:595) ~[Loader.class:?]"
+                        },
+                        {
+                            "number": 63,
+                            "content": "\tat net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:98) ~[FMLServerHandler.class:?]"
+                        },
+                        {
+                            "number": 64,
+                            "content": "\tat net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:333) ~[FMLCommonHandler.class:?]"
+                        },
+                        {
+                            "number": 65,
+                            "content": "\tat net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:125) ~[nz.class:?]"
+                        },
+                        {
+                            "number": 66,
+                            "content": "\tat net.minecraft.server.MinecraftServer.run(MinecraftServer.java:486) [MinecraftServer.class:?]"
+                        },
+                        {
+                            "number": 67,
+                            "content": "\tat java.lang.Thread.run(Thread.java:750) [?:1.8.0_514]"
+                        },
+                        {
+                            "number": 68,
+                            "content": "Caused by: java.lang.RuntimeException: test mod constructor failed"
+                        },
+                        {
+                            "number": 69,
+                            "content": "\tat testmod.testa.Main.<init>(Main.java:6) ~[Main.class:?]"
+                        },
+                        {
+                            "number": 70,
+                            "content": "\tat sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 71,
+                            "content": "\tat sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 72,
+                            "content": "\tat sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 73,
+                            "content": "\tat java.lang.reflect.Constructor.newInstance(Constructor.java:423) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 74,
+                            "content": "\tat java.lang.Class.newInstance(Class.java:442) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 75,
+                            "content": "\tat net.minecraftforge.fml.common.ILanguageAdapter$JavaAdapter.getNewInstance(ILanguageAdapter.java:191) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 76,
+                            "content": "\tat net.minecraftforge.fml.common.FMLModContainer.constructMod(FMLModContainer.java:599) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 77,
+                            "content": "\t... 31 more"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Remove the mod 'testa'."
+                    },
+                    {
+                        "message": "Install a different version of the mod 'testa'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.12.2",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:27:28] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[13:27:28] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.12.2"
+            },
+            {
+                "message": "Java version: 1.8.0_514",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:27:28] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 6,
+                            "content": "[13:27:28] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_514"
+            },
+            {
+                "message": "Forge version: 14.23.5.2864",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:27:36] [Server thread\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 22,
+                            "content": "[13:27:36] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "14.23.5.2864"
+            }
+        ]
+    }
+}
