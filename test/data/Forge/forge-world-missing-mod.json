@@ -3749,29 +3749,6 @@
     "analysis": {
         "problems": [
             {
-                "message": "This world was saved with mod 'mcp' version 9.42 and it is now at version 9.19.",
-                "counter": 1,
-                "entry": {
-                    "level": 6,
-                    "time": null,
-                    "prefix": "[21:33:34] [Server thread\/INFO] [fml.ModTracker\/]:",
-                    "lines": [
-                        {
-                            "number": 327,
-                            "content": "[21:33:34] [Server thread\/INFO] [fml.ModTracker\/]: This world was saved with mod mcp version 9.42 and it is now at version 9.19, things may not work well"
-                        }
-                    ]
-                },
-                "solutions": [
-                    {
-                        "message": "Install the mod 'mcp' with version 9.42."
-                    },
-                    {
-                        "message": "Do nothing. This problem might fix itself."
-                    }
-                ]
-            },
-            {
                 "message": "The world was saved with mod 'lucraftcore' which appears to be missing.",
                 "counter": 1,
                 "entry": {

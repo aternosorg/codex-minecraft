@@ -145,7 +145,7 @@
     "analysis": {
         "problems": [
             {
-                "message": "This world was saved with mod 'Forge' version 12.16.1.1938 and it is now at version 11.15.1.2318.",
+                "message": "This world was saved with Forge version 12.16.1.1938, but Forge 11.15.1.2318 is installed.",
                 "counter": 1,
                 "entry": {
                     "level": 6,
@@ -160,7 +160,7 @@
                 },
                 "solutions": [
                     {
-                        "message": "Install the mod 'Forge' with version 12.16.1.1938."
+                        "message": "Install a different Forge version."
                     },
                     {
                         "message": "Do nothing. This problem might fix itself."

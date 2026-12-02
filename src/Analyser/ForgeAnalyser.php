@@ -27,6 +27,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongForgeVersionProb
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongMinecraftVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMultipleModulesExportProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgePtrLibDependencyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldForgeVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldMissingModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldModVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldUnidentifiedMappingsProblem;
@@ -48,6 +49,7 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeJavaVersionTooOldProblem::class);
         $this->addPossibleInsightClass(ForgeWorldMissingModProblem::class);
         $this->addPossibleInsightClass(ForgeWorldModVersionProblem::class);
+        $this->addPossibleInsightClass(ForgeWorldForgeVersionProblem::class);
         $this->addPossibleInsightClass(ForgeWorldUnknownRegistryTypeProblem::class);
         $this->addPossibleInsightClass(ForgeWorldUnidentifiedMappingsProblem::class);
         $this->addPossibleInsightClass(ForgeModDependencyProblem::class);

@@ -24,11 +24,18 @@ class ForgeWorldModVersionProblem extends ForgeModProblem
     }
 
     /**
+     * Matches e.g.:
+     * This world was saved with mod betterbuilderswands version 0.13.0 and it is now at version 0.11.1, things may not work well
+     *
+     * Forge also lists itself ("forge", or "Forge" and "FML" before 1.13), Minecraft and the mappings ("mcp") like mods.
+     * They are skipped, because they are not mods the user could install, the Forge version is reported by ForgeWorldForgeVersionProblem.
+     * Mods whose ID only starts with these names, like "forgemultipartcbe", are still matched.
+     *
      * @inheritDoc
      */
     public static function getPatterns(): array
     {
-        return ['/This world was saved with mod (\w+) version (\S+) and it is now at version ([^,]+), things may not work well/'];
+        return ['/This world was saved with mod (?!(?:[Ff]orge|FML|mcp|minecraft) )(?<mod>\w+) version (?<expectedVersion>\S+) and it is now at version (?<currentVersion>[^,]+), things may not work well/'];
     }
 
     /**
@@ -36,9 +43,9 @@ class ForgeWorldModVersionProblem extends ForgeModProblem
      */
     public function setMatches(array $matches, mixed $patternKey): void
     {
-        $this->modName = $matches[1];
-        $this->expectedVersion = $matches[2];
-        $this->currentVersion = $matches[3];
+        $this->modName = $matches["mod"];
+        $this->expectedVersion = $matches["expectedVersion"];
+        $this->currentVersion = $matches["currentVersion"];
 
         $this->addSolution(new ModInstallSolution($this->getModName(), $this->getExpectedVersion()));
         $this->addSolution(new DoNothingSolution());
