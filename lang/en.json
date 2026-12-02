@@ -33,6 +33,7 @@
   "mod-file-unknown-corrupt-problem": "A file in the mods folder is corrupt or incomplete.",
   "extracted-mod-jar-problem": "The folder '{{folder-path}}' contains an extracted mod. Forge only loads mods as jar files.",
   "mod-metadata-invalid-problem": "The mod file '{{file-path}}' has an invalid {{metadata-file}}.",
+  "mod-file-not-forge-problem": "The file '{{file-path}}' in the mods folder is not a Forge mod, for example a Fabric mod or a plugin.",
   "fml-config-invalid-problem": "The Forge config file '{{file-path}}' is invalid and could not be loaded.",
   "mod-exception-problem": "The mod '{{mod-name}}' has thrown an exception.",
   "mod-fatal-problem": "The mod '{{mod-name}}' has a fatal error.",

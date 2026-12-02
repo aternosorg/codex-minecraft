@@ -30,6 +30,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModJavaVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongForgeVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongMinecraftVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMultipleModulesExportProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeNonForgeModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgePtrLibDependencyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldForgeVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldMissingModProblem;
@@ -78,6 +79,7 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeExtractedModJarProblem::class);
         $this->addPossibleInsightClass(ForgeCoremodLoadProblem::class);
         $this->addPossibleInsightClass(ForgeInvalidModFileProblem::class);
+        $this->addPossibleInsightClass(ForgeNonForgeModFileProblem::class);
         $this->addPossibleInsightClass(ForgeFmlConfigInvalidProblem::class);
     }
 }
