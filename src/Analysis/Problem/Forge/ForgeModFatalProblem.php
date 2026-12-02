@@ -32,6 +32,9 @@ class ForgeModFatalProblem extends ForgeModProblem
      * The crash report in the log repeats the same line with a label in front of it,
      * which is not part of the name: "\tFailure message: Oculus (oculus) has failed to load correctly"
      *
+     * or a mod whose constructor failed on Forge 1.12, which only names the mod ID:
+     * net.minecraftforge.fml.common.LoaderException: testa Failed to load new mod instance.
+     *
      * @inheritDoc
      */
     public static function getPatterns(): array
@@ -40,7 +43,8 @@ class ForgeModFatalProblem extends ForgeModProblem
             'mod-state' => '/U[LCHIJAD]*E\s+(?<modId>\w+)\{(?<modVersion>[^\}]+)\} \[(?<modName>[^\]]+)\] \((?<modFileName>[^\)]+)\)/',
             // client-only causes are handled by ForgeClientOnlyModProblem
             // the name and id stay on one line, otherwise every "(" makes the pattern scan the rest of the entry
-            'failed-to-load' => '/^\h*(?:Failure message: )?(?<modName>[^\(\n]+) \((?<modId>[^\)\n]+)\) has failed to load correctly(?!\n' . ForgeClientOnlyModProblem::CLIENT_ONLY_CAUSE . ')/m'
+            'failed-to-load' => '/^\h*(?:Failure message: )?(?<modName>[^\(\n]+) \((?<modId>[^\)\n]+)\) has failed to load correctly(?!\n' . ForgeClientOnlyModProblem::CLIENT_ONLY_CAUSE . ')/m',
+            'mod-instance' => '/LoaderException: (?<modId>\S+) Failed to load new mod instance\./'
         ];
     }
 
@@ -50,7 +54,8 @@ class ForgeModFatalProblem extends ForgeModProblem
     public function setMatches(array $matches, mixed $patternKey): void
     {
         $this->modId = $matches['modId'];
-        $this->modName = $matches['modName'];
+        // Forge 1.12 only names the mod ID when the mod instance cannot be created
+        $this->modName = $matches['modName'] ?? $matches['modId'];
 
         switch ($patternKey) {
             case 'mod-state':
@@ -59,6 +64,7 @@ class ForgeModFatalProblem extends ForgeModProblem
                 $this->addSolution(new FileDeleteSolution("mods/" . $this->getModFileName()));
                 break;
             case 'failed-to-load':
+            case 'mod-instance':
                 $this->addSolution(new ModRemoveSolution($this->getModName()));
                 break;
         }
