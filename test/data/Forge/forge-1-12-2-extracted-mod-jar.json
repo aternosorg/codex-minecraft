@@ -1,0 +1,457 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.12.2",
+    "title": "Forge 1.12.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:28:44,966 main WARN Disabling terminal, you're running in an unsupported environment."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:28:45] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:28:45] [main\/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:28:45] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:28:45] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:28:45] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:45] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:28:45] [main\/WARN] [FML]: The coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:45] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:28:45] [main\/WARN] [FML]: The coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:45] [main\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:28:45] [main\/FATAL] [FML]: There appear to be jars extracted into the mods directory. This is VERY BAD and will almost NEVER WORK WELL"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:45] [main\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:28:45] [main\/FATAL] [FML]: You should place original jars only in the mods directory. NEVER extract them to the mods directory."
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:45] [main\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[13:28:45] [main\/FATAL] [FML]: The directories below appear to be extracted jar files. Fix this before you continue."
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:45] [main\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[13:28:45] [main\/FATAL] [FML]: Directory extractedmod contains [MANIFEST.MF]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:28:45] [main\/FATAL] [FML]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[13:28:45] [main\/FATAL] [FML]: #@!@# FML has crashed the game deliberately. Crash report saved to: #@!@# \/server\/crash-reports\/fml-crash-2026-12-01_13.28.45.txt"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/ERROR] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[13:28:45] [main\/ERROR] [LaunchWrapper]: Unable to launch"
+                },
+                {
+                    "number": 15,
+                    "content": "java.lang.RuntimeException: An error occurred trying to configure the Minecraft home at \/server\/. for Forge Mod Loader"
+                },
+                {
+                    "number": 16,
+                    "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:111) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 17,
+                    "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 18,
+                    "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 19,
+                    "content": "\tat net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 20,
+                    "content": "\tat net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]"
+                },
+                {
+                    "number": 21,
+                    "content": "\tat net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]"
+                },
+                {
+                    "number": 22,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 23,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 24,
+                    "content": "\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 25,
+                    "content": "\tat java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 26,
+                    "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 27,
+                    "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 28,
+                    "content": "Caused by: java.lang.RuntimeException: Extracted mod jars found, loading will NOT continue"
+                },
+                {
+                    "number": 29,
+                    "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.findDerpMods(CoreModManager.java:292) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 30,
+                    "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.discoverCoreMods(CoreModManager.java:332) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 31,
+                    "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.handleLaunch(CoreModManager.java:265) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 32,
+                    "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:107) ~[forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 33,
+                    "content": "\t... 11 more"
+                },
+                {
+                    "number": 34,
+                    "content": "A problem occurred running the Server launcher.[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:main:34]: java.lang.reflect.InvocationTargetException"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 35,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:main:34]: \tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 36,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:main:34]: \tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:main:34]: \tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:main:34]: \tat java.lang.reflect.Method.invoke(Method.java:498)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:main:34]: \tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:main:34]: \tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: Caused by: net.minecraftforge.fml.relauncher.FMLSecurityManager$ExitTrappedException"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: \tat net.minecraftforge.fml.relauncher.FMLSecurityManager.checkPermission(FMLSecurityManager.java:49)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: \tat java.lang.SecurityManager.checkExit(SecurityManager.java:761)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 44,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: \tat java.lang.Runtime.exit(Runtime.java:102)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: \tat java.lang.System.exit(System.java:987)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: \tat net.minecraft.launchwrapper.Launch.launch(Launch.java:138)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: \tat net.minecraft.launchwrapper.Launch.main(Launch.java:28)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:45] [main\/INFO] [STDERR]:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "[13:28:45] [main\/INFO] [STDERR]: [net.minecraftforge.fml.relauncher.ServerLaunchWrapper:run:75]: \t... 6 more"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The folder 'mods\/extractedmod' contains an extracted mod. Forge only loads mods as jar files.",
+                "counter": 1,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:28:45] [main\/FATAL] [FML]:",
+                    "lines": [
+                        {
+                            "number": 12,
+                            "content": "[13:28:45] [main\/FATAL] [FML]: Directory extractedmod contains [MANIFEST.MF]"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file 'mods\/extractedmod'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.12.2",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:45] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[13:28:45] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.12.2"
+            },
+            {
+                "message": "Java version: 1.8.0_514",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:45] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 6,
+                            "content": "[13:28:45] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_514"
+            }
+        ]
+    }
+}
