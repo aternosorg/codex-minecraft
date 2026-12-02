@@ -1,0 +1,540 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01T12:58:07.861917Z main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.6 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                },
+                {
+                    "number": 5,
+                    "content": "Exception in thread \"main\" java.lang.reflect.InvocationTargetException"
+                },
+                {
+                    "number": 6,
+                    "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)"
+                },
+                {
+                    "number": 7,
+                    "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:580)"
+                },
+                {
+                    "number": 8,
+                    "content": "\tat net.minecraftforge.bootstrap.shim.Main.main(Main.java:101)"
+                },
+                {
+                    "number": 9,
+                    "content": "Caused by: java.lang.reflect.InvocationTargetException"
+                },
+                {
+                    "number": 10,
+                    "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)"
+                },
+                {
+                    "number": 11,
+                    "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:580)"
+                },
+                {
+                    "number": 12,
+                    "content": "\tat net.minecraftforge.bootstrap.Bootstrap.bootstrapMain(Bootstrap.java:133)"
+                },
+                {
+                    "number": 13,
+                    "content": "\tat net.minecraftforge.bootstrap.Bootstrap.start(Bootstrap.java:53)"
+                },
+                {
+                    "number": 14,
+                    "content": "\tat net.minecraftforge.bootstrap.ForgeBootstrap.main(ForgeBootstrap.java:19)"
+                },
+                {
+                    "number": 15,
+                    "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)"
+                },
+                {
+                    "number": 16,
+                    "content": "\t... 2 more"
+                },
+                {
+                    "number": 17,
+                    "content": "Caused by: java.lang.RuntimeException: Failed to load FML config from \/server\/config\/fml.toml"
+                },
+                {
+                    "number": 18,
+                    "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:108)"
+                },
+                {
+                    "number": 19,
+                    "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.load(FMLConfig.java:122)"
+                },
+                {
+                    "number": 20,
+                    "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.ModDirTransformerDiscoverer.candidates(ModDirTransformerDiscoverer.java:39)"
+                },
+                {
+                    "number": 21,
+                    "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.TransformationServicesHandler.discoverServices(TransformationServicesHandler.java:134)"
+                },
+                {
+                    "number": 22,
+                    "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.Launcher.run(Launcher.java:119)"
+                },
+                {
+                    "number": 23,
+                    "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.Launcher.main(Launcher.java:110)"
+                },
+                {
+                    "number": 24,
+                    "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.BootstrapEntry.main(BootstrapEntry.java:17)"
+                },
+                {
+                    "number": 25,
+                    "content": "\tat net.minecraftforge.bootstrap@2.1.7\/net.minecraftforge.bootstrap.Bootstrap.moduleMain(Bootstrap.java:188)"
+                },
+                {
+                    "number": 26,
+                    "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)"
+                },
+                {
+                    "number": 27,
+                    "content": "\t... 7 more"
+                },
+                {
+                    "number": 28,
+                    "content": "Caused by: com.electronwill.nightconfig.core.io.ParsingException: Invalid bare key: '['"
+                },
+                {
+                    "number": 29,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TableParser.parseNonDottedKey(TableParser.java:204)"
+                },
+                {
+                    "number": 30,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TableParser.parseTableName(TableParser.java:134)"
+                },
+                {
+                    "number": 31,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:71)"
+                },
+                {
+                    "number": 32,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:56)"
+                },
+                {
+                    "number": 33,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:130)"
+                },
+                {
+                    "number": 34,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:254)"
+                },
+                {
+                    "number": 35,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.file.SyncFileConfig.lambda$load$1(SyncFileConfig.java:91)"
+                },
+                {
+                    "number": 36,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.lambda$bulkCommentedUpdate$1(ConcurrentCommentedConfig.java:144)"
+                },
+                {
+                    "number": 37,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.SynchronizedConfig.bulkCommentedUpdate(SynchronizedConfig.java:189)"
+                },
+                {
+                    "number": 38,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.bulkCommentedUpdate(ConcurrentCommentedConfig.java:143)"
+                },
+                {
+                    "number": 39,
+                    "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.file.SyncFileConfig.load(SyncFileConfig.java:90)"
+                },
+                {
+                    "number": 40,
+                    "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:104)"
+                },
+                {
+                    "number": 41,
+                    "content": "\t... 15 more"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The Forge config file '\/server\/config\/fml.toml' is invalid and could not be loaded.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 4,
+                            "content": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.6 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        },
+                        {
+                            "number": 5,
+                            "content": "Exception in thread \"main\" java.lang.reflect.InvocationTargetException"
+                        },
+                        {
+                            "number": 6,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:580)"
+                        },
+                        {
+                            "number": 8,
+                            "content": "\tat net.minecraftforge.bootstrap.shim.Main.main(Main.java:101)"
+                        },
+                        {
+                            "number": 9,
+                            "content": "Caused by: java.lang.reflect.InvocationTargetException"
+                        },
+                        {
+                            "number": 10,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)"
+                        },
+                        {
+                            "number": 11,
+                            "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:580)"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\tat net.minecraftforge.bootstrap.Bootstrap.bootstrapMain(Bootstrap.java:133)"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\tat net.minecraftforge.bootstrap.Bootstrap.start(Bootstrap.java:53)"
+                        },
+                        {
+                            "number": 14,
+                            "content": "\tat net.minecraftforge.bootstrap.ForgeBootstrap.main(ForgeBootstrap.java:19)"
+                        },
+                        {
+                            "number": 15,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\t... 2 more"
+                        },
+                        {
+                            "number": 17,
+                            "content": "Caused by: java.lang.RuntimeException: Failed to load FML config from \/server\/config\/fml.toml"
+                        },
+                        {
+                            "number": 18,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:108)"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.load(FMLConfig.java:122)"
+                        },
+                        {
+                            "number": 20,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.ModDirTransformerDiscoverer.candidates(ModDirTransformerDiscoverer.java:39)"
+                        },
+                        {
+                            "number": 21,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.TransformationServicesHandler.discoverServices(TransformationServicesHandler.java:134)"
+                        },
+                        {
+                            "number": 22,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.Launcher.run(Launcher.java:119)"
+                        },
+                        {
+                            "number": 23,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.Launcher.main(Launcher.java:110)"
+                        },
+                        {
+                            "number": 24,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.BootstrapEntry.main(BootstrapEntry.java:17)"
+                        },
+                        {
+                            "number": 25,
+                            "content": "\tat net.minecraftforge.bootstrap@2.1.7\/net.minecraftforge.bootstrap.Bootstrap.moduleMain(Bootstrap.java:188)"
+                        },
+                        {
+                            "number": 26,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)"
+                        },
+                        {
+                            "number": 27,
+                            "content": "\t... 7 more"
+                        },
+                        {
+                            "number": 28,
+                            "content": "Caused by: com.electronwill.nightconfig.core.io.ParsingException: Invalid bare key: '['"
+                        },
+                        {
+                            "number": 29,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TableParser.parseNonDottedKey(TableParser.java:204)"
+                        },
+                        {
+                            "number": 30,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TableParser.parseTableName(TableParser.java:134)"
+                        },
+                        {
+                            "number": 31,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:71)"
+                        },
+                        {
+                            "number": 32,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:56)"
+                        },
+                        {
+                            "number": 33,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:130)"
+                        },
+                        {
+                            "number": 34,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:254)"
+                        },
+                        {
+                            "number": 35,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.file.SyncFileConfig.lambda$load$1(SyncFileConfig.java:91)"
+                        },
+                        {
+                            "number": 36,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.lambda$bulkCommentedUpdate$1(ConcurrentCommentedConfig.java:144)"
+                        },
+                        {
+                            "number": 37,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.SynchronizedConfig.bulkCommentedUpdate(SynchronizedConfig.java:189)"
+                        },
+                        {
+                            "number": 38,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.bulkCommentedUpdate(ConcurrentCommentedConfig.java:143)"
+                        },
+                        {
+                            "number": 39,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.file.SyncFileConfig.load(SyncFileConfig.java:90)"
+                        },
+                        {
+                            "number": 40,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:104)"
+                        },
+                        {
+                            "number": 41,
+                            "content": "\t... 15 more"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/config\/fml.toml'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Java version: 21.0.13.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 4,
+                            "content": "[13:58:07] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.2.6 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        },
+                        {
+                            "number": 5,
+                            "content": "Exception in thread \"main\" java.lang.reflect.InvocationTargetException"
+                        },
+                        {
+                            "number": 6,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:580)"
+                        },
+                        {
+                            "number": 8,
+                            "content": "\tat net.minecraftforge.bootstrap.shim.Main.main(Main.java:101)"
+                        },
+                        {
+                            "number": 9,
+                            "content": "Caused by: java.lang.reflect.InvocationTargetException"
+                        },
+                        {
+                            "number": 10,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)"
+                        },
+                        {
+                            "number": 11,
+                            "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:580)"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\tat net.minecraftforge.bootstrap.Bootstrap.bootstrapMain(Bootstrap.java:133)"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\tat net.minecraftforge.bootstrap.Bootstrap.start(Bootstrap.java:53)"
+                        },
+                        {
+                            "number": 14,
+                            "content": "\tat net.minecraftforge.bootstrap.ForgeBootstrap.main(ForgeBootstrap.java:19)"
+                        },
+                        {
+                            "number": 15,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\t... 2 more"
+                        },
+                        {
+                            "number": 17,
+                            "content": "Caused by: java.lang.RuntimeException: Failed to load FML config from \/server\/config\/fml.toml"
+                        },
+                        {
+                            "number": 18,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:108)"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.load(FMLConfig.java:122)"
+                        },
+                        {
+                            "number": 20,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.ModDirTransformerDiscoverer.candidates(ModDirTransformerDiscoverer.java:39)"
+                        },
+                        {
+                            "number": 21,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.TransformationServicesHandler.discoverServices(TransformationServicesHandler.java:134)"
+                        },
+                        {
+                            "number": 22,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.Launcher.run(Launcher.java:119)"
+                        },
+                        {
+                            "number": 23,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.Launcher.main(Launcher.java:110)"
+                        },
+                        {
+                            "number": 24,
+                            "content": "\tat SECURE-BOOTSTRAP\/cpw.mods.modlauncher@10.2.6\/cpw.mods.modlauncher.BootstrapEntry.main(BootstrapEntry.java:17)"
+                        },
+                        {
+                            "number": 25,
+                            "content": "\tat net.minecraftforge.bootstrap@2.1.7\/net.minecraftforge.bootstrap.Bootstrap.moduleMain(Bootstrap.java:188)"
+                        },
+                        {
+                            "number": 26,
+                            "content": "\tat java.base\/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)"
+                        },
+                        {
+                            "number": 27,
+                            "content": "\t... 7 more"
+                        },
+                        {
+                            "number": 28,
+                            "content": "Caused by: com.electronwill.nightconfig.core.io.ParsingException: Invalid bare key: '['"
+                        },
+                        {
+                            "number": 29,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TableParser.parseNonDottedKey(TableParser.java:204)"
+                        },
+                        {
+                            "number": 30,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TableParser.parseTableName(TableParser.java:134)"
+                        },
+                        {
+                            "number": 31,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:71)"
+                        },
+                        {
+                            "number": 32,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.toml@3.7.4\/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:56)"
+                        },
+                        {
+                            "number": 33,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:130)"
+                        },
+                        {
+                            "number": 34,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:254)"
+                        },
+                        {
+                            "number": 35,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.file.SyncFileConfig.lambda$load$1(SyncFileConfig.java:91)"
+                        },
+                        {
+                            "number": 36,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.lambda$bulkCommentedUpdate$1(ConcurrentCommentedConfig.java:144)"
+                        },
+                        {
+                            "number": 37,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.SynchronizedConfig.bulkCommentedUpdate(SynchronizedConfig.java:189)"
+                        },
+                        {
+                            "number": 38,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.bulkCommentedUpdate(ConcurrentCommentedConfig.java:143)"
+                        },
+                        {
+                            "number": 39,
+                            "content": "\tat SECURE-BOOTSTRAP\/com.electronwill.nightconfig.core@3.7.4\/com.electronwill.nightconfig.core.file.SyncFileConfig.load(SyncFileConfig.java:90)"
+                        },
+                        {
+                            "number": 40,
+                            "content": "\tat SECURE-BOOTSTRAP\/net.minecraftforge.fmlloader@1.21.11-61.2.5\/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:104)"
+                        },
+                        {
+                            "number": 41,
+                            "content": "\t... 15 more"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "21.0.13.1"
+            }
+        ]
+    }
+}
