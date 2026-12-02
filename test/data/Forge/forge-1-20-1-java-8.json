@@ -1,0 +1,45 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "Fehler: Hauptklasse @libraries.net.minecraftforge.forge.1.20.1-47.4.29.unix_args.txt konnte nicht gefunden oder geladen werden"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The server software requires Java version 17 or later, but Java version 8 is used.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": null,
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "Fehler: Hauptklasse @libraries.net.minecraftforge.forge.1.20.1-47.4.29.unix_args.txt konnte nicht gefunden oder geladen werden"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Change your Java version to 17 or later."
+                    }
+                ]
+            }
+        ],
+        "information": []
+    }
+}
