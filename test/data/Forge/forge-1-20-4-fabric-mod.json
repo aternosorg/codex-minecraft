@@ -1,0 +1,339 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:36:11,009 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 17.0.21.1+0"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.1.2 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[13:36:15] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:36:15] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Error during pre-loading phase"
+                },
+                {
+                    "number": 6,
+                    "content": "net.minecraftforge.fml.ModLoadingException: Invalid mod file found \/server\/mods\/testfabric.jar"
+                },
+                {
+                    "number": 7,
+                    "content": "\tat net.minecraftforge.fml.ModLoadingException.lambda$fromEarlyException$0(ModLoadingException.java:50) ~[fmlcore-1.20.4-49.2.13.jar:1.0] {}"
+                },
+                {
+                    "number": 8,
+                    "content": "\tat java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?] {}"
+                },
+                {
+                    "number": 9,
+                    "content": "\tat java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:720) ~[?:?] {}"
+                },
+                {
+                    "number": 10,
+                    "content": "\tat java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?] {}"
+                },
+                {
+                    "number": 11,
+                    "content": "---- Minecraft Crash Report ----"
+                },
+                {
+                    "number": 12,
+                    "content": "\/\/ I'm sorry, Dave."
+                },
+                {
+                    "number": 13,
+                    "content": ""
+                },
+                {
+                    "number": 14,
+                    "content": "Time: 2026-12-01 13:36:16"
+                },
+                {
+                    "number": 15,
+                    "content": "Description: Mod loading error has occurred"
+                },
+                {
+                    "number": 16,
+                    "content": ""
+                },
+                {
+                    "number": 17,
+                    "content": "-- Head --"
+                },
+                {
+                    "number": 18,
+                    "content": "Thread: main"
+                },
+                {
+                    "number": 19,
+                    "content": "Suspected Mods: NONE"
+                },
+                {
+                    "number": 20,
+                    "content": "Stacktrace:"
+                },
+                {
+                    "number": 21,
+                    "content": "\tat net.minecraftforge.logging.CrashReportExtender.lambda$dumpModLoadingCrashReport$7(CrashReportExtender.java:51) ~[forge-1.20.4-49.2.13-universal.jar!\/:?] {re:classloading}"
+                },
+                {
+                    "number": 22,
+                    "content": "-- NO MOD INFO AVAILABLE --"
+                },
+                {
+                    "number": 23,
+                    "content": "Details:"
+                },
+                {
+                    "number": 24,
+                    "content": "\tMod File: NO FILE INFO"
+                },
+                {
+                    "number": 25,
+                    "content": "\tFailure message: Invalid mod file found \/server\/mods\/testfabric.jar"
+                },
+                {
+                    "number": 26,
+                    "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                },
+                {
+                    "number": 27,
+                    "content": "\tMod Issue URL: NOT PROVIDED"
+                },
+                {
+                    "number": 28,
+                    "content": "\tException message: MISSING EXCEPTION MESSAGE"
+                },
+                {
+                    "number": 29,
+                    "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 30,
+                    "content": "\tInvalid mod file found \/server\/mods\/testfabric.jar"
+                },
+                {
+                    "number": 31,
+                    "content": "]"
+                },
+                {
+                    "number": 32,
+                    "content": "\tat net.minecraftforge.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:151) ~[fmlcore-1.20.4-49.2.13.jar:1.0] {}"
+                },
+                {
+                    "number": 33,
+                    "content": "\tat net.minecraftforge.server.loading.ServerModLoader.load(ServerModLoader.java:30) ~[forge-1.20.4-49.2.13-universal.jar:?] {re:classloading}"
+                },
+                {
+                    "number": 34,
+                    "content": "\tat net.minecraft.server.Main.main(Main.java:121) ~[forge-1.20.4-49.2.13-server.jar:?] {re:classloading}"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The file '\/server\/mods\/testfabric.jar' in the mods folder is not a Forge mod, for example a Fabric mod or a plugin.",
+                "counter": 3,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:36:15] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[13:36:15] [main\/FATAL] [ne.mi.fm.ModLoader\/CORE]: Error during pre-loading phase"
+                        },
+                        {
+                            "number": 6,
+                            "content": "net.minecraftforge.fml.ModLoadingException: Invalid mod file found \/server\/mods\/testfabric.jar"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\tat net.minecraftforge.fml.ModLoadingException.lambda$fromEarlyException$0(ModLoadingException.java:50) ~[fmlcore-1.20.4-49.2.13.jar:1.0] {}"
+                        },
+                        {
+                            "number": 8,
+                            "content": "\tat java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?] {}"
+                        },
+                        {
+                            "number": 9,
+                            "content": "\tat java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:720) ~[?:?] {}"
+                        },
+                        {
+                            "number": 10,
+                            "content": "\tat java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?] {}"
+                        },
+                        {
+                            "number": 11,
+                            "content": "---- Minecraft Crash Report ----"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\/\/ I'm sorry, Dave."
+                        },
+                        {
+                            "number": 13,
+                            "content": ""
+                        },
+                        {
+                            "number": 14,
+                            "content": "Time: 2026-12-01 13:36:16"
+                        },
+                        {
+                            "number": 15,
+                            "content": "Description: Mod loading error has occurred"
+                        },
+                        {
+                            "number": 16,
+                            "content": ""
+                        },
+                        {
+                            "number": 17,
+                            "content": "-- Head --"
+                        },
+                        {
+                            "number": 18,
+                            "content": "Thread: main"
+                        },
+                        {
+                            "number": 19,
+                            "content": "Suspected Mods: NONE"
+                        },
+                        {
+                            "number": 20,
+                            "content": "Stacktrace:"
+                        },
+                        {
+                            "number": 21,
+                            "content": "\tat net.minecraftforge.logging.CrashReportExtender.lambda$dumpModLoadingCrashReport$7(CrashReportExtender.java:51) ~[forge-1.20.4-49.2.13-universal.jar!\/:?] {re:classloading}"
+                        },
+                        {
+                            "number": 22,
+                            "content": "-- NO MOD INFO AVAILABLE --"
+                        },
+                        {
+                            "number": 23,
+                            "content": "Details:"
+                        },
+                        {
+                            "number": 24,
+                            "content": "\tMod File: NO FILE INFO"
+                        },
+                        {
+                            "number": 25,
+                            "content": "\tFailure message: Invalid mod file found \/server\/mods\/testfabric.jar"
+                        },
+                        {
+                            "number": 26,
+                            "content": "\tMod Version: NO MOD INFO AVAILABLE"
+                        },
+                        {
+                            "number": 27,
+                            "content": "\tMod Issue URL: NOT PROVIDED"
+                        },
+                        {
+                            "number": 28,
+                            "content": "\tException message: MISSING EXCEPTION MESSAGE"
+                        },
+                        {
+                            "number": 29,
+                            "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                        },
+                        {
+                            "number": 30,
+                            "content": "\tInvalid mod file found \/server\/mods\/testfabric.jar"
+                        },
+                        {
+                            "number": 31,
+                            "content": "]"
+                        },
+                        {
+                            "number": 32,
+                            "content": "\tat net.minecraftforge.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:151) ~[fmlcore-1.20.4-49.2.13.jar:1.0] {}"
+                        },
+                        {
+                            "number": 33,
+                            "content": "\tat net.minecraftforge.server.loading.ServerModLoader.load(ServerModLoader.java:30) ~[forge-1.20.4-49.2.13-universal.jar:?] {re:classloading}"
+                        },
+                        {
+                            "number": 34,
+                            "content": "\tat net.minecraft.server.Main.main(Main.java:121) ~[forge-1.20.4-49.2.13-server.jar:?] {re:classloading}"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testfabric.jar'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 4,
+                            "content": "[13:36:11] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 10.1.2 starting: java version 17.0.21.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}
