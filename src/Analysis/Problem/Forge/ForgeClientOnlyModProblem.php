@@ -53,6 +53,8 @@ class ForgeClientOnlyModProblem extends ForgeModProblem
      * "\tMod Version: 1.0.0"
      * "\tMod Issue URL: NOT PROVIDED"
      * "\tException message: java.lang.RuntimeException: Attempted to load class testmod/testa/ClientHelper for invalid dist DEDICATED_SERVER"
+     * On Forge 1.18 ForgeModFatalProblem also reports the mod, because the list of loading errors
+     * only shows the InvocationTargetException and the client-only cause is too far away to exclude it there.
      *
      * @inheritDoc
      */

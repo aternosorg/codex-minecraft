@@ -1009,6 +1009,693 @@
     "analysis": {
         "problems": [
             {
+                "message": "The mod 'Test TESTA' has a fatal error.",
+                "counter": 2,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[13:47:34] [main\/FATAL] [ne.mi.co.ForgeMod\/]:",
+                    "lines": [
+                        {
+                            "number": 49,
+                            "content": "[13:47:34] [main\/FATAL] [ne.mi.co.ForgeMod\/]: Preparing crash report with UUID 0f4f0224-aba1-4b60-93c9-4c61fac4c6b6"
+                        },
+                        {
+                            "number": 50,
+                            "content": "---- Minecraft Crash Report ----"
+                        },
+                        {
+                            "number": 51,
+                            "content": "\/\/ You're mean."
+                        },
+                        {
+                            "number": 52,
+                            "content": ""
+                        },
+                        {
+                            "number": 53,
+                            "content": "Time: 01.12.26, 13:47"
+                        },
+                        {
+                            "number": 54,
+                            "content": "Description: Mod loading error has occurred"
+                        },
+                        {
+                            "number": 55,
+                            "content": ""
+                        },
+                        {
+                            "number": 56,
+                            "content": "java.lang.Exception: Mod Loading has failed"
+                        },
+                        {
+                            "number": 57,
+                            "content": "\tat net.minecraftforge.logging.CrashReportExtender.dumpModLoadingCrashReport(CrashReportExtender.java:55) ~[forge-1.18.2-40.3.12-universal.jar%2347!\/:?] {re:classloading}"
+                        },
+                        {
+                            "number": 58,
+                            "content": "\tat net.minecraftforge.server.loading.ServerModLoader.load(ServerModLoader.java:39) ~[forge-1.18.2-40.3.12-universal.jar%2347!\/:?] {re:classloading}"
+                        },
+                        {
+                            "number": 59,
+                            "content": "\tat net.minecraft.server.Main.main(Main.java:112) ~[server-1.18.2-20220404.173914-srg.jar%2342!\/:?] {re:classloading}"
+                        },
+                        {
+                            "number": 60,
+                            "content": "\tat jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}"
+                        },
+                        {
+                            "number": 61,
+                            "content": "\tat jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}"
+                        },
+                        {
+                            "number": 62,
+                            "content": "\tat jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}"
+                        },
+                        {
+                            "number": 63,
+                            "content": "\tat java.lang.reflect.Method.invoke(Method.java:569) ~[?:?] {}"
+                        },
+                        {
+                            "number": 64,
+                            "content": "\tat net.minecraftforge.fml.loading.targets.CommonServerLaunchHandler.lambda$launchService$0(CommonServerLaunchHandler.java:32) ~[fmlloader-1.18.2-40.3.12.jar%2320!\/:?] {}"
+                        },
+                        {
+                            "number": 65,
+                            "content": "\tat cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:37) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 66,
+                            "content": "\tat cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 67,
+                            "content": "\tat cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 68,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.run(Launcher.java:106) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 69,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.main(Launcher.java:77) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 70,
+                            "content": "\tat cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 71,
+                            "content": "\tat cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 72,
+                            "content": "\tat cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:149) [bootstraplauncher-1.0.0.jar:?] {}"
+                        },
+                        {
+                            "number": 73,
+                            "content": ""
+                        },
+                        {
+                            "number": 74,
+                            "content": ""
+                        },
+                        {
+                            "number": 75,
+                            "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                        },
+                        {
+                            "number": 76,
+                            "content": "---------------------------------------------------------------------------------------"
+                        },
+                        {
+                            "number": 77,
+                            "content": ""
+                        },
+                        {
+                            "number": 78,
+                            "content": "-- Head --"
+                        },
+                        {
+                            "number": 79,
+                            "content": "Thread: main"
+                        },
+                        {
+                            "number": 80,
+                            "content": "Suspected Mods: NONE"
+                        },
+                        {
+                            "number": 81,
+                            "content": "Stacktrace:"
+                        },
+                        {
+                            "number": 82,
+                            "content": "\tat net.minecraftforge.fml.loading.RuntimeDistCleaner.processClassWithFlags(RuntimeDistCleaner.java:57) ~[fmlloader-1.18.2-40.3.12.jar%2320!\/:1.0] {}"
+                        },
+                        {
+                            "number": 83,
+                            "content": "-- MOD testa --"
+                        },
+                        {
+                            "number": 84,
+                            "content": "Details:"
+                        },
+                        {
+                            "number": 85,
+                            "content": "\tCaused by 0: java.lang.reflect.InvocationTargetException"
+                        },
+                        {
+                            "number": 86,
+                            "content": "\t\tat jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}"
+                        },
+                        {
+                            "number": 87,
+                            "content": "\t\tat jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}"
+                        },
+                        {
+                            "number": 88,
+                            "content": "\t\tat jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}"
+                        },
+                        {
+                            "number": 89,
+                            "content": "\t\tat java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}"
+                        },
+                        {
+                            "number": 90,
+                            "content": "\t\tat java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}"
+                        },
+                        {
+                            "number": 91,
+                            "content": "\t\tat net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:67) ~[javafmllanguage-1.18.2-40.3.12.jar%2344!\/:?] {}"
+                        },
+                        {
+                            "number": 92,
+                            "content": "\t\tat net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$5(ModContainer.java:124) ~[fmlcore-1.18.2-40.3.12.jar%2343!\/:?] {}"
+                        },
+                        {
+                            "number": 93,
+                            "content": "\t\tat java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}"
+                        },
+                        {
+                            "number": 94,
+                            "content": "\t\tat java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}"
+                        },
+                        {
+                            "number": 95,
+                            "content": "\t\tat java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}"
+                        },
+                        {
+                            "number": 96,
+                            "content": "\t\tat java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}"
+                        },
+                        {
+                            "number": 97,
+                            "content": "\t\tat java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}"
+                        },
+                        {
+                            "number": 98,
+                            "content": "\t\tat java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}"
+                        },
+                        {
+                            "number": 99,
+                            "content": "\t\tat java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}"
+                        },
+                        {
+                            "number": 100,
+                            "content": ""
+                        },
+                        {
+                            "number": 101,
+                            "content": "\tMod File: \/server\/mods\/testa.jar"
+                        },
+                        {
+                            "number": 102,
+                            "content": "\tFailure message: Test TESTA (testa) has failed to load correctly"
+                        },
+                        {
+                            "number": 103,
+                            "content": "\t\tjava.lang.reflect.InvocationTargetException: null"
+                        },
+                        {
+                            "number": 104,
+                            "content": "\tMod Version: 1.0.0"
+                        },
+                        {
+                            "number": 105,
+                            "content": "\tMod Issue URL: NOT PROVIDED"
+                        },
+                        {
+                            "number": 106,
+                            "content": "\tException message: java.lang.RuntimeException: Attempted to load class testmod\/testa\/ClientHelper for invalid dist DEDICATED_SERVER"
+                        },
+                        {
+                            "number": 107,
+                            "content": "Stacktrace:"
+                        },
+                        {
+                            "number": 108,
+                            "content": "\tat net.minecraftforge.fml.loading.RuntimeDistCleaner.processClassWithFlags(RuntimeDistCleaner.java:57) ~[fmlloader-1.18.2-40.3.12.jar%2320!\/:1.0] {}"
+                        },
+                        {
+                            "number": 109,
+                            "content": "\tat cpw.mods.modlauncher.LaunchPluginHandler.offerClassNodeToPlugins(LaunchPluginHandler.java:88) ~[modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 110,
+                            "content": "\tat cpw.mods.modlauncher.ClassTransformer.transform(ClassTransformer.java:120) ~[modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 111,
+                            "content": "\tat cpw.mods.modlauncher.TransformingClassLoader.maybeTransformClassBytes(TransformingClassLoader.java:50) ~[modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 112,
+                            "content": "\tat cpw.mods.cl.ModuleClassLoader.readerToClass(ModuleClassLoader.java:113) ~[securejarhandler-1.0.8.jar:?] {}"
+                        },
+                        {
+                            "number": 113,
+                            "content": "\tat cpw.mods.cl.ModuleClassLoader.lambda$findClass$15(ModuleClassLoader.java:219) ~[securejarhandler-1.0.8.jar:?] {}"
+                        },
+                        {
+                            "number": 114,
+                            "content": "\tat cpw.mods.cl.ModuleClassLoader.loadFromModule(ModuleClassLoader.java:229) ~[securejarhandler-1.0.8.jar:?] {}"
+                        },
+                        {
+                            "number": 115,
+                            "content": "\tat cpw.mods.cl.ModuleClassLoader.findClass(ModuleClassLoader.java:219) ~[securejarhandler-1.0.8.jar:?] {}"
+                        },
+                        {
+                            "number": 116,
+                            "content": "\tat cpw.mods.cl.ModuleClassLoader.loadClass(ModuleClassLoader.java:135) ~[securejarhandler-1.0.8.jar:?] {}"
+                        },
+                        {
+                            "number": 117,
+                            "content": "\tat java.lang.ClassLoader.loadClass(ClassLoader.java:525) ~[?:?] {}"
+                        },
+                        {
+                            "number": 118,
+                            "content": "\tat testmod.testa.Main.<init>(Main.java:5) ~[testa.jar%2340!\/:?] {re:classloading}"
+                        },
+                        {
+                            "number": 119,
+                            "content": "\tat jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}"
+                        },
+                        {
+                            "number": 120,
+                            "content": "\tat jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}"
+                        },
+                        {
+                            "number": 121,
+                            "content": "\tat jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}"
+                        },
+                        {
+                            "number": 122,
+                            "content": "\tat java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}"
+                        },
+                        {
+                            "number": 123,
+                            "content": "\tat java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}"
+                        },
+                        {
+                            "number": 124,
+                            "content": "\tat net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:67) ~[javafmllanguage-1.18.2-40.3.12.jar%2344!\/:?] {}"
+                        },
+                        {
+                            "number": 125,
+                            "content": "\tat net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$5(ModContainer.java:124) ~[fmlcore-1.18.2-40.3.12.jar%2343!\/:?] {}"
+                        },
+                        {
+                            "number": 126,
+                            "content": "\tat java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}"
+                        },
+                        {
+                            "number": 127,
+                            "content": "\tat java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?] {}"
+                        },
+                        {
+                            "number": 128,
+                            "content": "\tat java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}"
+                        },
+                        {
+                            "number": 129,
+                            "content": "\tat java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}"
+                        },
+                        {
+                            "number": 130,
+                            "content": "\tat java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}"
+                        },
+                        {
+                            "number": 131,
+                            "content": "\tat java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}"
+                        },
+                        {
+                            "number": 132,
+                            "content": "\tat java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}"
+                        },
+                        {
+                            "number": 133,
+                            "content": ""
+                        },
+                        {
+                            "number": 134,
+                            "content": ""
+                        },
+                        {
+                            "number": 135,
+                            "content": "-- System Details --"
+                        },
+                        {
+                            "number": 136,
+                            "content": "Details:"
+                        },
+                        {
+                            "number": 137,
+                            "content": "\tMinecraft Version: 1.18.2"
+                        },
+                        {
+                            "number": 138,
+                            "content": "\tMinecraft Version ID: 1.18.2"
+                        },
+                        {
+                            "number": 139,
+                            "content": "\tOperating System: Mac OS X (aarch64) version 27.2.1"
+                        },
+                        {
+                            "number": 140,
+                            "content": "\tJava Version: 17.0.21.1, Homebrew"
+                        },
+                        {
+                            "number": 141,
+                            "content": "\tJava VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Homebrew"
+                        },
+                        {
+                            "number": 142,
+                            "content": "\tMemory: 92989456 bytes (88 MiB) \/ 438304768 bytes (418 MiB) up to 1073741824 bytes (1024 MiB)"
+                        },
+                        {
+                            "number": 143,
+                            "content": "\tCPUs: 18"
+                        },
+                        {
+                            "number": 144,
+                            "content": "\tProcessor Vendor: Apple Inc."
+                        },
+                        {
+                            "number": 145,
+                            "content": "\tProcessor Name: Apple M5 Pro"
+                        },
+                        {
+                            "number": 146,
+                            "content": "\tIdentifier: Apple Inc. Family 0xf76c5b1a Model 0 Stepping 0"
+                        },
+                        {
+                            "number": 147,
+                            "content": "\tMicroarchitecture: unknown"
+                        },
+                        {
+                            "number": 148,
+                            "content": "\tFrequency (GHz): 24,00"
+                        },
+                        {
+                            "number": 149,
+                            "content": "\tNumber of physical packages: 1"
+                        },
+                        {
+                            "number": 150,
+                            "content": "\tNumber of physical CPUs: 18"
+                        },
+                        {
+                            "number": 151,
+                            "content": "\tNumber of logical CPUs: 18"
+                        },
+                        {
+                            "number": 152,
+                            "content": "\tGraphics card #0 name: Apple M5 Pro"
+                        },
+                        {
+                            "number": 153,
+                            "content": "\tGraphics card #0 vendor: Apple (0x106b)"
+                        },
+                        {
+                            "number": 154,
+                            "content": "\tGraphics card #0 VRAM (MB): 0,00"
+                        },
+                        {
+                            "number": 155,
+                            "content": "\tGraphics card #0 deviceId: unknown"
+                        },
+                        {
+                            "number": 156,
+                            "content": "\tGraphics card #0 versionInfo: unknown"
+                        },
+                        {
+                            "number": 157,
+                            "content": "\tMemory slot #0 capacity (MB): 0,00"
+                        },
+                        {
+                            "number": 158,
+                            "content": "\tMemory slot #0 clockSpeed (GHz): 0,00"
+                        },
+                        {
+                            "number": 159,
+                            "content": "\tMemory slot #0 type: unknown"
+                        },
+                        {
+                            "number": 160,
+                            "content": "\tVirtual memory max (MB): 33792,00"
+                        },
+                        {
+                            "number": 161,
+                            "content": "\tVirtual memory used (MB): 27735,23"
+                        },
+                        {
+                            "number": 162,
+                            "content": "\tSwap memory total (MB): 9216,00"
+                        },
+                        {
+                            "number": 163,
+                            "content": "\tSwap memory used (MB): 8390,75"
+                        },
+                        {
+                            "number": 164,
+                            "content": "\tJVM Flags: 1 total; -Xmx1G"
+                        },
+                        {
+                            "number": 165,
+                            "content": "\tModLauncher: 9.1.3+9.1.3+main.9b69c82a"
+                        },
+                        {
+                            "number": 166,
+                            "content": "\tModLauncher launch target: forgeserver"
+                        },
+                        {
+                            "number": 167,
+                            "content": "\tModLauncher naming: srg"
+                        },
+                        {
+                            "number": 168,
+                            "content": "\tModLauncher services: "
+                        },
+                        {
+                            "number": 169,
+                            "content": "\t\t mixin PLUGINSERVICE "
+                        },
+                        {
+                            "number": 170,
+                            "content": "\t\t eventbus PLUGINSERVICE "
+                        },
+                        {
+                            "number": 171,
+                            "content": "\t\t slf4jfixer PLUGINSERVICE "
+                        },
+                        {
+                            "number": 172,
+                            "content": "\t\t object_holder_definalize PLUGINSERVICE "
+                        },
+                        {
+                            "number": 173,
+                            "content": "\t\t runtime_enum_extender PLUGINSERVICE "
+                        },
+                        {
+                            "number": 174,
+                            "content": "\t\t capability_token_subclass PLUGINSERVICE "
+                        },
+                        {
+                            "number": 175,
+                            "content": "\t\t accesstransformer PLUGINSERVICE "
+                        },
+                        {
+                            "number": 176,
+                            "content": "\t\t runtimedistcleaner PLUGINSERVICE "
+                        },
+                        {
+                            "number": 177,
+                            "content": "\t\t mixin TRANSFORMATIONSERVICE "
+                        },
+                        {
+                            "number": 178,
+                            "content": "\t\t fml TRANSFORMATIONSERVICE "
+                        },
+                        {
+                            "number": 179,
+                            "content": "\tFML Language Providers: "
+                        },
+                        {
+                            "number": 180,
+                            "content": "\t\tminecraft@1.0"
+                        },
+                        {
+                            "number": 181,
+                            "content": "\t\tlowcodefml@null"
+                        },
+                        {
+                            "number": 182,
+                            "content": "\t\tjavafml@null"
+                        },
+                        {
+                            "number": 183,
+                            "content": "\tMod List: "
+                        },
+                        {
+                            "number": 184,
+                            "content": "\t\tserver-1.18.2-20220404.173914-srg.jar             |Minecraft                     |minecraft                     |1.18.2              |COMMON_SET|Manifest: NOSIGNATURE"
+                        },
+                        {
+                            "number": 185,
+                            "content": "\t\tforge-1.18.2-40.3.12-universal.jar                |Forge                         |forge                         |40.3.12             |COMMON_SET|Manifest: 84:ce:76:e8:45:35:e4:0e:63:86:df:47:59:80:0f:67:6c:c1:5f:6e:5f:4d:b3:54:47:1a:9f:7f:ed:5e:f2:90"
+                        },
+                        {
+                            "number": 186,
+                            "content": "\t\ttesta.jar                                         |Test TESTA                    |testa                         |1.0.0               |ERROR     |Manifest: NOSIGNATURE"
+                        },
+                        {
+                            "number": 187,
+                            "content": "\tCrash Report UUID: 0f4f0224-aba1-4b60-93c9-4c61fac4c6b6"
+                        },
+                        {
+                            "number": 188,
+                            "content": "\tFML: 40.3"
+                        },
+                        {
+                            "number": 189,
+                            "content": "\tForge: net.minecraftforge:40.3.12[13:47:34] [main\/ERROR] [minecraft\/Main]: Failed to start the minecraft server"
+                        },
+                        {
+                            "number": 190,
+                            "content": "net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: ["
+                        },
+                        {
+                            "number": 191,
+                            "content": "\tTest TESTA (testa) has failed to load correctly"
+                        },
+                        {
+                            "number": 192,
+                            "content": "\u00a77java.lang.reflect.InvocationTargetException: null"
+                        },
+                        {
+                            "number": 193,
+                            "content": "]"
+                        },
+                        {
+                            "number": 194,
+                            "content": "\tat net.minecraftforge.fml.ModLoader.waitForTransition(ModLoader.java:222) ~[fmlcore-1.18.2-40.3.12.jar%2343!\/:?] {}"
+                        },
+                        {
+                            "number": 195,
+                            "content": "\tat net.minecraftforge.fml.ModLoader.lambda$dispatchAndHandleError$21(ModLoader.java:187) ~[fmlcore-1.18.2-40.3.12.jar%2343!\/:?] {}"
+                        },
+                        {
+                            "number": 196,
+                            "content": "\tat java.util.Optional.ifPresent(Optional.java:178) ~[?:?] {}"
+                        },
+                        {
+                            "number": 197,
+                            "content": "\tat net.minecraftforge.fml.ModLoader.dispatchAndHandleError(ModLoader.java:187) ~[fmlcore-1.18.2-40.3.12.jar%2343!\/:?] {}"
+                        },
+                        {
+                            "number": 198,
+                            "content": "\tat net.minecraftforge.fml.ModLoader.lambda$gatherAndInitializeMods$11(ModLoader.java:164) ~[fmlcore-1.18.2-40.3.12.jar%2343!\/:?] {}"
+                        },
+                        {
+                            "number": 199,
+                            "content": "\tat java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}"
+                        },
+                        {
+                            "number": 200,
+                            "content": "\tat net.minecraftforge.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:164) ~[fmlcore-1.18.2-40.3.12.jar%2343!\/:?] {}"
+                        },
+                        {
+                            "number": 201,
+                            "content": "\tat net.minecraftforge.server.loading.ServerModLoader.load(ServerModLoader.java:32) ~[forge-1.18.2-40.3.12-universal.jar%2347!\/:?] {re:classloading}"
+                        },
+                        {
+                            "number": 202,
+                            "content": "\tat net.minecraft.server.Main.main(Main.java:112) ~[server-1.18.2-20220404.173914-srg.jar%2342!\/:?] {re:classloading}"
+                        },
+                        {
+                            "number": 203,
+                            "content": "\tat jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}"
+                        },
+                        {
+                            "number": 204,
+                            "content": "\tat jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}"
+                        },
+                        {
+                            "number": 205,
+                            "content": "\tat jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}"
+                        },
+                        {
+                            "number": 206,
+                            "content": "\tat java.lang.reflect.Method.invoke(Method.java:569) ~[?:?] {}"
+                        },
+                        {
+                            "number": 207,
+                            "content": "\tat net.minecraftforge.fml.loading.targets.CommonServerLaunchHandler.lambda$launchService$0(CommonServerLaunchHandler.java:32) ~[fmlloader-1.18.2-40.3.12.jar%2320!\/:?] {}"
+                        },
+                        {
+                            "number": 208,
+                            "content": "\tat cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:37) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 209,
+                            "content": "\tat cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 210,
+                            "content": "\tat cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 211,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.run(Launcher.java:106) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 212,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.main(Launcher.java:77) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 213,
+                            "content": "\tat cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 214,
+                            "content": "\tat cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-9.1.3.jar%235!\/:?] {}"
+                        },
+                        {
+                            "number": 215,
+                            "content": "\tat cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:149) [bootstraplauncher-1.0.0.jar:?] {}"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Remove the mod 'Test TESTA'."
+                    },
+                    {
+                        "message": "Install a different version of the mod 'Test TESTA'."
+                    }
+                ]
+            },
+            {
                 "message": "The mod 'Test TESTA' cannot run on a server. It is either a client-only mod or uses client-only code.",
                 "counter": 1,
                 "entry": {

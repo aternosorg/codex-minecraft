@@ -2,7 +2,6 @@
 
 namespace Aternos\Codex\Minecraft\Analyser;
 
-use Aternos\Codex\Analysis\AnalysisInterface;
 use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeJavaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeVanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeVersionInformation;
@@ -70,37 +69,5 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeMixinApplyProblem::class);
         $this->addPossibleInsightClass(ForgeCorruptModFileProblem::class);
         $this->addPossibleInsightClass(ForgeInvalidModFileProblem::class);
-    }
-
-    /**
-     * Removes the generic fatal error of a mod that is also reported as a client-only mod.
-     *
-     * Forge 1.18 wraps the client-only cause in an InvocationTargetException, so the list of loading errors
-     * only says that the mod "has failed to load correctly", and ForgeModFatalProblem cannot see the cause.
-     * The cause is only in the crash report, which ForgeClientOnlyModProblem reads.
-     *
-     * @inheritDoc
-     */
-    public function analyse(): AnalysisInterface
-    {
-        $analysis = parent::analyse();
-
-        $clientOnlyModNames = [];
-        foreach ($analysis->getFilteredInsights(ForgeClientOnlyModProblem::class) as $clientOnlyModProblem) {
-            $clientOnlyModNames[] = $clientOnlyModProblem->getModName();
-        }
-        if (count($clientOnlyModNames) === 0) {
-            return $analysis;
-        }
-
-        $insights = [];
-        foreach ($analysis->getInsights() as $insight) {
-            $isFatalErrorOfClientOnlyMod = $insight instanceof ForgeModFatalProblem
-                && in_array($insight->getModName(), $clientOnlyModNames, true);
-            if (!$isFatalErrorOfClientOnlyMod) {
-                $insights[] = $insight;
-            }
-        }
-        return $analysis->setInsights($insights);
     }
 }
