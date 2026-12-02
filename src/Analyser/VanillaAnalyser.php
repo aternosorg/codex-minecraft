@@ -7,6 +7,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaAquaticWorldOnOlderV
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaAuthServerProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaCodeOfConductFolderMissingProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaDatapackParsingProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaEulaNotAcceptedProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaMalformedEncodingProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOldPlayerDirectoryProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
@@ -23,6 +24,7 @@ class VanillaAnalyser extends MinecraftAnalyser
         $this->addPossibleInsightClass(VanillaAuthServerProblem::class);
         $this->addPossibleInsightClass(VanillaCodeOfConductFolderMissingProblem::class);
         $this->addPossibleInsightClass(VanillaDatapackParsingProblem::class);
+        $this->addPossibleInsightClass(VanillaEulaNotAcceptedProblem::class);
         $this->addPossibleInsightClass(VanillaMalformedEncodingProblem::class);
         $this->addPossibleInsightClass(VanillaOldPlayerDirectoryProblem::class);
         $this->addPossibleInsightClass(VanillaOutOfMemoryErrorProblem::class);

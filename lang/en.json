@@ -76,6 +76,8 @@
   "malformed-encoding-problem": "Something (probably the MOTD) contains malformed formatting codes.",
   "change-motd-solution": "Change the server MOTD.",
   "code-of-conduct-folder-missing-problem": "The Code of Conduct folder does not exist.",
+  "eula-not-accepted-problem": "The Minecraft EULA has not been accepted.",
+  "eula-accept-solution": "Read the Minecraft EULA (https://aka.ms/MinecraftEULA) and accept it by setting 'eula=true' in 'eula.txt'.",
   "bedrock-authentication-whitelist-problem": "Using a whitelist without online authentication is not allowed.",
   "bedrock-authentication-allowlist-problem": "Using an allowlist without online authentication is not allowed.",
   "disable-whitelist-solution": "Disable the whitelist.",
