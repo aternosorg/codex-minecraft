@@ -34,6 +34,7 @@
   "mod-metadata-invalid-problem": "The mod file '{{file-path}}' has an invalid {{metadata-file}}.",
   "mod-exception-problem": "The mod '{{mod-name}}' has thrown an exception.",
   "mod-fatal-problem": "The mod '{{mod-name}}' has a fatal error.",
+  "coremod-load-problem": "The coremod '{{mod-name}}' could not be loaded, because its class '{{class-name}}' is missing or broken. Its mod will probably not work.",
   "mod-packet-codec-problem": "A network packet of the mod '{{mod-name}}' could not be sent or read. The mod probably has different versions on the client and the server.",
   "mixin-config-fatal-problem": "The mod with the mixin config '{{mixin-config}}' has a fatal error.",
   "world-missing-mod-problem": "The world was saved with mod '{{mod-name}}' which appears to be missing.",
