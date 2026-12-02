@@ -19,7 +19,7 @@ class ForgeJavaVersionTooOldProblem extends ForgeProblem
      */
     public function getMessage(): string
     {
-        return Translator::getInstance()->getTranslation("server-java-version-problem", [
+        return Translator::getInstance()->getTranslation("server-java-version-too-old-problem", [
             "java-version" => $this->getRequiredJavaVersion(),
             "current-java-version" => $this->getCurrentJavaVersion()
         ]);
