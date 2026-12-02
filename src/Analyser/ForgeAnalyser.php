@@ -8,6 +8,7 @@ use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeCorruptModFileProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfigInvalidProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfirmProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeInvalidModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeJavaVersionTooOldProblem;
@@ -69,5 +70,6 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeMixinApplyProblem::class);
         $this->addPossibleInsightClass(ForgeCorruptModFileProblem::class);
         $this->addPossibleInsightClass(ForgeInvalidModFileProblem::class);
+        $this->addPossibleInsightClass(ForgeFmlConfigInvalidProblem::class);
     }
 }

@@ -1,0 +1,41 @@
+2026-12-01T12:58:07.861917Z main WARN Advanced terminal features are not available in this environment
+[13:58:07] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]
+[13:58:07] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1
+[13:58:07] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.2.6 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.2.1
+Exception in thread "main" java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.minecraftforge.bootstrap.shim.Main.main(Main.java:101)
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.minecraftforge.bootstrap.Bootstrap.bootstrapMain(Bootstrap.java:133)
+	at net.minecraftforge.bootstrap.Bootstrap.start(Bootstrap.java:53)
+	at net.minecraftforge.bootstrap.ForgeBootstrap.main(ForgeBootstrap.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 2 more
+Caused by: java.lang.RuntimeException: Failed to load FML config from /server/config/fml.toml
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@1.21.11-61.2.5/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:108)
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@1.21.11-61.2.5/net.minecraftforge.fml.loading.FMLConfig.load(FMLConfig.java:122)
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@1.21.11-61.2.5/net.minecraftforge.fml.loading.ModDirTransformerDiscoverer.candidates(ModDirTransformerDiscoverer.java:39)
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.TransformationServicesHandler.discoverServices(TransformationServicesHandler.java:134)
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.run(Launcher.java:119)
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.main(Launcher.java:110)
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.BootstrapEntry.main(BootstrapEntry.java:17)
+	at net.minecraftforge.bootstrap@2.1.7/net.minecraftforge.bootstrap.Bootstrap.moduleMain(Bootstrap.java:188)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 7 more
+Caused by: com.electronwill.nightconfig.core.io.ParsingException: Invalid bare key: '['
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.toml@3.7.4/com.electronwill.nightconfig.toml.TableParser.parseNonDottedKey(TableParser.java:204)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.toml@3.7.4/com.electronwill.nightconfig.toml.TableParser.parseTableName(TableParser.java:134)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.toml@3.7.4/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:71)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.toml@3.7.4/com.electronwill.nightconfig.toml.TomlParser.parse(TomlParser.java:56)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.core@3.7.4/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:130)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.core@3.7.4/com.electronwill.nightconfig.core.io.ConfigParser.parse(ConfigParser.java:254)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.core@3.7.4/com.electronwill.nightconfig.core.file.SyncFileConfig.lambda$load$1(SyncFileConfig.java:91)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.core@3.7.4/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.lambda$bulkCommentedUpdate$1(ConcurrentCommentedConfig.java:144)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.core@3.7.4/com.electronwill.nightconfig.core.concurrent.SynchronizedConfig.bulkCommentedUpdate(SynchronizedConfig.java:189)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.core@3.7.4/com.electronwill.nightconfig.core.concurrent.ConcurrentCommentedConfig.bulkCommentedUpdate(ConcurrentCommentedConfig.java:143)
+	at SECURE-BOOTSTRAP/com.electronwill.nightconfig.core@3.7.4/com.electronwill.nightconfig.core.file.SyncFileConfig.load(SyncFileConfig.java:90)
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@1.21.11-61.2.5/net.minecraftforge.fml.loading.FMLConfig.loadFrom(FMLConfig.java:104)
+	... 15 more
