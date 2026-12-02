@@ -1,0 +1,125 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": null,
+    "title": "Forge Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "A problem occurred running the Server launcher.java.lang.reflect.InvocationTargetException"
+                },
+                {
+                    "number": 2,
+                    "content": "\tat java.base\/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)"
+                },
+                {
+                    "number": 3,
+                    "content": "\tat java.base\/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)"
+                },
+                {
+                    "number": 4,
+                    "content": "\tat java.base\/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)"
+                },
+                {
+                    "number": 5,
+                    "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:569)"
+                },
+                {
+                    "number": 6,
+                    "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70)"
+                },
+                {
+                    "number": 7,
+                    "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34)"
+                },
+                {
+                    "number": 8,
+                    "content": "Caused by: java.lang.ClassCastException: class jdk.internal.loader.ClassLoaders$AppClassLoader cannot be cast to class java.net.URLClassLoader (jdk.internal.loader.ClassLoaders$AppClassLoader and java.net.URLClassLoader are in module java.base of loader 'bootstrap')"
+                },
+                {
+                    "number": 9,
+                    "content": "\tat net.minecraft.launchwrapper.Launch.<init>(Launch.java:34)"
+                },
+                {
+                    "number": 10,
+                    "content": "\tat net.minecraft.launchwrapper.Launch.main(Launch.java:28)"
+                },
+                {
+                    "number": 11,
+                    "content": "\t... 6 more"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "This version of the server software does not run on the installed Java version, it needs Java 8.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": null,
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "A problem occurred running the Server launcher.java.lang.reflect.InvocationTargetException"
+                        },
+                        {
+                            "number": 2,
+                            "content": "\tat java.base\/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)"
+                        },
+                        {
+                            "number": 3,
+                            "content": "\tat java.base\/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)"
+                        },
+                        {
+                            "number": 4,
+                            "content": "\tat java.base\/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)"
+                        },
+                        {
+                            "number": 5,
+                            "content": "\tat java.base\/java.lang.reflect.Method.invoke(Method.java:569)"
+                        },
+                        {
+                            "number": 6,
+                            "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70)"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34)"
+                        },
+                        {
+                            "number": 8,
+                            "content": "Caused by: java.lang.ClassCastException: class jdk.internal.loader.ClassLoaders$AppClassLoader cannot be cast to class java.net.URLClassLoader (jdk.internal.loader.ClassLoaders$AppClassLoader and java.net.URLClassLoader are in module java.base of loader 'bootstrap')"
+                        },
+                        {
+                            "number": 9,
+                            "content": "\tat net.minecraft.launchwrapper.Launch.<init>(Launch.java:34)"
+                        },
+                        {
+                            "number": 10,
+                            "content": "\tat net.minecraft.launchwrapper.Launch.main(Launch.java:28)"
+                        },
+                        {
+                            "number": 11,
+                            "content": "\t... 6 more"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Change your Java version to 8."
+                    }
+                ]
+            }
+        ],
+        "information": []
+    }
+}

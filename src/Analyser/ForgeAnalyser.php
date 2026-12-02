@@ -7,10 +7,13 @@ use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeVanillaVersionInform
 use Aternos\Codex\Minecraft\Analysis\Information\Forge\ForgeVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeCoremodLoadProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeCorruptModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeExtractedModJarProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfigInvalidProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfirmProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeInvalidModFileProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeJavaVersionTooNewProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeJavaVersionTooOldProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderMissingProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderVersionProblem;
@@ -28,6 +31,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongForgeVersionProb
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModWrongMinecraftVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMultipleModulesExportProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgePtrLibDependencyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldForgeVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldMissingModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldModVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeWorldUnidentifiedMappingsProblem;
@@ -47,8 +51,10 @@ class ForgeAnalyser extends VanillaAnalyser
 
         $this->addPossibleInsightClass(ForgeFmlConfirmProblem::class);
         $this->addPossibleInsightClass(ForgeJavaVersionTooOldProblem::class);
+        $this->addPossibleInsightClass(ForgeJavaVersionTooNewProblem::class);
         $this->addPossibleInsightClass(ForgeWorldMissingModProblem::class);
         $this->addPossibleInsightClass(ForgeWorldModVersionProblem::class);
+        $this->addPossibleInsightClass(ForgeWorldForgeVersionProblem::class);
         $this->addPossibleInsightClass(ForgeWorldUnknownRegistryTypeProblem::class);
         $this->addPossibleInsightClass(ForgeWorldUnidentifiedMappingsProblem::class);
         $this->addPossibleInsightClass(ForgeModDependencyProblem::class);
@@ -70,6 +76,8 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeMixinApplyProblem::class);
         $this->addPossibleInsightClass(ForgeCorruptModFileProblem::class);
         $this->addPossibleInsightClass(ForgeExtractedModJarProblem::class);
+        $this->addPossibleInsightClass(ForgeCoremodLoadProblem::class);
         $this->addPossibleInsightClass(ForgeInvalidModFileProblem::class);
+        $this->addPossibleInsightClass(ForgeFmlConfigInvalidProblem::class);
     }
 }

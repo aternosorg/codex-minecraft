@@ -1,0 +1,287 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.16.5",
+    "title": "Forge 1.16.5 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:31:55,008 main WARN Advanced terminal features are not available in this environment"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 36.2.42, --fml.mcpVersion, 20210115.111550, --fml.mcVersion, 1.16.5, --fml.forgeGroup, net.minecraftforge, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 8.1.3+8.1.3+main-8.1.x.c94d18ec starting: java version 17.0.21.1 by Homebrew"
+                },
+                {
+                    "number": 4,
+                    "content": "Exception in thread \"main\" java.lang.IllegalAccessError: class cpw.mods.modlauncher.SecureJarHandler (in unnamed module @0x28a16582) cannot access class sun.security.util.ManifestEntryVerifier (in module java.base) because module java.base does not export sun.security.util to unnamed module @0x28a16582"
+                },
+                {
+                    "number": 5,
+                    "content": "\tat cpw.mods.modlauncher.SecureJarHandler.lambda$static$1(SecureJarHandler.java:45)"
+                },
+                {
+                    "number": 6,
+                    "content": "\tat cpw.mods.modlauncher.api.LamdbaExceptionUtils.uncheck(LamdbaExceptionUtils.java:95)"
+                },
+                {
+                    "number": 7,
+                    "content": "\tat cpw.mods.modlauncher.SecureJarHandler.<clinit>(SecureJarHandler.java:45)"
+                },
+                {
+                    "number": 8,
+                    "content": "\tat cpw.mods.modlauncher.Launcher.lambda$new$6(Launcher.java:55)"
+                },
+                {
+                    "number": 9,
+                    "content": "\tat java.base\/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)"
+                },
+                {
+                    "number": 10,
+                    "content": "\tat cpw.mods.modlauncher.api.TypesafeMap.computeIfAbsent(TypesafeMap.java:52)"
+                },
+                {
+                    "number": 11,
+                    "content": "\tat cpw.mods.modlauncher.api.TypesafeMap.computeIfAbsent(TypesafeMap.java:47)"
+                },
+                {
+                    "number": 12,
+                    "content": "\tat cpw.mods.modlauncher.Environment.computePropertyIfAbsent(Environment.java:62)"
+                },
+                {
+                    "number": 13,
+                    "content": "\tat cpw.mods.modlauncher.Launcher.<init>(Launcher.java:55)"
+                },
+                {
+                    "number": 14,
+                    "content": "\tat cpw.mods.modlauncher.Launcher.main(Launcher.java:66)"
+                },
+                {
+                    "number": 15,
+                    "content": "\tat net.minecraftforge.server.ServerMain$Runner.runLauncher(ServerMain.java:49)"
+                },
+                {
+                    "number": 16,
+                    "content": "\tat net.minecraftforge.server.ServerMain$Runner.access$100(ServerMain.java:46)"
+                },
+                {
+                    "number": 17,
+                    "content": "\tat net.minecraftforge.server.ServerMain.main(ServerMain.java:43)"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "This version of the server software does not run on the installed Java version, it needs Java 8.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 8.1.3+8.1.3+main-8.1.x.c94d18ec starting: java version 17.0.21.1 by Homebrew"
+                        },
+                        {
+                            "number": 4,
+                            "content": "Exception in thread \"main\" java.lang.IllegalAccessError: class cpw.mods.modlauncher.SecureJarHandler (in unnamed module @0x28a16582) cannot access class sun.security.util.ManifestEntryVerifier (in module java.base) because module java.base does not export sun.security.util to unnamed module @0x28a16582"
+                        },
+                        {
+                            "number": 5,
+                            "content": "\tat cpw.mods.modlauncher.SecureJarHandler.lambda$static$1(SecureJarHandler.java:45)"
+                        },
+                        {
+                            "number": 6,
+                            "content": "\tat cpw.mods.modlauncher.api.LamdbaExceptionUtils.uncheck(LamdbaExceptionUtils.java:95)"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\tat cpw.mods.modlauncher.SecureJarHandler.<clinit>(SecureJarHandler.java:45)"
+                        },
+                        {
+                            "number": 8,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.lambda$new$6(Launcher.java:55)"
+                        },
+                        {
+                            "number": 9,
+                            "content": "\tat java.base\/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)"
+                        },
+                        {
+                            "number": 10,
+                            "content": "\tat cpw.mods.modlauncher.api.TypesafeMap.computeIfAbsent(TypesafeMap.java:52)"
+                        },
+                        {
+                            "number": 11,
+                            "content": "\tat cpw.mods.modlauncher.api.TypesafeMap.computeIfAbsent(TypesafeMap.java:47)"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\tat cpw.mods.modlauncher.Environment.computePropertyIfAbsent(Environment.java:62)"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.<init>(Launcher.java:55)"
+                        },
+                        {
+                            "number": 14,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.main(Launcher.java:66)"
+                        },
+                        {
+                            "number": 15,
+                            "content": "\tat net.minecraftforge.server.ServerMain$Runner.runLauncher(ServerMain.java:49)"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\tat net.minecraftforge.server.ServerMain$Runner.access$100(ServerMain.java:46)"
+                        },
+                        {
+                            "number": 17,
+                            "content": "\tat net.minecraftforge.server.ServerMain.main(ServerMain.java:43)"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Change your Java version to 8."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.16.5",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 36.2.42, --fml.mcpVersion, 20210115.111550, --fml.mcVersion, 1.16.5, --fml.forgeGroup, net.minecraftforge, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.16.5"
+            },
+            {
+                "message": "Forge version: 36.2.42",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher running: args [--gameDir, ., --launchTarget, fmlserver, --fml.forgeVersion, 36.2.42, --fml.mcpVersion, 20210115.111550, --fml.mcVersion, 1.16.5, --fml.forgeGroup, net.minecraftforge, nogui]"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "36.2.42"
+            },
+            {
+                "message": "Java version: 17.0.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[13:31:55] [main\/INFO] [cp.mo.mo.Launcher\/MODLAUNCHER]: ModLauncher 8.1.3+8.1.3+main-8.1.x.c94d18ec starting: java version 17.0.21.1 by Homebrew"
+                        },
+                        {
+                            "number": 4,
+                            "content": "Exception in thread \"main\" java.lang.IllegalAccessError: class cpw.mods.modlauncher.SecureJarHandler (in unnamed module @0x28a16582) cannot access class sun.security.util.ManifestEntryVerifier (in module java.base) because module java.base does not export sun.security.util to unnamed module @0x28a16582"
+                        },
+                        {
+                            "number": 5,
+                            "content": "\tat cpw.mods.modlauncher.SecureJarHandler.lambda$static$1(SecureJarHandler.java:45)"
+                        },
+                        {
+                            "number": 6,
+                            "content": "\tat cpw.mods.modlauncher.api.LamdbaExceptionUtils.uncheck(LamdbaExceptionUtils.java:95)"
+                        },
+                        {
+                            "number": 7,
+                            "content": "\tat cpw.mods.modlauncher.SecureJarHandler.<clinit>(SecureJarHandler.java:45)"
+                        },
+                        {
+                            "number": 8,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.lambda$new$6(Launcher.java:55)"
+                        },
+                        {
+                            "number": 9,
+                            "content": "\tat java.base\/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)"
+                        },
+                        {
+                            "number": 10,
+                            "content": "\tat cpw.mods.modlauncher.api.TypesafeMap.computeIfAbsent(TypesafeMap.java:52)"
+                        },
+                        {
+                            "number": 11,
+                            "content": "\tat cpw.mods.modlauncher.api.TypesafeMap.computeIfAbsent(TypesafeMap.java:47)"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\tat cpw.mods.modlauncher.Environment.computePropertyIfAbsent(Environment.java:62)"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.<init>(Launcher.java:55)"
+                        },
+                        {
+                            "number": 14,
+                            "content": "\tat cpw.mods.modlauncher.Launcher.main(Launcher.java:66)"
+                        },
+                        {
+                            "number": 15,
+                            "content": "\tat net.minecraftforge.server.ServerMain$Runner.runLauncher(ServerMain.java:49)"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\tat net.minecraftforge.server.ServerMain$Runner.access$100(ServerMain.java:46)"
+                        },
+                        {
+                            "number": 17,
+                            "content": "\tat net.minecraftforge.server.ServerMain.main(ServerMain.java:43)"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "17.0.21.1"
+            }
+        ]
+    }
+}

@@ -19,7 +19,7 @@ class JavaUpdateSolution extends MinecraftSolution
      */
     public function getMessage(): string
     {
-        return Translator::getInstance()->getTranslation("change-java-version-solution", ["java-version" => $this->getVersion()]);
+        return Translator::getInstance()->getTranslation("java-upgrade-solution", ["java-version" => $this->getVersion()]);
     }
 
     /**

@@ -508,7 +508,7 @@
     "analysis": {
         "problems": [
             {
-                "message": "This world was saved with mod 'forge' version 31.2.57 and it is now at version 30.0.51.",
+                "message": "This world was saved with Forge version 31.2.57, but Forge 30.0.51 is installed.",
                 "counter": 1,
                 "entry": {
                     "level": 4,
@@ -523,7 +523,7 @@
                 },
                 "solutions": [
                     {
-                        "message": "Install the mod 'forge' with version 31.2.57."
+                        "message": "Install a different Forge version."
                     },
                     {
                         "message": "Do nothing. This problem might fix itself."

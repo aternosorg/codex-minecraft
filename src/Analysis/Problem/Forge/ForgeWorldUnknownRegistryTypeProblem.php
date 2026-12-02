@@ -11,7 +11,7 @@ use Aternos\Codex\Minecraft\Translator\Translator;
  * This happens when a world is loaded by an older Minecraft version than the one that saved it,
  * e.g. a world from Minecraft 1.9.4 on Forge for Minecraft 1.8.9.
  *
- * The line "This world was saved with mod Forge version ..." before it is reported by ForgeWorldModVersionProblem.
+ * The line "This world was saved with mod Forge version ..." before it is reported by ForgeWorldForgeVersionProblem.
  * It also appears on harmless version changes, this problem is the actual reason for the stop.
  */
 class ForgeWorldUnknownRegistryTypeProblem extends ForgeProblem

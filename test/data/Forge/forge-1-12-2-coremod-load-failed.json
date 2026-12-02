@@ -1,0 +1,1222 @@
+{
+    "id": "forge\/server",
+    "name": "Forge",
+    "type": "Server Log",
+    "version": "1.12.2",
+    "title": "Forge 1.12.2 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "2026-12-01 13:28:46,844 main WARN Disabling terminal, you're running in an unsupported environment."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLServerTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[13:28:46] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[13:28:46] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:46] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[13:28:46] [main\/WARN] [FML]: The coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:46] [main\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[13:28:46] [main\/WARN] [FML]: The coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin) is not signed!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[13:28:46] [main\/INFO] [FML]: Searching \/server\/.\/mods for mods"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:46] [main\/ERROR] [FML]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[13:28:46] [main\/ERROR] [FML]: Coremod NoSuchPlugin: Unable to class load the plugin testmod.NoSuchPlugin"
+                },
+                {
+                    "number": 11,
+                    "content": "java.lang.ClassNotFoundException: testmod.NoSuchPlugin"
+                },
+                {
+                    "number": 12,
+                    "content": "\tat java.net.URLClassLoader.findClass(URLClassLoader.java:387) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 13,
+                    "content": "\tat net.minecraft.launchwrapper.LaunchClassLoader.findClass(LaunchClassLoader.java:117) ~[launchwrapper-1.12.jar:?]"
+                },
+                {
+                    "number": 14,
+                    "content": "\tat java.lang.ClassLoader.loadClass(ClassLoader.java:419) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 15,
+                    "content": "\tat java.lang.ClassLoader.loadClass(ClassLoader.java:352) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 16,
+                    "content": "\tat java.lang.Class.forName0(Native Method) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 17,
+                    "content": "\tat java.lang.Class.forName(Class.java:348) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 18,
+                    "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.loadCoreMod(CoreModManager.java:527) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 19,
+                    "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.discoverCoreMods(CoreModManager.java:451) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 20,
+                    "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.handleLaunch(CoreModManager.java:265) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 21,
+                    "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:107) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 22,
+                    "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 23,
+                    "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 24,
+                    "content": "\tat net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 25,
+                    "content": "\tat net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]"
+                },
+                {
+                    "number": 26,
+                    "content": "\tat net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]"
+                },
+                {
+                    "number": 27,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 28,
+                    "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 29,
+                    "content": "\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 30,
+                    "content": "\tat java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]"
+                },
+                {
+                    "number": 31,
+                    "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2864.jar:?]"
+                },
+                {
+                    "number": 32,
+                    "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2864.jar:?]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 34,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 35,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 36,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:46] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "[13:28:46] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[13:28:48] [main\/ERROR] [FML]:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "[13:28:48] [main\/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:48] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "[13:28:48] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:48] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "[13:28:48] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:48] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[13:28:48] [main\/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:48] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[13:28:48] [main\/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:49] [main\/INFO] [LaunchWrapper]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[13:28:49] [main\/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:53] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 44,
+                    "content": "[13:28:53] [Server thread\/INFO] [minecraft\/DedicatedServer]: Starting minecraft server version 1.12.2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:53] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "[13:28:53] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:53] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "[13:28:53] [Server thread\/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:53] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "[13:28:53] [Server thread\/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:53] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "[13:28:53] [Server thread\/INFO] [FML]: Replaced 1227 ore ingredients"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:53] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 49,
+                    "content": "[13:28:53] [Server thread\/INFO] [FML]: Config directory created successfully"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:53] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 50,
+                    "content": "[13:28:53] [Server thread\/INFO] [FML]: Searching \/server\/.\/mods for mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 51,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Forge Mod Loader has identified 4 mods to load"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/WARN] [FML]:",
+            "lines": [
+                {
+                    "number": 52,
+                    "content": "[13:28:54] [Server thread\/WARN] [FML]: Missing English translation for FML: assets\/fml\/lang\/en_us.lang"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 53,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at CLIENT"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 54,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 55,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Processing ObjectHolder annotations"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 56,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Found 1168 ObjectHolder annotations"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 57,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Identifying ItemStackHolder annotations"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 58,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Found 0 ItemStackHolder annotations"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 59,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Configured a dormant chunk cache size of 0"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Forge Version Check\/INFO] [forge.VersionCheck]:",
+            "lines": [
+                {
+                    "number": 60,
+                    "content": "[13:28:54] [Forge Version Check\/INFO] [forge.VersionCheck]: [forge] Starting version check at http:\/\/files.minecraftforge.net\/maven\/net\/minecraftforge\/forge\/promotions_slim.json"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 61,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Applying holder lookups"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 62,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Holder lookups applied"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 63,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Applying holder lookups"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 64,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Holder lookups applied"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 65,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Applying holder lookups"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 66,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Holder lookups applied"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 67,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Applying holder lookups"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 68,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Holder lookups applied"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 69,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Injecting itemstacks"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 70,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Itemstack injection complete"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 71,
+                    "content": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]: Loading properties"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 72,
+                    "content": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]: Default game type: SURVIVAL"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 73,
+                    "content": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]: Generating keypair"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 74,
+                    "content": "[13:28:54] [Server thread\/INFO] [minecraft\/DedicatedServer]: Starting Minecraft server on *:25600"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [minecraft\/NetworkSystem]:",
+            "lines": [
+                {
+                    "number": 75,
+                    "content": "[13:28:54] [Server thread\/INFO] [minecraft\/NetworkSystem]: Using default channel type"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 76,
+                    "content": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE\/INSECURE MODE!"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 77,
+                    "content": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 78,
+                    "content": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 79,
+                    "content": "[13:28:54] [Server thread\/WARN] [minecraft\/DedicatedServer]: To change this, set \"online-mode\" to \"true\" in the server.properties file."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:54] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 80,
+                    "content": "[13:28:54] [Server thread\/INFO] [FML]: Applying holder lookups"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 81,
+                    "content": "[13:28:55] [Server thread\/INFO] [FML]: Holder lookups applied"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 82,
+                    "content": "[13:28:55] [Server thread\/INFO] [FML]: Injecting itemstacks"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 83,
+                    "content": "[13:28:55] [Server thread\/INFO] [FML]: Itemstack injection complete"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 84,
+                    "content": "[13:28:55] [Server thread\/INFO] [FML]: Forge Mod Loader has successfully loaded 4 mods"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 85,
+                    "content": "[13:28:55] [Server thread\/INFO] [minecraft\/DedicatedServer]: Preparing level \"world\""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 86,
+                    "content": "[13:28:55] [Server thread\/INFO] [FML]: Loading dimension 0 (world) (net.minecraft.server.dedicated.DedicatedServer@db1d2df)"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Forge Version Check\/INFO] [forge.VersionCheck]:",
+            "lines": [
+                {
+                    "number": 87,
+                    "content": "[13:28:55] [Forge Version Check\/INFO] [forge.VersionCheck]: [forge] Found status: AHEAD Target: null"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:55] [Server thread\/INFO] [minecraft\/AdvancementList]:",
+            "lines": [
+                {
+                    "number": 88,
+                    "content": "[13:28:55] [Server thread\/INFO] [minecraft\/AdvancementList]: Loaded 488 advancements"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:56] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 89,
+                    "content": "[13:28:56] [Server thread\/INFO] [FML]: Loading dimension -1 (world) (net.minecraft.server.dedicated.DedicatedServer@db1d2df)"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:56] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 90,
+                    "content": "[13:28:56] [Server thread\/INFO] [FML]: Loading dimension 1 (world) (net.minecraft.server.dedicated.DedicatedServer@db1d2df)"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:56] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 91,
+                    "content": "[13:28:56] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing start region for level 0"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:57] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 92,
+                    "content": "[13:28:57] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing spawn area: 14%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:58] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 93,
+                    "content": "[13:28:58] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing spawn area: 31%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:28:59] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 94,
+                    "content": "[13:28:59] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing spawn area: 52%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:00] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 95,
+                    "content": "[13:29:00] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing spawn area: 70%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:01] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 96,
+                    "content": "[13:29:01] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing spawn area: 83%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:02] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 97,
+                    "content": "[13:29:02] [Server thread\/INFO] [minecraft\/MinecraftServer]: Preparing spawn area: 94%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:02] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 98,
+                    "content": "[13:29:02] [Server thread\/INFO] [minecraft\/DedicatedServer]: Done (7,193s)! For help, type \"help\" or \"?\""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:02] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 99,
+                    "content": "[13:29:02] [Server thread\/INFO] [FML]: Unloading dimension -1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:02] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 100,
+                    "content": "[13:29:02] [Server thread\/INFO] [FML]: Unloading dimension 1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:05] [Server thread\/INFO] [minecraft\/DedicatedServer]:",
+            "lines": [
+                {
+                    "number": 101,
+                    "content": "[13:29:05] [Server thread\/INFO] [minecraft\/DedicatedServer]: Stopping the server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 102,
+                    "content": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 103,
+                    "content": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving players"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 104,
+                    "content": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving worlds"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 105,
+                    "content": "[13:29:05] [Server thread\/INFO] [minecraft\/MinecraftServer]: Saving chunks for level 'world'\/overworld"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:06] [Server thread\/INFO] [FML]:",
+            "lines": [
+                {
+                    "number": 106,
+                    "content": "[13:29:06] [Server thread\/INFO] [FML]: Unloading dimension 0"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:06] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 107,
+                    "content": "[13:29:06] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:06] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 108,
+                    "content": "[13:29:06] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]: Saving players"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[13:29:06] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]:",
+            "lines": [
+                {
+                    "number": 109,
+                    "content": "[13:29:06] [Server Shutdown Thread\/INFO] [minecraft\/MinecraftServer]: Saving worlds"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The coremod 'NoSuchPlugin' could not be loaded, because its class 'testmod.NoSuchPlugin' is missing or broken. Its mod will probably not work.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[13:28:46] [main\/ERROR] [FML]:",
+                    "lines": [
+                        {
+                            "number": 10,
+                            "content": "[13:28:46] [main\/ERROR] [FML]: Coremod NoSuchPlugin: Unable to class load the plugin testmod.NoSuchPlugin"
+                        },
+                        {
+                            "number": 11,
+                            "content": "java.lang.ClassNotFoundException: testmod.NoSuchPlugin"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\tat java.net.URLClassLoader.findClass(URLClassLoader.java:387) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\tat net.minecraft.launchwrapper.LaunchClassLoader.findClass(LaunchClassLoader.java:117) ~[launchwrapper-1.12.jar:?]"
+                        },
+                        {
+                            "number": 14,
+                            "content": "\tat java.lang.ClassLoader.loadClass(ClassLoader.java:419) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 15,
+                            "content": "\tat java.lang.ClassLoader.loadClass(ClassLoader.java:352) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\tat java.lang.Class.forName0(Native Method) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 17,
+                            "content": "\tat java.lang.Class.forName(Class.java:348) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 18,
+                            "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.loadCoreMod(CoreModManager.java:527) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.discoverCoreMods(CoreModManager.java:451) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 20,
+                            "content": "\tat net.minecraftforge.fml.relauncher.CoreModManager.handleLaunch(CoreModManager.java:265) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 21,
+                            "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:107) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 22,
+                            "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 23,
+                            "content": "\tat net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 24,
+                            "content": "\tat net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 25,
+                            "content": "\tat net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]"
+                        },
+                        {
+                            "number": 26,
+                            "content": "\tat net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]"
+                        },
+                        {
+                            "number": 27,
+                            "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 28,
+                            "content": "\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 29,
+                            "content": "\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 30,
+                            "content": "\tat java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]"
+                        },
+                        {
+                            "number": 31,
+                            "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        },
+                        {
+                            "number": 32,
+                            "content": "\tat net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2864.jar:?]"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install a different version of the mod 'NoSuchPlugin'."
+                    },
+                    {
+                        "message": "Remove the mod 'NoSuchPlugin'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.12.2",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:46] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 5,
+                            "content": "[13:28:46] [main\/INFO] [FML]: Forge Mod Loader version 14.23.5.2864 for Minecraft 1.12.2 loading"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.12.2"
+            },
+            {
+                "message": "Java version: 1.8.0_514",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:46] [main\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 6,
+                            "content": "[13:28:46] [main\/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Mac OS X:aarch64:27.2.1, installed at \/Library\/Java\/JavaVirtualMachines\/zulu-8.jdk\/Contents\/Home\/jre"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "1.8.0_514"
+            },
+            {
+                "message": "Forge version: 14.23.5.2864",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[13:28:53] [Server thread\/INFO] [FML]:",
+                    "lines": [
+                        {
+                            "number": 45,
+                            "content": "[13:28:53] [Server thread\/INFO] [FML]: MinecraftForge v14.23.5.2864 Initialized"
+                        }
+                    ]
+                },
+                "label": "Forge version",
+                "value": "14.23.5.2864"
+            }
+        ]
+    }
+}
