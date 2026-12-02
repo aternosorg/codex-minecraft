@@ -11,6 +11,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeCorruptModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfigInvalidProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfirmProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeInvalidModFileProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeJavaVersionTooNewProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeJavaVersionTooOldProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderMissingProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeLanguageProviderVersionProblem;
@@ -48,6 +49,7 @@ class ForgeAnalyser extends VanillaAnalyser
 
         $this->addPossibleInsightClass(ForgeFmlConfirmProblem::class);
         $this->addPossibleInsightClass(ForgeJavaVersionTooOldProblem::class);
+        $this->addPossibleInsightClass(ForgeJavaVersionTooNewProblem::class);
         $this->addPossibleInsightClass(ForgeWorldMissingModProblem::class);
         $this->addPossibleInsightClass(ForgeWorldModVersionProblem::class);
         $this->addPossibleInsightClass(ForgeWorldForgeVersionProblem::class);
