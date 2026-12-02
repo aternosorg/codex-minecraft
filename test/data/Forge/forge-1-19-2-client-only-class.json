@@ -597,7 +597,7 @@
         "problems": [
             {
                 "message": "The mod 'Test TESTA' cannot run on a server. It is either a client-only mod or uses client-only code.",
-                "counter": 2,
+                "counter": 3,
                 "entry": {
                     "level": 2,
                     "time": null,

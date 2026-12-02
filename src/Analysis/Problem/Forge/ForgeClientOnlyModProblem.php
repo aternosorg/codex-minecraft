@@ -24,7 +24,7 @@ class ForgeClientOnlyModProblem extends ForgeModProblem
      * "§7java.lang.UnsupportedOperationException: Attempting to load a clientside only mod [EMF] on the server, refusing"
      * NeoForge indents it instead: "\t  java.lang.RuntimeException: Attempted to load class X for invalid dist DEDICATED_SERVER"
      */
-    public const string CLIENT_ONLY_CAUSE = '\h*(?:§7)?(?:[\w.$]+: )*(?:Attempted to load class (\S+) for invalid dist DEDICATED_SERVER|Attempting to load a clientside only mod)';
+    public const string CLIENT_ONLY_CAUSE = '\h*(?:§7)?(?:[\w.$]+: )*(?:Attempted to load class (?<className>\S+) for invalid dist DEDICATED_SERVER|Attempting to load a clientside only mod)';
 
     protected string $modId;
     protected ?string $className = null;
@@ -45,13 +45,24 @@ class ForgeClientOnlyModProblem extends ForgeModProblem
      * The crash report in the log repeats the line with a label in front of it,
      * which is not part of the name: "\tFailure message: Backpacked (backpacked) has failed to load correctly"
      *
+     * Forge 1.18 wraps the cause in an InvocationTargetException, so the line below the mod is
+     * "§7java.lang.reflect.InvocationTargetException: null" and the cause is only in the crash report,
+     * three lines below the mod:
+     * "\tFailure message: Test TESTA (testa) has failed to load correctly"
+     * "\t\tjava.lang.reflect.InvocationTargetException: null"
+     * "\tMod Version: 1.0.0"
+     * "\tMod Issue URL: NOT PROVIDED"
+     * "\tException message: java.lang.RuntimeException: Attempted to load class testmod/testa/ClientHelper for invalid dist DEDICATED_SERVER"
+     *
      * @inheritDoc
      */
     public static function getPatterns(): array
     {
         return [
             // the name and id stay on one line, otherwise every "(" makes the pattern scan the rest of the entry
-            '/^\h*(?:- |Failure message: )?([^\(\n]+) \(([^\)\n]+)\) (?:has failed to load correctly|encountered an error during[^\n]*)\n' . static::CLIENT_ONLY_CAUSE . '/m'
+            'cause-below-mod' => '/^\h*(?:- |Failure message: )?(?<modName>[^\(\n]+) \((?<modId>[^\)\n]+)\) (?:has failed to load correctly|encountered an error during[^\n]*)\n' . static::CLIENT_ONLY_CAUSE . '/m',
+            'crash-report-exception-message' => '/^\h*Failure message: (?<modName>[^\(\n]+) \((?<modId>[^\)\n]+)\) has failed to load correctly\n'
+                . '\h+[^\n]*\n\h*Mod Version: [^\n]*\n\h*Mod Issue URL: [^\n]*\n\h*Exception message: ' . static::CLIENT_ONLY_CAUSE . '/m'
         ];
     }
 
@@ -60,10 +71,10 @@ class ForgeClientOnlyModProblem extends ForgeModProblem
      */
     public function setMatches(array $matches, mixed $patternKey): void
     {
-        $this->modName = trim($matches[1]);
-        $this->modId = $matches[2];
-        if (!empty($matches[3])) {
-            $this->className = str_replace("/", ".", $matches[3]);
+        $this->modName = trim($matches["modName"]);
+        $this->modId = $matches["modId"];
+        if (!empty($matches["className"])) {
+            $this->className = str_replace("/", ".", $matches["className"]);
         }
 
         $this->addSolution(new ModRemoveSolution($this->getModName()));
