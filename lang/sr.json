@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Инсталирајте верзију „{{software-version}}” софтвера сервера.",
     "plugin-api-version-problem": "Додатак „{{plugin-name}}” захтева верзију „{{software-version}}” софтвера сервера.",
     "plugin-java-version-problem": "Додатак „{{plugin-name}}” захтева Java верзију {{java-version}} или новију за покретање.",
-    "change-java-version-solution": "Промените Java верзију на {{java-version}} или новију.",
     "ticking-entity-problem": "Ентитет „{{name}}” на локацији {{location}} прави проблеме док означава.",
     "remove-entity-solution": "Уклоните ентитет „{{name}}” на локацији {{location}}.",
     "plugin-regional-ticking-problem": "Додатак {{plugin-name}} не подржава регионално означавање.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Mojang/Microsoft сервери за аутентификацију су тренутно недоступни!",
     "auth-server-solution": "Сачекајте неколико минута и покушајте поново. Ако се проблем настави, проверите званичне Mojang/Microsoft канале како бисте проверили постоје ли познати проблеми са сервером за аутентификацију.",
     "overworld-settings-missing-problem": "Недостају подешавања света",
-    "missing-datapack-mod-problem": "Пакет података недостаје, јер мод '{{mod-name}}' можда није инсталиран."
+    "missing-datapack-mod-problem": "Пакет података недостаје, јер мод '{{mod-name}}' можда није инсталиран.",
+    "change-java-version-solution": "Промените Java верзију на {{java-version}} или новију."
 }

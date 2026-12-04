@@ -70,7 +70,6 @@
     "server-install-different-version-solution": "Namestite verzijo '{{software-version}}' vaše strežniške programske opreme.",
     "plugin-api-version-problem": "Vtičnik '{{plugin-name}}' potrebuje verzijo '{{software-version}}' vaše programske opreme.",
     "plugin-java-version-problem": "Vtičnik '{{plugin-name}}' potrebuje Java verzijo {{java-version}} ali novejšo za nadaljevanje.",
-    "change-java-version-solution": "Spremenite svojo Java verzijo na {{java-version}} ali novejšo.",
     "ticking-entity-problem": "Entiteta '{{name}}' na lokaciji {{location}} povzroča težave med ticki.",
     "remove-entity-solution": "Odstranite entiteto '{{name}}' na lokaciji {{location}}.",
     "type-client": "Dnevnik stranke",
@@ -78,5 +77,6 @@
     "type-proxy": "Dnevnik zastopnika",
     "type-content": "Dnevnik vsebine",
     "type-crash-report": "Poročilo o zrušitvi",
-    "type-unknown": "Neznani dnevnik"
+    "type-unknown": "Neznani dnevnik",
+    "change-java-version-solution": "Spremenite svojo Java verzijo na {{java-version}} ali novejšo."
 }

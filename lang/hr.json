@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Instalirajte verziju{{software-version}} svog softvera za server.",
     "plugin-api-version-problem": "Dodatak {{plugin-name}} treba verziju {{software-version}} Vašeg softvera za server.",
     "plugin-java-version-problem": "Dodatku '{{plugin-name}}' za ispravan rad potrebna je verzija {{java-version}} Jave.",
-    "change-java-version-solution": "Verzija Jave mora biti {{java-version}} ili novija.",
     "ticking-entity-problem": "Stvorenje {{name}} na lokaciji {{location}} stvara probleme pri otkucavanju.",
     "remove-entity-solution": "Uklonite stvorenje {{name}} na lokaciji {{location}}.",
     "plugin-regional-ticking-problem": "Dodatak {{plugin-name}} ne podržava regionalno označavanje.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Mojang/Microsoft poslužitelji za provjeru autentičnosti trenutno su nedostupni!",
     "auth-server-solution": "Pričekajte nekoliko minuta i pokušajte ponovno. Ako se problem nastavi, provjerite službene Mojang/Microsoft kanale za poznate probleme s autentifikacijskim poslužiteljem.",
     "overworld-settings-missing-problem": "Nedostaju postavke za Overworld",
-    "missing-datapack-mod-problem": "Datapack nedostaje jer {{mod-name}} možda nije instaliran."
+    "missing-datapack-mod-problem": "Datapack nedostaje jer {{mod-name}} možda nije instaliran.",
+    "change-java-version-solution": "Verzija Jave mora biti {{java-version}} ili novija."
 }

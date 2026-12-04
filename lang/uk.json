@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Встановіть версію '{{software-version}}' для Вашого серверного програмного забезпечення.",
     "plugin-api-version-problem": "Плаґін «{{plugin-name}}» потребує версію «{{software-version}}» у вашого серверного програмного забезпечення.",
     "plugin-java-version-problem": "Плаґіну «{{plugin-name}}» потрібна версія Java {{java-version}} або новіше.",
-    "change-java-version-solution": "Змініть вашу версію Java на {{java-version}} або новіше.",
     "ticking-entity-problem": "Сутність «{{name}}» в місці {{location}} викликала проблему.",
     "remove-entity-solution": "Видалити сутність «{{name}}» в місці {{location}}.",
     "plugin-regional-ticking-problem": "Плаґін {{plugin-name}} не підтримує регіональний запуск.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Сервери автентифікації Mojang/Microsoft наразі недоступні!",
     "auth-server-solution": "Зачекайте кілька хвилин і повторіть спробу. Якщо проблема не зникає, перевірте офіційні канали Mojang/Microsoft на наявність відомих проблем із сервером автентифікації.",
     "overworld-settings-missing-problem": "Відсутні налаштування верхнього світу",
-    "missing-datapack-mod-problem": "Пакет даних відсутній, оскільки мод «{{mod-name}}» не може бути встановлений."
+    "missing-datapack-mod-problem": "Пакет даних відсутній, оскільки мод «{{mod-name}}» не може бути встановлений.",
+    "change-java-version-solution": "Змініть вашу версію Java на {{java-version}} або новіше."
 }

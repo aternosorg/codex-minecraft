@@ -73,7 +73,6 @@
     "server-install-different-version-solution": "Сæвæрут уæ серверы программæйы верси {{software-version}}.",
     "plugin-api-version-problem": "Плагин {{plugin-name}} хъæуы дæ серверы программæйы {{software-version}} верси.",
     "plugin-java-version-problem": "Плагин {{plugin-name}} кусынæн хъæуы Java-йы верси {{java-version}} кæнæ фæстæдæр.",
-    "change-java-version-solution": "Дæ Java-йы верси раив {{java-version}} кæнæ фæстæдæр.",
     "ticking-entity-problem": "Æрмæг '{{name}}' бынаты {{location}} æвзæрын кæны проблемæтæ нысан кæнгæйæ.",
     "remove-entity-solution": "Аппарут æрмæг '{{name}}' бынаты {{location}}.",
     "plugin-regional-ticking-problem": "Плагин {{plugin-name}} нæ æххуыс кæны регионалон нысæнттæн.",
@@ -84,5 +83,6 @@
     "type-content": "Æрмæджы зурнал",
     "type-crash-report": "Ныппырхы тыххæй хъусынгæнинаг",
     "type-unknown": "Æбæрæг зурнал",
-    "forge-language-provider-version-problem": "Мод '{{mod-file}}' хъæуы '{{required-version}}', фæлæ '{{found-version}}' у æвæрд."
+    "forge-language-provider-version-problem": "Мод '{{mod-file}}' хъæуы '{{required-version}}', фæлæ '{{found-version}}' у æвæрд.",
+    "change-java-version-solution": "Дæ Java-йы верси раив {{java-version}} кæнæ фæстæдæр."
 }

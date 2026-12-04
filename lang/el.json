@@ -74,7 +74,6 @@
     "server-install-different-version-solution": "Εγκαταστήστε την έκδοση '{{software-version}}' του λογισμικού του διακομιστή σας.",
     "plugin-api-version-problem": "Το πρόσθετο '{{plugin-name}}' χρειάζεται την έκδοση '{{software-version}}' του λογισμικού του διακομιστή σας.",
     "plugin-java-version-problem": "Το πρόσθετο '{{plugin-name}}' απαιτεί την έκδοση Java {{java-version}} ή νεότερη.",
-    "change-java-version-solution": "Αλλάξτε την έκδοση Java σε {{java-version}} ή νεότερη.",
     "ticking-entity-problem": "Η οντότητα '{{name}}' στην τοποθεσία {{location}} προκαλεί προβλήματα κατά το τικάρισμα.",
     "remove-entity-solution": "Αφαιρέστε την οντότητα '{{name}}' στην τοποθεσία {{location}}.",
     "plugin-regional-ticking-problem": "Το πρόσθετο {{plugin-name}} δεν υποστηρίζει περιφερειακές επιλογές.",
@@ -92,5 +91,6 @@
     "auth-server-problem": "Οι διακομιστές ελέγχου ταυτότητας της Mojang/Microsoft είναι προσωρινά απρόσιτοι!",
     "auth-server-solution": "Περιμένετε λίγα λεπτά και προσπαθήστε ξανά. Εάν το πρόβλημα παραμένει, ελέγξτε τα επίσημα κανάλια Mojang/Microsoft για οποιαδήποτε γνωστά προβλήματα υπηρεσιών ταυτοποίησης.",
     "overworld-settings-missing-problem": "Οι ρυθμίσεις υπερκόσμιου λείπουν",
-    "missing-datapack-mod-problem": "Λείπει το Datapack, επειδή το mod '{{mod-name}}' μπορεί να μην έχει εγκατασταθεί"
+    "missing-datapack-mod-problem": "Λείπει το Datapack, επειδή το mod '{{mod-name}}' μπορεί να μην έχει εγκατασταθεί",
+    "change-java-version-solution": "Αλλάξτε την έκδοση Java σε {{java-version}} ή νεότερη."
 }

@@ -74,7 +74,6 @@
     "server-install-different-version-solution": "Installi versioon '{{software-version}}' sinu serveri tarkvarast.",
     "plugin-api-version-problem": "Plugin '{{plugin-name}}' vajab versiooni '{{software-version}}' sinu serveri tarkvarast.",
     "plugin-java-version-problem": "Plugin '{{plugin-name}}' vajab Jaava versiooni {{java-version}} või hilisemat et töödata.",
-    "change-java-version-solution": "Sea oma Jaava versioon versioonile: {{java-version}}, või hilisemale.",
     "ticking-entity-problem": "Olend '{{name}}' kohas: {{location}}, tekitab probleeme kui ta tickib.",
     "remove-entity-solution": "Eemalda olend '{{name}}', kohas: {{location}}.",
     "plugin-regional-ticking-problem": "Plugin {{plugin-name}} ei toeta piirkondlikku tiksumist.",
@@ -85,5 +84,6 @@
     "type-content": "Sisu Logi",
     "type-crash-report": "Crashide Raport",
     "type-unknown": "Mitte tundutud logi",
-    "forge-language-provider-version-problem": "Mod \"{{mod-file}}\" vajab versiooni {{required-version}}, aga installitud on {{found-version}} versioon."
+    "forge-language-provider-version-problem": "Mod \"{{mod-file}}\" vajab versiooni {{required-version}}, aga installitud on {{found-version}} versioon.",
+    "change-java-version-solution": "Sea oma Jaava versioon versioonile: {{java-version}}, või hilisemale."
 }

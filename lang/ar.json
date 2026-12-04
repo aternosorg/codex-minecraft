@@ -74,7 +74,6 @@
     "server-install-different-version-solution": "تثبيت الإصدار '{{software-version}}' من برنامج الخادم الخاص بك.",
     "plugin-api-version-problem": "تحتاج الإضافة '{{plugin-name}}' إلى الإصدار '{{software-version}}' من برنامج الخادم الخاص بك.",
     "plugin-java-version-problem": "الاضافة '{{plugin-name}}' يتطلب إصدار جافا {{java-version}} أو في وقت لاحق لتشغيلها.",
-    "change-java-version-solution": "غيّر إصدار جافا الخاص بك إلى {{java-version}} أو أحدث.",
     "ticking-entity-problem": "الكائن '{{name}}' في الموقع {{location}} يسبب مشكلات خلال الدوام.",
     "remove-entity-solution": "إزالة الكائن '{{name}}' في الموقع {{location}}",
     "plugin-regional-ticking-problem": "لا يدعم المكون الإضافي {{plugin-name}}  الضغط الإقليمي.",
@@ -92,5 +91,6 @@
     "auth-server-problem": "لا يمكن الوصول إلى خوادم المصادقة Mojang/Microsoft حاليا!",
     "auth-server-solution": "انتظر بضع دقائق ثم حاول مرة أخرى. إذا استمرت المشكلة، تحقق من قنوات Mojang/Microsoft الرسمية لمعرفة أي مشاكل معروفة في خادم المصادقة.",
     "overworld-settings-missing-problem": "إعدادات العالم مفقودة",
-    "missing-datapack-mod-problem": "الداتا باك مفقود؛ بسبب {{mod-name}} لم يتم تحميله"
+    "missing-datapack-mod-problem": "الداتا باك مفقود؛ بسبب {{mod-name}} لم يتم تحميله",
+    "change-java-version-solution": "غيّر إصدار جافا الخاص بك إلى {{java-version}} أو أحدث."
 }

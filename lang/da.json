@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Installer denne version '{{software-version}}' af din serves software.",
     "plugin-api-version-problem": "Plug-in '{{plugin-name}}' har brug for '{{software-version}}' af din servers software.",
     "plugin-java-version-problem": "Plug-in '{{plugin-name}}' kræver Java-version {{java-version}} eller nyere for at kunne køre.",
-    "change-java-version-solution": "Ændre din Java-version til {{java-version}} eller nyere.",
     "ticking-entity-problem": "Enheden '{{name}}' på placeringen {{location}} forårsager problemer under afkrydsning.",
     "remove-entity-solution": "Fjern enheden '{{name}}' på adressen {{location}}.",
     "plugin-regional-ticking-problem": "Plugin {{plugin-name}} understøtter ikke regional afkrydsning.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Mojang/Microsoft godkendelses servere er i øjeblikket utilgængelige!",
     "auth-server-solution": "Vent et par minutter og prøv igen. Hvis problemet fortsætter, tjek de officielle Mojang / Microsoft kanaler for eventuelle kendte autentificeringsserver problemer.",
     "overworld-settings-missing-problem": "Overworld indstillinger mangler",
-    "missing-datapack-mod-problem": "Datapack mangler, fordi mod'{{mod-name}}' muligvis ikke er installeret."
+    "missing-datapack-mod-problem": "Datapack mangler, fordi mod'{{mod-name}}' muligvis ikke er installeret.",
+    "change-java-version-solution": "Ændre din Java-version til {{java-version}} eller nyere."
 }

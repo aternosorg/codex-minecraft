@@ -73,7 +73,6 @@
     "server-install-different-version-solution": "I-install ang version  '{{software-version}}' ng iyong server software.",
     "plugin-api-version-problem": "Ang plugin na '{{plugin-name}}' ay nangangailangan ng bersyon '{{software-version}}' ng iyong server software.",
     "plugin-java-version-problem": "Ang plugin {{plugin-name}} ay kinakailangan ng bersyon ng Java {{java-version}} o kaya susunod para gumana.",
-    "change-java-version-solution": "Palitan ang iyong bersyon ng Java sa {{java-version}} o susunod.",
     "ticking-entity-problem": "Ang entity '{{name}}' na nasa {{location}} ay nagdudulot ng mga isyu sa habang nagti-tick.",
     "remove-entity-solution": "Alisin ang entity '{{name}}' na nasa {{location}}.",
     "plugin-regional-ticking-problem": "Ang plugin {{plugin-name}} ay hindi sumusuporta sa regional ticking.",
@@ -89,5 +88,6 @@
     "plugin-api-version-lower-than-allowed-problem": "Ang plugin '{{plugin-name}}' ay may bersyon ng API na mas mababa kaysa sa minimum na pinapayagang bersyon.",
     "change-minimum-api-version-solution": "Baguhin ang 'minimum-api' sa bukkit.yml to {{api-version}}, lower o 'none'.",
     "auth-server-problem": "Ang authentication servers ng Mojang/Microsoft ay kasalukuyang di-maabot!",
-    "auth-server-solution": "Maghintay ng ilang minuto, at subukan muli. Kung magpapatuloy ang isyu, suriin ang opisyal na mga channel ng Mojang/Microsoft para sa anumang kilalang mga problema sa authentication server."
+    "auth-server-solution": "Maghintay ng ilang minuto, at subukan muli. Kung magpapatuloy ang isyu, suriin ang opisyal na mga channel ng Mojang/Microsoft para sa anumang kilalang mga problema sa authentication server.",
+    "change-java-version-solution": "Palitan ang iyong bersyon ng Java sa {{java-version}} o susunod."
 }

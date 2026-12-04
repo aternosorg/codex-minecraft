@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Инсталиране на версията '{{software-version}}' на софтуера на вашия сървър.",
     "plugin-api-version-problem": "Плъгинът '{{plugin-name}}' се нуждае от версия '{{software-version}}' на софтуера на вашия сървър.",
     "plugin-java-version-problem": "Плъгинът {{plugin-name}} трябва версия на Java {{java-version}} или по-късно за да действа.",
-    "change-java-version-solution": "Промени версията на Java на {{java-version}} или по-късно.",
     "ticking-entity-problem": "Обекта '{{name}}', който е на локация {{location}}, създава проблеми при тикане.",
     "remove-entity-solution": "Премахнете обекта '{{name}}', който е на локация {{location}}.",
     "plugin-regional-ticking-problem": "Плъгинът {{plugin-name}} не поддържа регионално тиктакане.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Сървърите за автентикация на Mojang/Microsoft в момента са недостъпни!",
     "auth-server-solution": "Изчакайте няколко минути и опитайте отново. Ако проблемът продължава, проверете официалните канали на Mojang/Microsoft за информация относно известни проблеми със сървърите за автентикация.",
     "overworld-settings-missing-problem": "Липсват настройки на Overworld",
-    "missing-datapack-mod-problem": "Датапак липсва, тъй като модът '{{mod-name}}' може да не е инсталиран."
+    "missing-datapack-mod-problem": "Датапак липсва, тъй като модът '{{mod-name}}' може да не е инсталиран.",
+    "change-java-version-solution": "Промени версията на Java на {{java-version}} или по-късно."
 }

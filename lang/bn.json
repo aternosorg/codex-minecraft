@@ -73,7 +73,6 @@
     "server-install-different-version-solution": "সংস্করণটি ইনস্টল করুন '{{software-version}}' আপনার সার্ভার সফ্টওয়্যার।",
     "plugin-api-version-problem": "প্লাগইন '{{plugin-name}}'সংস্করণ প্রয়োজন'{{software-version}}' আপনার সার্ভার সফ্টওয়্যার।",
     "plugin-java-version-problem": "প্লাগইন '{{plugin-name}}' জাভা সংস্করণ প্রয়োজন {{java-version}} বা পরে চালানোর জন্য।",
-    "change-java-version-solution": "আপনার জাভা সংস্করণ পরিবর্তন করুন {{java-version}} অথবা পরে.",
     "ticking-entity-problem": "সত্তা '{{name}}' অবস্থানে {{location}} টিক করার সময় সমস্যা সৃষ্টি করছে।",
     "remove-entity-solution": "সত্তা সরান'{{name}}' অবস্থানে {{location}}.",
     "plugin-regional-ticking-problem": "{{plugin-name}} প্লাগ-ইনটি regional ticking সাপোর্ট করে না।",
@@ -85,5 +84,6 @@
     "type-crash-report": "ক্র্যাশ রিপোর্ট",
     "type-unknown": "অজানা লগ",
     "forge-language-provider-version-problem": "'{{mod-file}}' মডটি ব্যবহারের জন্য '{{required-version}}' ভার্সনটি দরকার, কিন্তু এখানে '{{found-version}}' ভার্সনটি ইন্সটল করা রয়েছে।",
-    "missing-datapack-mod-problem": "ডেটাপ্যাকটি অনুপস্থিত, কারণ '{{mod-name}}' মডটি সম্ভবত ইনস্টল করা নেই।"
+    "missing-datapack-mod-problem": "ডেটাপ্যাকটি অনুপস্থিত, কারণ '{{mod-name}}' মডটি সম্ভবত ইনস্টল করা নেই।",
+    "change-java-version-solution": "আপনার জাভা সংস্করণ পরিবর্তন করুন {{java-version}} অথবা পরে."
 }

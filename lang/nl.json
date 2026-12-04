@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Installeer de versie '{{software-version}}' van uw server software.",
     "plugin-api-version-problem": "De plugin '{{plugin-name}}' heeft versie '{{software-version}}' nodig van uw server software.",
     "plugin-java-version-problem": "De plugin '{{plugin-name}}' vereist Java versie {{java-version}} of later om te werken.",
-    "change-java-version-solution": "Verander uw Java-versie naar {{java-version}} of hoger.",
     "ticking-entity-problem": "De entiteit '{{name}}' op de locatie {{location}} veroorzaakt problemen tijdens het tikken.",
     "remove-entity-solution": "Verwijder de entiteit '{{name}}' op  de locatie {{location}}.",
     "plugin-regional-ticking-problem": "De plugin {{plugin-name}} ondersteunt geen regionale ticking.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "De Mojang/Microsoft verificatie servers zijn momenteel niet bereikbaar!",
     "auth-server-solution": "Wacht een paar minuten en probeer opnieuw. Als het probleem zich voorblijft doen, controleer de officiële Mojang/Microsoft kanalen voor bekende problemen met de verificatie servers.",
     "overworld-settings-missing-problem": "Instelling van de bovenwereld ontbreken",
-    "missing-datapack-mod-problem": "Datapack ontbreekt, omdat de mod '{{mod-name}}' mogelijk niet geïnstalleerd is."
+    "missing-datapack-mod-problem": "Datapack ontbreekt, omdat de mod '{{mod-name}}' mogelijk niet geïnstalleerd is.",
+    "change-java-version-solution": "Verander uw Java-versie naar {{java-version}} of hoger."
 }

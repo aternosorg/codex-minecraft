@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Instal versi '{{software-version}}' dari perangkat lunak server Anda.",
     "plugin-api-version-problem": "Plugin '{{plugin-name}}' membutuhkan versi '{{software-version}}' dari perangkat lunak server Anda.",
     "plugin-java-version-problem": "Plugin ‘{{plugin-name}}’ memerlukan versi Java {{java-version}} atau yang lebih baru untuk dijalankan.",
-    "change-java-version-solution": "Ubah versi Java Anda ke {{java-version}} atau yang lebih baru.",
     "ticking-entity-problem": "Entity {{name}} di lokasi {{location}} menyebabkan masalah saat memperbaharui.",
     "remove-entity-solution": "Hapus entity {{name}} di lokasi {{location}}.",
     "plugin-regional-ticking-problem": "Plugin {{plugin-name}} tidak mendukung detak regional.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Server otentikasi Mojang/Microsoft saat ini tidak dapat diakses!",
     "auth-server-solution": "Tunggu beberapa menit dan coba lagi. Jika masalah berlanjut, periksa saluran resmi Mojang/Microsoft untuk informasi mengenai masalah server otentikasi yang diketahui.",
     "overworld-settings-missing-problem": "Pengaturan Overworld hilang",
-    "missing-datapack-mod-problem": "Datapack tidak tersedia, karena mod ‘{{mod-name}}’ mungkin belum diinstal."
+    "missing-datapack-mod-problem": "Datapack tidak tersedia, karena mod ‘{{mod-name}}’ mungkin belum diinstal.",
+    "change-java-version-solution": "Ubah versi Java Anda ke {{java-version}} atau yang lebih baru."
 }

@@ -72,7 +72,6 @@
     "server-install-different-version-solution": "დააინსტალირეთ თქვენი სერვერის პროგრამული უზრუნველყოფის ვერსია '{{software-version}}'.",
     "plugin-api-version-problem": "დანამატს '{{plugin-name}}' სჭირდება თქვენი სერვერის პროგრამული უზრუნველყოფის ვერსია '{{software-version}}'.",
     "plugin-java-version-problem": "პლაგინის '{{plugin-name}}' სჭირდება Java ვერსია {{java-version}} ან შემდეგი ფუნქციისთვის",
-    "change-java-version-solution": "შეცვალეთ თქვენი Java ვერსია {{java-version}} ან შემდეგზე",
     "ticking-entity-problem": "ერთეული '{{name}}' მდებარეობაზე {{location}} იწვევს პრობლემებს მონიშვნისას.",
     "remove-entity-solution": "წაშალეთ ერთეული '{{name}}' მდებარეობაზე {{location}}.",
     "type-client": "კლიენტის ჟურნალი",
@@ -80,5 +79,6 @@
     "type-proxy": "პროქსის ჟურნალი",
     "type-content": "შინაარსის ჟურნალი",
     "type-crash-report": "ავარიული დახურვის შეტყობინება",
-    "type-unknown": "უცნობი ჟურნალი"
+    "type-unknown": "უცნობი ჟურნალი",
+    "change-java-version-solution": "შეცვალეთ თქვენი Java ვერსია {{java-version}} ან შემდეგზე"
 }

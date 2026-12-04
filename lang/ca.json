@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Instal·la la versió '{{software-version}}' del teu sistema del servidor.",
     "plugin-api-version-problem": "El plugin '{{plugin-name}}' necesita la versió '{{software-version}}' del sistema del teu servidor.",
     "plugin-java-version-problem": "El plugin '{{plugin-name}}' requereix la versió de Java {{java-version}} o més recent per ser utilitzat.",
-    "change-java-version-solution": "Canvia la versió de Java a {{java-version}} o més recent.",
     "ticking-entity-problem": "L'entitat '{{name}}' a la localització {{location}} està causant problemes mentre es fan ticks.",
     "remove-entity-solution": "Elimina l'entitat '{{name}}' a la localització {{location}}.",
     "plugin-regional-ticking-problem": "El plugin {{plugin-name}} no admet l'etiquetatge regional.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Els servidors d'autenticació de Mojang/Microsoft no són accessibles actualment!",
     "auth-server-solution": "Espereu uns minuts i torneu-ho a provar. Si el problema persisteix, comproveu els canals oficials de Mojang/Microsoft per detectar qualsevol problema conegut del servidor d'autenticació.",
     "overworld-settings-missing-problem": "Falta la configuració de l'Overworld.",
-    "missing-datapack-mod-problem": "Falta el paquet de dades, perquè és possible que el mod '{{mod-name}}' no estigui instal·lat."
+    "missing-datapack-mod-problem": "Falta el paquet de dades, perquè és possible que el mod '{{mod-name}}' no estigui instal·lat.",
+    "change-java-version-solution": "Canvia la versió de Java a {{java-version}} o més recent."
 }

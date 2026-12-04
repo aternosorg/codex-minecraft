@@ -73,7 +73,6 @@
     "server-install-different-version-solution": "Серверіңіздің БЖ-сына '{{software-version}}' версиясын орнатыңыз.",
     "plugin-api-version-problem": "'{{plugin-name}}' плагиніне серверіңіздің '{{software-version}}' БЖ версиясы қажет",
     "plugin-java-version-problem": "'{{plugin-name}}' плагинінің жұмыс істеуі үшін Java-ның {{java-version}} немесе одан да кейінгі версиясы қажет.",
-    "change-java-version-solution": "Java версиясын {{java-version}} немесе оданда кейінгісіне ауыстырыңыз.",
     "ticking-entity-problem": "'{{name}}' субьекті {{location}} аумағында тиктелу кезінде мәселе туғызып тұр.",
     "remove-entity-solution": "{{location}} аумағынан '{{name}}' субьектін алып тастаңыз.",
     "plugin-regional-ticking-problem": "{{plugin-name}} плагины regional ticking-ты қабылдамайды.",
@@ -90,5 +89,6 @@
     "auth-server-problem": "Mojang/Microsoft аутентификация серверлеріне қазір қосылу мүмкін емес!",
     "auth-server-solution": "Бірнеше минут күтіп, қайта көріңіз. Егер мәселе шешілмесе, аутентификация серверіндегі белгілі ақаулар туралы ақпаратты Mojang/Microsoft ресми арналарынан тексеріңіз.",
     "overworld-settings-missing-problem": "Негізгі әлем параметрлері жетіспейді",
-    "missing-datapack-mod-problem": "Мәліметтер жинағы (datapack) жетіспейді, себебі '{{mod-name}}' моды орнатылмаған болуы мүмкін."
+    "missing-datapack-mod-problem": "Мәліметтер жинағы (datapack) жетіспейді, себебі '{{mod-name}}' моды орнатылмаған болуы мүмкін.",
+    "change-java-version-solution": "Java версиясын {{java-version}} немесе оданда кейінгісіне ауыстырыңыз."
 }

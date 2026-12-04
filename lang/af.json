@@ -74,7 +74,6 @@
     "server-install-different-version-solution": "Installeer die weergawe '{{software-version}}' van jou bedienersagteware.",
     "plugin-api-version-problem": "Die inprop '{{plugin-name}}' benodig weergawe '{{software-version}}' van jou bedienersagteware.",
     "plugin-java-version-problem": "O plugin '{{plugin-name}}' requer a versão do java '{{java-version}}' ou posterior para funcionar.",
-    "change-java-version-solution": "Verander jou Java-weergawe na {{java-version}} of later.",
     "ticking-entity-problem": "Die entiteit '{{name}}' by die ligging {{location}} veroorsaak probleme terwyl dit gemerk word.",
     "remove-entity-solution": "Verwyder die entiteit '{{name}}' by die ligging {{location}}.",
     "plugin-regional-ticking-problem": "Die inprop {{plugin-name}} ondersteun nie streeksmerk nie.",
@@ -92,5 +91,6 @@
     "auth-server-problem": "Die Mojang/Microsoft-verifikasiebedieners is tans onbereikbaar!",
     "auth-server-solution": "Wag 'n paar minute en probeer weer. As die probleem voortduur, kyk na die amptelike Mojang/Microsoft-kanale vir enige bekende stawingbedienerprobleme.",
     "overworld-settings-missing-problem": "Oorwêreld-instellings ontbreek",
-    "missing-datapack-mod-problem": "Datapack ontbreek, want die mod '{{mod-name}}' is dalk nie geïnstalleer nie."
+    "missing-datapack-mod-problem": "Datapack ontbreek, want die mod '{{mod-name}}' is dalk nie geïnstalleer nie.",
+    "change-java-version-solution": "Verander jou Java-weergawe na {{java-version}} of later."
 }

@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Sunucu yazılımının {{software-version}} sürümünü yükle.",
     "plugin-api-version-problem": "{{plugin-name}} isimli eklentinin yazılımınızın {{software-version}} sürümüne ihtiyacı var.",
     "plugin-java-version-problem": "'{{plugin-name}}' eklentisini çalıştırmak için Java'nın {{java-version}} sürümü veya daha sonrası gerekli.",
-    "change-java-version-solution": "Java versiyonunuzu {{java-version}} veya sonrasına değiştirin.",
     "ticking-entity-problem": "{{location}} konumunda bulunan {{name}} varlığı tiklerken sorun çıkarıyor.",
     "remove-entity-solution": "{{location}} konumunda bulunan {{name}} varlığını kaldırın.",
     "plugin-regional-ticking-problem": "{{plugin-name}}, bölgesel tiklemeyi desteklemiyor.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Mojang/Microsoft kimlik doğrulama sunucuları şu anlık erişilemez durumda!",
     "auth-server-solution": "Birkaç dakika bekleyin ve tekrar deneyin. Eğer ki sorun hâlâ sürerse bilinen herhangi bir kimlik doğrulama sunucusu problemi için resmî Mojang/Microsoft kanallarını kontrol edin.",
     "overworld-settings-missing-problem": "Dünya ayarları eksik",
-    "missing-datapack-mod-problem": "Kaynak paketi bulunamadı, '{{mod-name}}' adlı mod yüklü olmadığı için olabilir."
+    "missing-datapack-mod-problem": "Kaynak paketi bulunamadı, '{{mod-name}}' adlı mod yüklü olmadığı için olabilir.",
+    "change-java-version-solution": "Java versiyonunuzu {{java-version}} veya sonrasına değiştirin."
 }

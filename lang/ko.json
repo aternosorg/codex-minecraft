@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "서버 소프트웨어 버전 '{{software-version}}'을(를) 설치하세요.",
     "plugin-api-version-problem": "플러그인 '{{plugin-name}}'을(를) 사용하려면 서버 소프트웨어 버전 '{{software-version}}'이 필요합니다.",
     "plugin-java-version-problem": "플러그인 '{{plugin-name}}'을(를) 사용하려면 Java 버전 {{java-version}} 또는 그 이후의 버전이 필요합니다.",
-    "change-java-version-solution": "Java 버전을 {{java-version}} 또는 그 이후의 버전으로 변경하세요.",
     "ticking-entity-problem": "위치 {{location}}에 존재하는 개체 '{{name}}'이(가) 갱신하는 동안 문제를 발생시키고 있습니다.",
     "remove-entity-solution": "위치 {{location}}에 있는 개체 '{{name}}'을(를) 제거하세요.",
     "plugin-regional-ticking-problem": "{{plugin-name}} 플러그인은 영역 선택을 지원하지 않습니다.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Mojang/Microsoft 인증 서버는 현재 도달할 수 없습니다!",
     "auth-server-solution": "몇 분 기다렸다가 다시 시도하세요. 문제가 지속되면, 공식 Mojang/Microsoft 채널에서 알려진 인증 서버 문제를 확인하세요.",
     "overworld-settings-missing-problem": "오버월드 설정이 없음",
-    "missing-datapack-mod-problem": "'{{mod-name}}' 모드가 설치되어있지 않아 데이터팩이 없습니다."
+    "missing-datapack-mod-problem": "'{{mod-name}}' 모드가 설치되어있지 않아 데이터팩이 없습니다.",
+    "change-java-version-solution": "Java 버전을 {{java-version}} 또는 그 이후의 버전으로 변경하세요."
 }

@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Tölds le a {{software-version}} verziót a szerver szoftveredre.",
     "plugin-api-version-problem": "A {{plugin-name}} pluginnak kell ez a {{software-version}} szoftver verzió a szerver szoftverre.",
     "plugin-java-version-problem": "A '{{plugin-name}}' plugin futtatásához a Java {{java-version}} vagy újabb verziója szükséges.",
-    "change-java-version-solution": "Módosítsa a Java verzióját {{java-version}}-ra vagy újabb verzióra.",
     "ticking-entity-problem": "Az entiti {{name}} az ezen {{location}} helyen problémákat okoz tickelésnél.",
     "remove-entity-solution": "Törölje el {{name}} nevű entitit {{location}} helyről.",
     "plugin-regional-ticking-problem": "A(z) {{plugin-name}} plugin nem támogatja a regional tickinget.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "A Mojang/Microsoft hitelesítési szerverek jelenleg elérhetetlenek!",
     "auth-server-solution": "Várj egy pár percet és próbáld újra. Ha a probléma továbbra is fennáll, nézd meg a Mojang és a Minecraft hivatalos hírcsatornáit a jelenlegi problémákról.",
     "overworld-settings-missing-problem": "Overworld beállításai hiányoznak",
-    "missing-datapack-mod-problem": "Datacsomag hiányzik, mert a(z) '{{mod-name}}' nevű mod lehet nincs letöltve."
+    "missing-datapack-mod-problem": "Datacsomag hiányzik, mert a(z) '{{mod-name}}' nevű mod lehet nincs letöltve.",
+    "change-java-version-solution": "Módosítsa a Java verzióját {{java-version}}-ra vagy újabb verzióra."
 }

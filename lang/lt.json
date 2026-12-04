@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Įdiekite jūsų serverio programinės įrangos versiją „{{software-version}}“.",
     "plugin-api-version-problem": "Įskiepiui „{{plugin-name}}“ reikia jūsų serverio programinės įrangos versijos „{{software-version}}“.",
     "plugin-java-version-problem": "Įskiepiui „{{plugin-name}}“ reikalinga Java versija {{java-version}} arba naujesnė, kad veiktų.",
-    "change-java-version-solution": "Pakeiskite savo Java versiją į {{java-version}} arba naujesnę.",
     "ticking-entity-problem": "Esybė „{{name}}“, kuri yra vietoje {{location}}, kelia taktų problemų.",
     "remove-entity-solution": "Pašalinkite esybę „{{name}}“, kurios vieta yra {{location}}.",
     "plugin-regional-ticking-problem": "Papildinys {{plugin-name}} nepalaiko regioninio žymėjimo.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Mojang/Minecraft autentikacijos serveriai yra nepasiekiami!",
     "auth-server-solution": "Palaukite keletą minučiu ir pabandykite dar kartą. Jeigu problema tesis, patikrinkite officialius Mojang/Microsoft kanalus apie žinomas autentikacijos serverio problemas.",
     "overworld-settings-missing-problem": "Trūksta pasaulio nustatymų",
-    "missing-datapack-mod-problem": "Datapack nerasta , gal del to kad{{mod-name}} mod'as nėra parsiūstas"
+    "missing-datapack-mod-problem": "Datapack nerasta , gal del to kad{{mod-name}} mod'as nėra parsiūstas",
+    "change-java-version-solution": "Pakeiskite savo Java versiją į {{java-version}} arba naujesnę."
 }

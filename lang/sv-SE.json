@@ -74,7 +74,6 @@
     "server-install-different-version-solution": "Installera versionen '{{software-version}}' av din serverprogramvara.",
     "plugin-api-version-problem": "Pluginen '{{plugin-name}}' kräver version '{{software-version}}' av din serverprogramvara.",
     "plugin-java-version-problem": "Pluginet '{{plugin-name}}' kräver Java version {{java-version}} eller senare för att fungera.",
-    "change-java-version-solution": "Ändra din Java-version till {{java-version}} eller senare.",
     "ticking-entity-problem": "Entiteten '{{name}}' på platsen {{location}} orsakar problem under tickningen.",
     "remove-entity-solution": "Ta bort entiteten '{{name}}' på plats {{location}}.",
     "plugin-regional-ticking-problem": "Pluginen {{plugin-name}} stöder inte regional tickning.",
@@ -92,5 +91,6 @@
     "auth-server-problem": "Mojang/Microsoft-autentiseringsservrarna går för närvarande inte att nå",
     "auth-server-solution": "Vänta några minuter och försök igen. Om problemet kvarstår, kontrollera de officiella Mojang/Microsoft-kanalerna för kända problem med autentiseringsservern.",
     "overworld-settings-missing-problem": "'Overworld' inställningar saknas",
-    "missing-datapack-mod-problem": "Datapack saknas eftersom '{{mod-name}}' Kanske inte är installerat"
+    "missing-datapack-mod-problem": "Datapack saknas eftersom '{{mod-name}}' Kanske inte är installerat",
+    "change-java-version-solution": "Ändra din Java-version till {{java-version}} eller senare."
 }

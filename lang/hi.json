@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "अपने सर्वर सॉफ्टवेयर का यह संस्करण '{{software-version}}' इंस्टाल करें।",
     "plugin-api-version-problem": "इस प्लगइन '{{plugin-name}}' को यह सॉफ्टवेयर संस्करण '{{software-version}}' चाहिए आपके सर्वर सॉफ्टवेयर का।",
     "plugin-java-version-problem": "प्लगइन  '{{plugin-name}}'  के लिए  Java संस्करण {{java-version}} या  नया  ज़रूरी है.",
-    "change-java-version-solution": "अपना Java संस्करण को {{java-version}} या नया वाले  मैं बदला.",
     "ticking-entity-problem": "यह एंटीटी '{{name}}' इस जगह पर {{location}} टिकइंग करते समय समस्या पैदा कर रहा है।",
     "remove-entity-solution": "यह एंटिटी '{{name}}' को हटाइये जो इस जगह {{location}} पर है।",
     "install-non-regional-ticking-software-solution": "क्षेत्रीय टिक के बिना सॉफ़्टवेयर स्थापित करें, जैसे {{software-name}}.",
@@ -92,5 +91,6 @@
     "auth-server-problem": "Mojang/Microsoft प्रमाणीकरण सर्वर वर्तमान में पहुंच योग्य नहीं हैं!",
     "auth-server-solution": "कुछ मिनट प्रतीक्षा करें और पुनः प्रयास करें। यदि समस्या बनी रहती है, तो किसी भी ज्ञात प्रमाणीकरण सर्वर समस्या के लिए आधिकारिक Mojang/Microsoft चैनल की जाँच करें।",
     "overworld-settings-missing-problem": "ओवरवर्ल्ड सेटिंग्स गायब हैं",
-    "missing-datapack-mod-problem": "डेटापैक गायब है, क्योंकि मॉड '{{mod-name}}' संभवतः स्थापित नहीं है।"
+    "missing-datapack-mod-problem": "डेटापैक गायब है, क्योंकि मॉड '{{mod-name}}' संभवतः स्थापित नहीं है।",
+    "change-java-version-solution": "अपना Java संस्करण को {{java-version}} या नया वाले  मैं बदला."
 }

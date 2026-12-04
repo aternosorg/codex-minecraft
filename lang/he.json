@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "הורד את גרסת '{{software-version}}' של גרסת השרת שלך.",
     "plugin-api-version-problem": "הפלאגין '{{plugin-name}}' צריך את גרסת '{{software-version}}' של גרסת השרת שלך.",
     "plugin-java-version-problem": "הפלאגין {{plugin-name}} דורש גרסת Java {{java-version}} או גבוהה יותר על מנת לפעול.",
-    "change-java-version-solution": "שנה את גרסת הJava שלך ל{{java-version}} או גבוה יותר.",
     "ticking-entity-problem": "הישות {{name}} במיקום {{location}} גורמת לבעיות בזמן הטיקינג",
     "remove-entity-solution": "הסר את הישות {{name}} במיקום {{location}}",
     "plugin-regional-ticking-problem": "הפלאגין {{plugin-name}} לא תומך בעדכונים אזוריים.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "שרתי האימות של Mojang/Microsoft כרגע לא זמינים!",
     "auth-server-solution": "חכה כמה דקות ונסה שוב, אם השגיאה חוזרת, בדוק אם יש דיווחים רשמיים על בעיות ידועות על שרת האימות.",
     "overworld-settings-missing-problem": "הגדרות עולם עליון חסרים",
-    "missing-datapack-mod-problem": "חבילת נתונים חסרה, בגלל שהמוד '{{mod-name}}' כנראה לא מותקן."
+    "missing-datapack-mod-problem": "חבילת נתונים חסרה, בגלל שהמוד '{{mod-name}}' כנראה לא מותקן.",
+    "change-java-version-solution": "שנה את גרסת הJava שלך ל{{java-version}} או גבוה יותר."
 }

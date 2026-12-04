@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Установите версию '{{software-version}}' серверного оборудования.",
     "plugin-api-version-problem": "Плагин '{{plugin-name}}' требует версию '{{software-version}}' серверного оборудования.",
     "plugin-java-version-problem": "Плагин \"{{plugin-name}}\" требует Java версии {{java-version}} или более поздней для запуска.",
-    "change-java-version-solution": "Измените версию Java на {{java-version}} или более позднюю версию.",
     "ticking-entity-problem": "Сущность {{name}} в {{location}} вызывает проблемы в тактах.",
     "remove-entity-solution": "Удалите сущность {{name}} на координатах {{location}}.",
     "plugin-regional-ticking-problem": "Плагин {{plugin-name}} не поддерживает региональный тиккинг.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Серверы аутентификации Mojang/Microsoft временно недоступны!",
     "auth-server-solution": "Повторите попытку через несколько минут. Если проблема повторится, попробуйте поискать об известных проблемах с серверами аутентификации на официальных каналах Mojang/Microsoft.",
     "overworld-settings-missing-problem": "Отсутствуют настройки верхнего мира",
-    "missing-datapack-mod-problem": "Дата пак отсутствует, так как мод '{{mod-name}}' не может быть установлен."
+    "missing-datapack-mod-problem": "Дата пак отсутствует, так как мод '{{mod-name}}' не может быть установлен.",
+    "change-java-version-solution": "Измените версию Java на {{java-version}} или более позднюю версию."
 }

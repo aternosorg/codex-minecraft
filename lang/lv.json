@@ -73,7 +73,6 @@
     "server-install-different-version-solution": "Instalējiet servera programmatūras versiju '{{software-version}}'.",
     "plugin-api-version-problem": "Spraudnim “{{plugin-name}}” ir nepieciešama jūsu servera programmatūras versija “{{software-version}}”.",
     "plugin-java-version-problem": "Lai palaistu spraudni “{{plugin-name}}”, nepieciešama Java versija {{java-version}} vai jaunāka versija.",
-    "change-java-version-solution": "Mainiet savu Java versiju uz {{java-version}} vai jaunāku.",
     "ticking-entity-problem": "Entītija '{{name}}' atrašanās vietā {{location}} rada problēmas atzīmēšanas laikā.",
     "remove-entity-solution": "Noņemiet entītiju “{{name}}” no atrašanās vietas {{location}}.",
     "install-non-regional-ticking-software-solution": "Instalējiet programmatūru bez reģionālās atzīmēšanas, kā piemēram {{software-name}}.",
@@ -87,5 +86,6 @@
     "forge-language-provider-version-problem": "Modam '{{mod-file}}' vajag '{{required-version}}', bet '{{found-version}}' ir instalēta.",
     "plugin-api-version-lower-than-allowed-problem": "Spraudnim '{{plugin-name}}' ir norādīta API versija, kas ir zemāka par minimālo atļauto versiju.",
     "auth-server-problem": "Mojang/Microsoft autentifikācijas serveri pašlaik nav sasniedzami!",
-    "auth-server-solution": "Uzgaidiet dažas minūtes un mēģiniet vēlreiz. Ja problēma vēljoprojām pastāv, pārbaudiet vai oficiālajos Mojang/Microsoft kanālos nav zināmu autentifikācijas servera problēmu."
+    "auth-server-solution": "Uzgaidiet dažas minūtes un mēģiniet vēlreiz. Ja problēma vēljoprojām pastāv, pārbaudiet vai oficiālajos Mojang/Microsoft kanālos nav zināmu autentifikācijas servera problēmu.",
+    "change-java-version-solution": "Mainiet savu Java versiju uz {{java-version}} vai jaunāku."
 }

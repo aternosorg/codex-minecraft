@@ -74,7 +74,6 @@
     "server-install-different-version-solution": "installer '{{software-version}}' versjonen av din server programvare.",
     "plugin-api-version-problem": "Pluginen {{plugin-name}} trenger versjon {{software-version}} av din server programvare.",
     "plugin-java-version-problem": "Pluginen «{{plugin-name}}» krever Java versjon {{java-version}} eller nyere for å kjøre.",
-    "change-java-version-solution": "Endre Java-versjonen til {{java-version}} eller nyere.",
     "ticking-entity-problem": "Enheten {{name}} lokalisert ved {{location}} forårsaker problemer under servertick.",
     "remove-entity-solution": "Fjern enheten {{name}} fra lokasjon {{location}}.",
     "plugin-regional-ticking-problem": "Pluginen {{plugin-name}} støtter ikke regionsvis ticking.",
@@ -92,5 +91,6 @@
     "auth-server-problem": "Mojang/Microsoft-autentiseringsserverne er for tiden utilgjengelige!",
     "auth-server-solution": "Vent noen minutter og prøv igjen. Hvis problemet vedvarer, sjekk de offisielle Mojang/Microsoft kanalene for eventuelle problemer med en kjent autentiseringstjeneren.",
     "overworld-settings-missing-problem": "Innstillinger for oververden mangler",
-    "missing-datapack-mod-problem": "Datapack mangler, fordi moden '{{mod-name}}' kanskje ikke er installert."
+    "missing-datapack-mod-problem": "Datapack mangler, fordi moden '{{mod-name}}' kanskje ikke er installert.",
+    "change-java-version-solution": "Endre Java-versjonen til {{java-version}} eller nyere."
 }

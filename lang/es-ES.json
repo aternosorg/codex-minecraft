@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Instala la versión '{{software-version}}' del software de tu servidor.",
     "plugin-api-version-problem": "El plugin '{{plugin-name}}' necesita la versión '{{software-version}}' del software de tu servidor.",
     "plugin-java-version-problem": "El plugin '{{plugin-name}}' requiere la versión de Java {{java-version}} o una más reciente para ser usado.",
-    "change-java-version-solution": "Cambia tu versión de Java a {{java-version}} o una más reciente.",
     "ticking-entity-problem": "La entidad '{{name}}' en la ubicación {{location}} está causando problemas durante el ticking.",
     "remove-entity-solution": "Elimina la entidad '{{name}}' en la ubicación {{location}}.",
     "plugin-regional-ticking-problem": "El plugin {{plugin-name}} no es compatible con ticking regional.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "¡Los servidores de autenticación de Mojang/Microsoft no se encuentran disponibles!",
     "auth-server-solution": "Espera un par de minutos e inténtalo de nuevo. Si el problema persiste, revisa los canales oficiales de Mojang/Microsoft por si hay algún problema en los servidores de autenticación.",
     "overworld-settings-missing-problem": "Faltan configuraciones del mundo",
-    "missing-datapack-mod-problem": "Falta un datapack, porque el mod '{{mod-name}}' puede no estar instalado."
+    "missing-datapack-mod-problem": "Falta un datapack, porque el mod '{{mod-name}}' puede no estar instalado.",
+    "change-java-version-solution": "Cambia tu versión de Java a {{java-version}} o una más reciente."
 }

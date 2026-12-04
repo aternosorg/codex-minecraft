@@ -72,7 +72,6 @@
     "server-install-different-version-solution": "Instaloni versionin '{{software-version}}' të softuerit të serverit tuaj.",
     "plugin-api-version-problem": "Shtojca \"{{plugin-name}}\" ka nevojë për versionin \"{{software-version}}\" të softuerit të serverit tuaj.",
     "plugin-java-version-problem": "Plugin '{{plugin-name}}' kërkon versionin Java {{java-version}} ose më të ri për të punuar.",
-    "change-java-version-solution": "Ndrysho versionin Java në {{java-version}} osë më të ri.",
     "ticking-entity-problem": "Subjekti '{{name}}' në vendndodhjen {{location}} po shkakton probleme gjatë shënjimit.",
     "remove-entity-solution": "Hiqni entitetin '{{name}}' në vendndodhjen {{location}}.",
     "plugin-regional-ticking-problem": "Shtojca {{plugin-name}} nuk mbështet tik-takimin rajonal.",
@@ -89,5 +88,6 @@
     "auth-server-problem": "Serverët e vërtetimit të Mojang/Microsoft janë aktualisht të paarritshëm!",
     "auth-server-solution": "Prisni disa minuta dhe provoni përsëri. Nëse problemi vazhdon, kontrolloni kanalet zyrtare të Mojang/Microsoft për çdo problem të njohur të serverit të vërtetimit.",
     "overworld-settings-missing-problem": "Mungojnë cilësimet e botës",
-    "missing-datapack-mod-problem": "Paketa e të dhënave mungon, sepse modaliteti '{{mod-name}}' mund të mos jetë i instaluar."
+    "missing-datapack-mod-problem": "Paketa e të dhënave mungon, sepse modaliteti '{{mod-name}}' mund të mos jetë i instaluar.",
+    "change-java-version-solution": "Ndrysho versionin Java në {{java-version}} osë më të ri."
 }

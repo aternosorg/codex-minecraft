@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "安裝您的伺服器軟體的「{{software-version}}」版本。",
     "plugin-api-version-problem": "模組 '{{plugin-name}}' 需要版本 '{{software-version}}' 才能使用",
     "plugin-java-version-problem": "插件「{{plugin-name}}」需要Java「{{java-version}}」或更新的版本來執行。",
-    "change-java-version-solution": "將你的Java切換到 {{java-version}} 或更新的版本。",
     "ticking-entity-problem": "位置 {{location}} 的實體“{{name}}”在打勾時會導致問題。",
     "remove-entity-solution": "在 {{location}}移除實體 '{{name}}'",
     "plugin-regional-ticking-problem": "此插件{{plugin-name}}不支援區域勾選",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Mojang/Microsoft 的身份驗證伺服器目前無法連線！",
     "auth-server-solution": "請稍等幾分鐘後再試。如果問題仍然存在，請檢查 Mojang/Microsoft 的官方頻道是否有任何已知的身份驗證伺服器問題。",
     "overworld-settings-missing-problem": "主世界設定遺失",
-    "missing-datapack-mod-problem": "缺少資料包，因為模組'{{mod-name}}'可能尚未安裝。"
+    "missing-datapack-mod-problem": "缺少資料包，因為模組'{{mod-name}}'可能尚未安裝。",
+    "change-java-version-solution": "將你的Java切換到 {{java-version}} 或更新的版本。"
 }

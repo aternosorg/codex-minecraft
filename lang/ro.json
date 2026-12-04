@@ -75,7 +75,6 @@
     "server-install-different-version-solution": "Instalați versiunea \"{{software-version}}\" a software-ului serverului dumneavoastră.",
     "plugin-api-version-problem": "Plugin-ul '{{plugin-name}}' are nevoie de versiunea '{{software-version}}' a software-ului serverului dumneavoastră.",
     "plugin-java-version-problem": "Plugin-ul '{{plugin-name}}' necesită versiunea Java {{java-version}} sau mai târziu pentru a rula.",
-    "change-java-version-solution": "Schimba-ți versiunea Java în {{java-version}} sau în următoarea",
     "ticking-entity-problem": "Entitatea '{{name}}' de la locația {{location}} cauzează probleme în timp ce serverul are ticking/trece timpul.",
     "remove-entity-solution": "Eliminați entitatea '{{name}}' la locația {{location}}.",
     "plugin-regional-ticking-problem": "Plugin-ul {{plugin-name}} nu acceptă ticking regional.",
@@ -93,5 +92,6 @@
     "auth-server-problem": "Serverele Mojang/Microsoft de autentificare nu pot fi accesate momentan!",
     "auth-server-solution": "Așteaptă câteva minute și încearcă din nou. Dacă problema persistă, vezi canalele oficiale Mojang/Microsoft pentru oricare probleme ale serverului de autentificare.",
     "overworld-settings-missing-problem": "Setările din overworld lipsesc",
-    "missing-datapack-mod-problem": "Lipsește pachetul de date, deoarece este posibil ca modul '{{mod-name}}' să nu fie instalat."
+    "missing-datapack-mod-problem": "Lipsește pachetul de date, deoarece este posibil ca modul '{{mod-name}}' să nu fie instalat.",
+    "change-java-version-solution": "Schimba-ți versiunea Java în {{java-version}} sau în următoarea"
 }
