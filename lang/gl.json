@@ -92,6 +92,5 @@
     "auth-server-problem": "Os servidores de autenticación de Mojang/Microsoft non están dispoñibles neste momento.",
     "auth-server-solution": "Agarda uns minutos e volve a tentar. Se o problema persiste, comproba os canais oficiais de Mojang/microsoft para calquera erro de autenticación de servidores coñecido",
     "overworld-settings-missing-problem": "Faltan as configuracións do Overworld",
-    "missing-datapack-mod-problem": "Falta o datapack, porque o mod '{{mod-name}}' pode non estar instalado.",
-    "change-java-version-solution": "Cambia o Java á versión {{java-version}} ou mais nova."
+    "missing-datapack-mod-problem": "Falta o datapack, porque o mod '{{mod-name}}' pode non estar instalado."
 }

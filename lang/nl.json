@@ -92,6 +92,5 @@
     "auth-server-problem": "De Mojang/Microsoft verificatie servers zijn momenteel niet bereikbaar!",
     "auth-server-solution": "Wacht een paar minuten en probeer opnieuw. Als het probleem zich voorblijft doen, controleer de officiële Mojang/Microsoft kanalen voor bekende problemen met de verificatie servers.",
     "overworld-settings-missing-problem": "Instelling van de bovenwereld ontbreken",
-    "missing-datapack-mod-problem": "Datapack ontbreekt, omdat de mod '{{mod-name}}' mogelijk niet geïnstalleerd is.",
-    "change-java-version-solution": "Verander uw Java-versie naar {{java-version}} of hoger."
+    "missing-datapack-mod-problem": "Datapack ontbreekt, omdat de mod '{{mod-name}}' mogelijk niet geïnstalleerd is."
 }

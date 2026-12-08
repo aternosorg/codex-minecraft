@@ -92,6 +92,5 @@
     "auth-server-problem": "Mojang/Microsoft poslužitelji za provjeru autentičnosti trenutno su nedostupni!",
     "auth-server-solution": "Pričekajte nekoliko minuta i pokušajte ponovno. Ako se problem nastavi, provjerite službene Mojang/Microsoft kanale za poznate probleme s autentifikacijskim poslužiteljem.",
     "overworld-settings-missing-problem": "Nedostaju postavke za Overworld",
-    "missing-datapack-mod-problem": "Datapack nedostaje jer {{mod-name}} možda nije instaliran.",
-    "change-java-version-solution": "Verzija Jave mora biti {{java-version}} ili novija."
+    "missing-datapack-mod-problem": "Datapack nedostaje jer {{mod-name}} možda nije instaliran."
 }

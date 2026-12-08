@@ -88,6 +88,5 @@
     "plugin-api-version-lower-than-allowed-problem": "Ang plugin '{{plugin-name}}' ay may bersyon ng API na mas mababa kaysa sa minimum na pinapayagang bersyon.",
     "change-minimum-api-version-solution": "Baguhin ang 'minimum-api' sa bukkit.yml to {{api-version}}, lower o 'none'.",
     "auth-server-problem": "Ang authentication servers ng Mojang/Microsoft ay kasalukuyang di-maabot!",
-    "auth-server-solution": "Maghintay ng ilang minuto, at subukan muli. Kung magpapatuloy ang isyu, suriin ang opisyal na mga channel ng Mojang/Microsoft para sa anumang kilalang mga problema sa authentication server.",
-    "change-java-version-solution": "Palitan ang iyong bersyon ng Java sa {{java-version}} o susunod."
+    "auth-server-solution": "Maghintay ng ilang minuto, at subukan muli. Kung magpapatuloy ang isyu, suriin ang opisyal na mga channel ng Mojang/Microsoft para sa anumang kilalang mga problema sa authentication server."
 }

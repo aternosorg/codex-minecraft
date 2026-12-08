@@ -89,6 +89,5 @@
     "auth-server-problem": "Mojang/Microsoft аутентификация серверлеріне қазір қосылу мүмкін емес!",
     "auth-server-solution": "Бірнеше минут күтіп, қайта көріңіз. Егер мәселе шешілмесе, аутентификация серверіндегі белгілі ақаулар туралы ақпаратты Mojang/Microsoft ресми арналарынан тексеріңіз.",
     "overworld-settings-missing-problem": "Негізгі әлем параметрлері жетіспейді",
-    "missing-datapack-mod-problem": "Мәліметтер жинағы (datapack) жетіспейді, себебі '{{mod-name}}' моды орнатылмаған болуы мүмкін.",
-    "change-java-version-solution": "Java версиясын {{java-version}} немесе оданда кейінгісіне ауыстырыңыз."
+    "missing-datapack-mod-problem": "Мәліметтер жинағы (datapack) жетіспейді, себебі '{{mod-name}}' моды орнатылмаған болуы мүмкін."
 }

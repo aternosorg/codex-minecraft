@@ -91,6 +91,5 @@
     "auth-server-problem": "Mojang/Microsoft-autentiseringsserverne er for tiden utilgjengelige!",
     "auth-server-solution": "Vent noen minutter og prøv igjen. Hvis problemet vedvarer, sjekk de offisielle Mojang/Microsoft kanalene for eventuelle problemer med en kjent autentiseringstjeneren.",
     "overworld-settings-missing-problem": "Innstillinger for oververden mangler",
-    "missing-datapack-mod-problem": "Datapack mangler, fordi moden '{{mod-name}}' kanskje ikke er installert.",
-    "change-java-version-solution": "Endre Java-versjonen til {{java-version}} eller nyere."
+    "missing-datapack-mod-problem": "Datapack mangler, fordi moden '{{mod-name}}' kanskje ikke er installert."
 }

@@ -92,6 +92,5 @@
     "auth-server-problem": "Els servidors d'autenticació de Mojang/Microsoft no són accessibles actualment!",
     "auth-server-solution": "Espereu uns minuts i torneu-ho a provar. Si el problema persisteix, comproveu els canals oficials de Mojang/Microsoft per detectar qualsevol problema conegut del servidor d'autenticació.",
     "overworld-settings-missing-problem": "Falta la configuració de l'Overworld.",
-    "missing-datapack-mod-problem": "Falta el paquet de dades, perquè és possible que el mod '{{mod-name}}' no estigui instal·lat.",
-    "change-java-version-solution": "Canvia la versió de Java a {{java-version}} o més recent."
+    "missing-datapack-mod-problem": "Falta el paquet de dades, perquè és possible que el mod '{{mod-name}}' no estigui instal·lat."
 }

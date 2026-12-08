@@ -14,10 +14,11 @@
     "custom-skin-loader-version": "Wersja CustomSkinLoader",
     "authme-shutdown-problem": "Wtyczka \"AuthMe\" nie może się załadować i wyłącza serwer.",
     "pex-config-problem": "Konfiguracja wtyczki \"PermissionsEx\" jest nieprawidłowa.",
+    "ambiguous-plugin-name-problem": "Istnieje kilka plików dla wtyczki '{{plugin-name}}': '{{first-plugin-path}}' oraz '{{second-plugin-path}}'.",
     "plugin-dependency-problem": "Pluginowi \"{{plugin-name}}\" brakuje wymaganego pluginu \"{{dependency-plugin-name}}\".",
     "plugin-dependencies-problem": "Wtyczce '{{plugin-name}}' brakuje wymaganych wtyczek {{dependency-plugin-names}}.",
     "plugin-disabling-problem": "Plugin '{{plugin-name}}' nie mógł zostać wyłączony.",
-    "plugin-enabling-problem": "Nie udało się włączyć wtyczki \"{{plugin-name}}\".",
+    "plugin-enabling-problem": "Nie udało się włączyć wtyczki '{{plugin-name}}'.",
     "plugin-runtime-problem": "Wtyczka \"{{plugin-name}}\" ma problem podczas działania.",
     "forge-confirm-problem": "Forge wymaga Twojego potwierdzenia, aby zastosować zmiany i uruchomić serwer.",
     "mod-dependency-problem": "Modyfikacja \"{{mod-name}}\" nie posiada wymaganego moda {{dependency-mod-name}}.",
@@ -91,6 +92,5 @@
     "auth-server-problem": "Systemy uwierzytelniania Mojang/Microsoft są aktualnie niedostępne!",
     "auth-server-solution": "Poczekaj kilka minut i spróbuj ponownie. Jeśli problem będzie się powtarzał, sprawdź oficjalne kanały Mojang/Microsoft pod kątem znanych problemów z serwerem uwierzytelniania.",
     "overworld-settings-missing-problem": "Brakujące ustawienia overworldu",
-    "missing-datapack-mod-problem": "Brakuje datapacku, ponieważ mod '{{mod-name}}' może nie być zainstalowany.",
-    "change-java-version-solution": "Zmień swoją wersję Javy na {{java-version}} lub nowszą."
+    "missing-datapack-mod-problem": "Brakuje datapacku, ponieważ mod '{{mod-name}}' może nie być zainstalowany."
 }

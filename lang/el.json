@@ -91,6 +91,5 @@
     "auth-server-problem": "Οι διακομιστές ελέγχου ταυτότητας της Mojang/Microsoft είναι προσωρινά απρόσιτοι!",
     "auth-server-solution": "Περιμένετε λίγα λεπτά και προσπαθήστε ξανά. Εάν το πρόβλημα παραμένει, ελέγξτε τα επίσημα κανάλια Mojang/Microsoft για οποιαδήποτε γνωστά προβλήματα υπηρεσιών ταυτοποίησης.",
     "overworld-settings-missing-problem": "Οι ρυθμίσεις υπερκόσμιου λείπουν",
-    "missing-datapack-mod-problem": "Λείπει το Datapack, επειδή το mod '{{mod-name}}' μπορεί να μην έχει εγκατασταθεί",
-    "change-java-version-solution": "Αλλάξτε την έκδοση Java σε {{java-version}} ή νεότερη."
+    "missing-datapack-mod-problem": "Λείπει το Datapack, επειδή το mod '{{mod-name}}' μπορεί να μην έχει εγκατασταθεί"
 }

@@ -91,6 +91,5 @@
     "change-minimum-api-version-solution": "Newid 'minimum-api' yn bukkit.yml i {{api-version}}, yn is neu hyd yn oed 'dim'.",
     "auth-server-problem": "Mae gweinyddwyr dilysu Mojang/Microsoft yn anghyraeddadwy ar hyn o bryd!",
     "auth-server-solution": "Arhoswch ychydig funudau a rhowch gynnig arall arni. Os bydd y mater yn parhau, gwiriwch sianeli swyddogol Mojang/Microsoft am unrhyw broblemau gweinydd dilysu hysbys.",
-    "overworld-settings-missing-problem": "Gosodiadau Overworld ar goll",
-    "change-java-version-solution": "Newidiwch eich fersiwn Java i {{java-version}} neu ddiweddarach."
+    "overworld-settings-missing-problem": "Gosodiadau Overworld ar goll"
 }

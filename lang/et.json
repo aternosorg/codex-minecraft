@@ -84,6 +84,5 @@
     "type-content": "Sisu Logi",
     "type-crash-report": "Crashide Raport",
     "type-unknown": "Mitte tundutud logi",
-    "forge-language-provider-version-problem": "Mod \"{{mod-file}}\" vajab versiooni {{required-version}}, aga installitud on {{found-version}} versioon.",
-    "change-java-version-solution": "Sea oma Jaava versioon versioonile: {{java-version}}, või hilisemale."
+    "forge-language-provider-version-problem": "Mod \"{{mod-file}}\" vajab versiooni {{required-version}}, aga installitud on {{found-version}} versioon."
 }

@@ -88,6 +88,5 @@
     "auth-server-problem": "Serverët e vërtetimit të Mojang/Microsoft janë aktualisht të paarritshëm!",
     "auth-server-solution": "Prisni disa minuta dhe provoni përsëri. Nëse problemi vazhdon, kontrolloni kanalet zyrtare të Mojang/Microsoft për çdo problem të njohur të serverit të vërtetimit.",
     "overworld-settings-missing-problem": "Mungojnë cilësimet e botës",
-    "missing-datapack-mod-problem": "Paketa e të dhënave mungon, sepse modaliteti '{{mod-name}}' mund të mos jetë i instaluar.",
-    "change-java-version-solution": "Ndrysho versionin Java në {{java-version}} osë më të ri."
+    "missing-datapack-mod-problem": "Paketa e të dhënave mungon, sepse modaliteti '{{mod-name}}' mund të mos jetë i instaluar."
 }

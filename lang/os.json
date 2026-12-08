@@ -83,6 +83,5 @@
     "type-content": "Æрмæджы зурнал",
     "type-crash-report": "Ныппырхы тыххæй хъусынгæнинаг",
     "type-unknown": "Æбæрæг зурнал",
-    "forge-language-provider-version-problem": "Мод '{{mod-file}}' хъæуы '{{required-version}}', фæлæ '{{found-version}}' у æвæрд.",
-    "change-java-version-solution": "Дæ Java-йы верси раив {{java-version}} кæнæ фæстæдæр."
+    "forge-language-provider-version-problem": "Мод '{{mod-file}}' хъæуы '{{required-version}}', фæлæ '{{found-version}}' у æвæрд."
 }

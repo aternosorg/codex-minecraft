@@ -92,6 +92,5 @@
     "auth-server-problem": "Autentizační servery Mojangu/Microsoftu jsou momentálně nedostupné!",
     "auth-server-solution": "Počkej několik minut a zkus to znovu. Pokud problém přetrvává, podívej se na oficiální kanály Mojangu/Microsoftu, zda neinformují o nějakých známých problémech s autentizačními servery.",
     "overworld-settings-missing-problem": "Chybí nastavení overworldu",
-    "missing-datapack-mod-problem": "Datapack chybí, protože mód ‚{{mod-name}}‘ možná není nainstalovaný.",
-    "change-java-version-solution": "Změň svou verzi Javy na {{java-version}} nebo novější."
+    "missing-datapack-mod-problem": "Datapack chybí, protože mód ‚{{mod-name}}‘ možná není nainstalovaný."
 }

@@ -77,6 +77,5 @@
     "type-proxy": "Dnevnik zastopnika",
     "type-content": "Dnevnik vsebine",
     "type-crash-report": "Poročilo o zrušitvi",
-    "type-unknown": "Neznani dnevnik",
-    "change-java-version-solution": "Spremenite svojo Java verzijo na {{java-version}} ali novejšo."
+    "type-unknown": "Neznani dnevnik"
 }

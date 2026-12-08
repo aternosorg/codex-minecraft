@@ -91,6 +91,5 @@
     "auth-server-problem": "現在、Mojang/Microsoftの認証サーバーに接続できません。",
     "auth-server-solution": "数分待ってからもう一度やり直してください。問題が解決しない場合は、公式のMojang/Microsoftチャンネルで既知の認証サーバーの問題を確認してください。",
     "overworld-settings-missing-problem": "オーバーワールドの設定がありません",
-    "missing-datapack-mod-problem": "mod '{{mod-name}}' がインストールされない可能性があるため、データパックが不足しています。",
-    "change-java-version-solution": "Java のバージョンを {{java-version}} 以降に変更してください。"
+    "missing-datapack-mod-problem": "mod '{{mod-name}}' がインストールされない可能性があるため、データパックが不足しています。"
 }

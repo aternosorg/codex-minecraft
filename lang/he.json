@@ -92,6 +92,5 @@
     "auth-server-problem": "שרתי האימות של Mojang/Microsoft כרגע לא זמינים!",
     "auth-server-solution": "חכה כמה דקות ונסה שוב, אם השגיאה חוזרת, בדוק אם יש דיווחים רשמיים על בעיות ידועות על שרת האימות.",
     "overworld-settings-missing-problem": "הגדרות עולם עליון חסרים",
-    "missing-datapack-mod-problem": "חבילת נתונים חסרה, בגלל שהמוד '{{mod-name}}' כנראה לא מותקן.",
-    "change-java-version-solution": "שנה את גרסת הJava שלך ל{{java-version}} או גבוה יותר."
+    "missing-datapack-mod-problem": "חבילת נתונים חסרה, בגלל שהמוד '{{mod-name}}' כנראה לא מותקן."
 }

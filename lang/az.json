@@ -92,6 +92,5 @@
     "auth-server-problem": "Mojang/Microsoft kimlik doğrulama serverləri hazırda əlçatmazdır!",
     "auth-server-solution": "Bir neçə dəqiqə gözləyib yenidən sınayın. Əgər problem davam etsə, məlum kimlik doğrulama server problemləri üçün rəsmi Mojang/Microsoft kanallarını yoxlayın.",
     "overworld-settings-missing-problem": "Üst dünya ayarları əskikdir",
-    "missing-datapack-mod-problem": "Veri paketi əskikdir, çünki '{{mod-name}}' modu quraşdırılmamış ola bilər.",
-    "change-java-version-solution": "Java versiyasını {{java-version}} və ya daha sonrasına dəyişdirin."
+    "missing-datapack-mod-problem": "Veri paketi əskikdir, çünki '{{mod-name}}' modu quraşdırılmamış ola bilər."
 }

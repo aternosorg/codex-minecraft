@@ -92,6 +92,5 @@
     "auth-server-problem": "Mojang/Microsoft serveri za autentifikaciju su trenutno nedostupni!",
     "auth-server-solution": "Sačekajte nekoliko minuta i pokušajte ponovo. Ako se problem nastavi, proverite zvanične Mojang/Microsoft kanale kako biste proverili postoje li poznati problemi sa serverom za autentifikaciju.",
     "overworld-settings-missing-problem": "Nedostaju podešavanja sveta",
-    "missing-datapack-mod-problem": "Paket podataka nedostaje, jer mod '{{mod-name}}' možda nije instaliran.",
-    "change-java-version-solution": "Promenite Java verziju na {{java-version}} ili noviju."
+    "missing-datapack-mod-problem": "Paket podataka nedostaje, jer mod '{{mod-name}}' možda nije instaliran."
 }

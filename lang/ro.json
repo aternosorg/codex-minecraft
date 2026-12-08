@@ -92,6 +92,5 @@
     "auth-server-problem": "Serverele Mojang/Microsoft de autentificare nu pot fi accesate momentan!",
     "auth-server-solution": "Așteaptă câteva minute și încearcă din nou. Dacă problema persistă, vezi canalele oficiale Mojang/Microsoft pentru oricare probleme ale serverului de autentificare.",
     "overworld-settings-missing-problem": "Setările din overworld lipsesc",
-    "missing-datapack-mod-problem": "Lipsește pachetul de date, deoarece este posibil ca modul '{{mod-name}}' să nu fie instalat.",
-    "change-java-version-solution": "Schimba-ți versiunea Java în {{java-version}} sau în următoarea"
+    "missing-datapack-mod-problem": "Lipsește pachetul de date, deoarece este posibil ca modul '{{mod-name}}' să nu fie instalat."
 }

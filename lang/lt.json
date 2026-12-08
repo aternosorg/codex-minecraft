@@ -92,6 +92,5 @@
     "auth-server-problem": "Mojang/Minecraft autentikacijos serveriai yra nepasiekiami!",
     "auth-server-solution": "Palaukite keletą minučiu ir pabandykite dar kartą. Jeigu problema tesis, patikrinkite officialius Mojang/Microsoft kanalus apie žinomas autentikacijos serverio problemas.",
     "overworld-settings-missing-problem": "Trūksta pasaulio nustatymų",
-    "missing-datapack-mod-problem": "Datapack nerasta , gal del to kad{{mod-name}} mod'as nėra parsiūstas",
-    "change-java-version-solution": "Pakeiskite savo Java versiją į {{java-version}} arba naujesnę."
+    "missing-datapack-mod-problem": "Datapack nerasta , gal del to kad{{mod-name}} mod'as nėra parsiūstas"
 }

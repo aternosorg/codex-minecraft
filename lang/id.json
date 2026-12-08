@@ -92,6 +92,5 @@
     "auth-server-problem": "Server otentikasi Mojang/Microsoft saat ini tidak dapat diakses!",
     "auth-server-solution": "Tunggu beberapa menit dan coba lagi. Jika masalah berlanjut, periksa saluran resmi Mojang/Microsoft untuk informasi mengenai masalah server otentikasi yang diketahui.",
     "overworld-settings-missing-problem": "Pengaturan Overworld hilang",
-    "missing-datapack-mod-problem": "Datapack tidak tersedia, karena mod ‘{{mod-name}}’ mungkin belum diinstal.",
-    "change-java-version-solution": "Ubah versi Java Anda ke {{java-version}} atau yang lebih baru."
+    "missing-datapack-mod-problem": "Datapack tidak tersedia, karena mod ‘{{mod-name}}’ mungkin belum diinstal."
 }

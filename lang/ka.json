@@ -79,6 +79,5 @@
     "type-proxy": "პროქსის ჟურნალი",
     "type-content": "შინაარსის ჟურნალი",
     "type-crash-report": "ავარიული დახურვის შეტყობინება",
-    "type-unknown": "უცნობი ჟურნალი",
-    "change-java-version-solution": "შეცვალეთ თქვენი Java ვერსია {{java-version}} ან შემდეგზე"
+    "type-unknown": "უცნობი ჟურნალი"
 }
