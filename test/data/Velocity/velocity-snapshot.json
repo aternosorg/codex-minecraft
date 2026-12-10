@@ -2,8 +2,8 @@
     "id": "velocity\/proxy",
     "name": "Velocity",
     "type": "Proxy Log",
-    "version": null,
-    "title": "Velocity Proxy Log",
+    "version": "3.2.0-SNAPSHOT (git-19abb909-b265)",
+    "title": "Velocity 3.2.0-SNAPSHOT (git-19abb909-b265) Proxy Log",
     "entries": [
         {
             "level": 6,
@@ -96,6 +96,24 @@
     ],
     "analysis": {
         "problems": [],
-        "information": []
+        "information": [
+            {
+                "message": "Velocity version: 3.2.0-SNAPSHOT (git-19abb909-b265)",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.2.0-SNAPSHOT (git-19abb909-b265)..."
+                        }
+                    ]
+                },
+                "label": "Velocity version",
+                "value": "3.2.0-SNAPSHOT (git-19abb909-b265)"
+            }
+        ]
     }
 }
