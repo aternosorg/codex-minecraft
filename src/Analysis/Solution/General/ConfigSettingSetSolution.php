@@ -1,20 +1,22 @@
 <?php
 
-namespace Aternos\Codex\Minecraft\Analysis\Solution\Proxy;
+namespace Aternos\Codex\Minecraft\Analysis\Solution\General;
 
+use Aternos\Codex\Minecraft\Analysis\Solution\MinecraftSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
 
 /**
- * Set a setting in the configuration file of the proxy to a specific value.
+ * Set a setting in a configuration file to a specific value.
+ * Works for any software, because the file and the setting are part of the message.
  */
-class ProxyConfigSettingSetSolution extends ProxySolution
+class ConfigSettingSetSolution extends MinecraftSolution
 {
     protected string $filePath;
     protected string $setting;
     protected string $value;
 
     /**
-     * @param string $filePath The config file of the proxy, like `velocity.toml`
+     * @param string $filePath The config file, relative to the server root, like `velocity.toml`
      * @param string $setting The name of the setting, like `bind`
      * @param string $value The value to set, like `0.0.0.0:25577`
      */
@@ -30,7 +32,7 @@ class ProxyConfigSettingSetSolution extends ProxySolution
      */
     public function getMessage(): string
     {
-        return Translator::getInstance()->getTranslation("proxy-config-setting-set-solution", [
+        return Translator::getInstance()->getTranslation("config-setting-set-solution", [
             "file-path" => $this->getFilePath(),
             "setting" => $this->getSetting(),
             "value" => $this->getValue()

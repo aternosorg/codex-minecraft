@@ -161,6 +161,7 @@
   "paper-world-defaults-restore-solution": "Restore the file '{{path}}' from a backup or restart the server to create it again with default values.",
   "paper-velocity-secret-missing-problem": "Velocity forwarding is enabled in '{{file-path}}', but no secret is set. Players cannot join through the Velocity proxy.",
   "enum-compatibility-mode-problem": "The enum compatibility mode is enabled, which makes all plugins slower.",
+  "config-setting-set-solution": "Set '{{setting}}' in '{{file-path}}' to '{{value}}'.",
   "bukkit-yml-disable-setting-solution": "Update your plugins and set '{{setting}}' in 'bukkit.yml' to 'false'.",
   "paper-velocity-secret-set-solution": "Set '{{setting}}' in '{{file-path}}' to the forwarding secret of your Velocity proxy, which is in the file 'forwarding.secret' of the proxy.",
   "default-world-plugin-missing-problem": "The setting '{{setting}}' of the world '{{world-name}}' in 'bukkit.yml' uses the plugin '{{plugin-name}}', but the plugin is not installed.",
@@ -191,6 +192,5 @@
   "proxy-port-in-use-problem": "The proxy cannot use the port {{port}}, because another program already uses it.",
   "proxy-address-unavailable-problem": "The proxy cannot use the address '{{address}}', because it does not belong to this machine.",
   "proxy-port-change-solution": "Change the port {{port}} in '{{file-path}}' to a free port.",
-  "proxy-port-free-solution": "Stop the other program that uses the port {{port}}, for example another instance of the proxy.",
-  "proxy-config-setting-set-solution": "Set '{{setting}}' in '{{file-path}}' to '{{value}}'."
+  "proxy-port-free-solution": "Stop the other program that uses the port {{port}}, for example another instance of the proxy."
 }

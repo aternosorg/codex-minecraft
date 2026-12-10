@@ -3,7 +3,7 @@
 namespace Aternos\Codex\Minecraft\Analysis\Problem\Velocity;
 
 use Aternos\Codex\Analysis\InsightInterface;
-use Aternos\Codex\Minecraft\Analysis\Solution\Proxy\ProxyConfigSettingSetSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\General\ConfigSettingSetSolution;
 use Aternos\Codex\Minecraft\Analysis\Solution\Proxy\ProxyPortChangeSolution;
 use Aternos\Codex\Minecraft\Analysis\Solution\Proxy\ProxyPortFreeSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
@@ -70,7 +70,7 @@ class VelocityPortBindProblem extends VelocityProblem
         $this->cause = $patternKey;
 
         if ($patternKey === static::PATTERN_ADDRESS_UNAVAILABLE) {
-            $this->addSolution(new ProxyConfigSettingSetSolution("velocity.toml", "bind", "0.0.0.0:" . $this->getPort()));
+            $this->addSolution(new ConfigSettingSetSolution("velocity.toml", "bind", "0.0.0.0:" . $this->getPort()));
             return;
         }
         $this->addSolution(new ProxyPortChangeSolution("velocity.toml", $this->getPort()));
