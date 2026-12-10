@@ -1,0 +1,242 @@
+{
+    "id": "velocity\/proxy",
+    "name": "Velocity",
+    "type": "Proxy Log",
+    "version": "3.2.0-SNAPSHOT (git-19abb909-b265)",
+    "title": "Velocity 3.2.0-SNAPSHOT (git-19abb909-b265) Proxy Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.2.0-SNAPSHOT (git-19abb909-b265)..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 0 plugins"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [Netty epoll Boss #0\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[11:17:13] [Netty epoll Boss #0\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on \/0.0.0.0:25577"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.Velocity]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.Velocity]: Done (0.7s)!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Steve (\/203.0.113.7:51234) has connected"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[12:00:05] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Steve -> lobby has connected"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51234): disconnected while connecting to lobby: Your server did not send a forwarding request to the proxy. Make sure the server is configured for Velocity forwarding."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[12:00:05] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Steve -> lobby has disconnected"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51234) has disconnected: Unable to connect to lobby: Your server did not send a forwarding request to the proxy. Make sure the server is configured for Velocity forwarding."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Alex (\/203.0.113.8:51302) has connected"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[12:00:31] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Alex -> lobby has connected"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[12:00:31] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Alex (\/203.0.113.8:51302): disconnected while connecting to lobby: Your server did not send a forwarding request to the proxy. Make sure the server is configured for Velocity forwarding."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[12:00:31] [Netty epoll Worker #3\/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Alex -> lobby has disconnected"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Alex (\/203.0.113.8:51302) has disconnected: Unable to connect to lobby: Your server did not send a forwarding request to the proxy. Make sure the server is configured for Velocity forwarding."
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The server 'lobby' is not set up for Velocity forwarding, so players cannot join it through the proxy.",
+                "counter": 2,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+                    "lines": [
+                        {
+                            "number": 10,
+                            "content": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51234): disconnected while connecting to lobby: Your server did not send a forwarding request to the proxy. Make sure the server is configured for Velocity forwarding."
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "On the server 'lobby', set 'proxies.velocity.enabled' in 'config\/paper-global.yml' to 'true'."
+                    },
+                    {
+                        "message": "On the server 'lobby', set 'proxies.velocity.secret' in 'config\/paper-global.yml' to the content of the file 'forwarding.secret' of the proxy."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Velocity version: 3.2.0-SNAPSHOT (git-19abb909-b265)",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.2.0-SNAPSHOT (git-19abb909-b265)..."
+                        }
+                    ]
+                },
+                "label": "Velocity version",
+                "value": "3.2.0-SNAPSHOT (git-19abb909-b265)"
+            }
+        ]
+    }
+}
