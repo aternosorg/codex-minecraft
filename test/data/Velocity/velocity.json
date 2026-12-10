@@ -2,8 +2,8 @@
     "id": "velocity\/proxy",
     "name": "Velocity",
     "type": "Proxy Log",
-    "version": null,
-    "title": "Velocity Proxy Log",
+    "version": "3.0.0",
+    "title": "Velocity 3.0.0 Proxy Log",
     "entries": [
         {
             "level": 6,
@@ -144,6 +144,24 @@
     ],
     "analysis": {
         "problems": [],
-        "information": []
+        "information": [
+            {
+                "message": "Velocity version: 3.0.0",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[14:54:40] [main\/INFO]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[14:54:40] [main\/INFO]: Booting up Velocity 3.0.0..."
+                        }
+                    ]
+                },
+                "label": "Velocity version",
+                "value": "3.0.0"
+            }
+        ]
     }
 }

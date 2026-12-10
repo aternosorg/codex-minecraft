@@ -4,6 +4,7 @@ namespace Aternos\Codex\Minecraft\Log\BungeeCord;
 
 use Aternos\Codex\Detective\SinglePatternDetector;
 use Aternos\Codex\Minecraft\Analyser\BungeeCordAnalyser;
+use Aternos\Codex\Minecraft\Analysis\Information\BungeeCord\BungeeCordVersionInformation;
 use Aternos\Codex\Minecraft\Log\MinecraftLog;
 use Aternos\Codex\Minecraft\Log\Type\ProxyLogTypeInterface;
 
@@ -11,6 +12,7 @@ abstract class BungeeCordLog extends MinecraftLog implements ProxyLogTypeInterfa
 {
     protected static string $pattern = '/^((?:[0-9]{2}:?){3} \[(\w+)\]).*$/';
     protected static string $prefixPattern = '(?:[0-9]{2}:?){3} \[\w+\] ';
+    protected static ?string $versionInformationClass = BungeeCordVersionInformation::class;
 
     /**
      * @return BungeeCordAnalyser

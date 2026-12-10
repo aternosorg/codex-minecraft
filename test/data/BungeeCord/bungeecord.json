@@ -2,8 +2,8 @@
     "id": "bungeecord\/proxy",
     "name": "BungeeCord",
     "type": "Proxy Log",
-    "version": null,
-    "title": "BungeeCord Proxy Log",
+    "version": "1.17-R0.1-SNAPSHOT:bda1605:1598",
+    "title": "BungeeCord 1.17-R0.1-SNAPSHOT:bda1605:1598 Proxy Log",
     "entries": [
         {
             "level": 6,
@@ -426,6 +426,24 @@
     ],
     "analysis": {
         "problems": [],
-        "information": []
+        "information": [
+            {
+                "message": "BungeeCord version: 1.17-R0.1-SNAPSHOT:bda1605:1598",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "14:24:22 [INFO]",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "14:24:22 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.17-R0.1-SNAPSHOT:bda1605:1598"
+                        }
+                    ]
+                },
+                "label": "BungeeCord version",
+                "value": "1.17-R0.1-SNAPSHOT:bda1605:1598"
+            }
+        ]
     }
 }

@@ -2,8 +2,8 @@
     "id": "waterfall\/proxy",
     "name": "Waterfall",
     "type": "Proxy Log",
-    "version": null,
-    "title": "Waterfall Proxy Log",
+    "version": "1.17-R0.1-SNAPSHOT:93773f9:448",
+    "title": "Waterfall 1.17-R0.1-SNAPSHOT:93773f9:448 Proxy Log",
     "entries": [
         {
             "level": 6,
@@ -430,6 +430,24 @@
     ],
     "analysis": {
         "problems": [],
-        "information": []
+        "information": [
+            {
+                "message": "Waterfall version: 1.17-R0.1-SNAPSHOT:93773f9:448",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[14:51:07] [main\/INFO]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[14:51:07] [main\/INFO]: Enabled Waterfall version git:Waterfall-Bootstrap:1.17-R0.1-SNAPSHOT:93773f9:448"
+                        }
+                    ]
+                },
+                "label": "Waterfall version",
+                "value": "1.17-R0.1-SNAPSHOT:93773f9:448"
+            }
+        ]
     }
 }
