@@ -1,0 +1,140 @@
+{
+    "id": "velocity\/proxy",
+    "name": "Velocity",
+    "type": "Proxy Log",
+    "version": "3.2.0-SNAPSHOT (git-19abb909-b265)",
+    "title": "Velocity 3.2.0-SNAPSHOT (git-19abb909-b265) Proxy Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.2.0-SNAPSHOT (git-19abb909-b265)..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[11:17:13] [main\/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[11:17:13] [main\/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: Player info forwarding is disabled! All players will appear to be connecting from the proxy and will have offline-mode UUIDs."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 0 plugins"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[11:17:13] [main\/ERROR] [com.velocitypowered.proxy.network.ConnectionManager]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[11:17:13] [main\/ERROR] [com.velocitypowered.proxy.network.ConnectionManager]: Can't bind to localhost\/127.0.0.1:25577"
+                },
+                {
+                    "number": 8,
+                    "content": "io.netty.channel.unix.Errors$NativeIoException: bind(..) failed: Address already in use"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The proxy cannot use the port 25577, because another program already uses it.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[11:17:13] [main\/ERROR] [com.velocitypowered.proxy.network.ConnectionManager]:",
+                    "lines": [
+                        {
+                            "number": 7,
+                            "content": "[11:17:13] [main\/ERROR] [com.velocitypowered.proxy.network.ConnectionManager]: Can't bind to localhost\/127.0.0.1:25577"
+                        },
+                        {
+                            "number": 8,
+                            "content": "io.netty.channel.unix.Errors$NativeIoException: bind(..) failed: Address already in use"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Change the port 25577 in 'velocity.toml' to a free port."
+                    },
+                    {
+                        "message": "Stop the other program that uses the port 25577, for example another instance of the proxy."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Velocity version: 3.2.0-SNAPSHOT (git-19abb909-b265)",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.2.0-SNAPSHOT (git-19abb909-b265)..."
+                        }
+                    ]
+                },
+                "label": "Velocity version",
+                "value": "3.2.0-SNAPSHOT (git-19abb909-b265)"
+            }
+        ]
+    }
+}

@@ -5,6 +5,7 @@ namespace Aternos\Codex\Minecraft\Analyser;
 use Aternos\Codex\Minecraft\Analysis\Information\Velocity\VelocityVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityAuthServerProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityPortBindProblem;
 
 class VelocityAnalyser extends MinecraftAnalyser
 {
@@ -12,6 +13,7 @@ class VelocityAnalyser extends MinecraftAnalyser
     {
         $this->addPossibleInsightClass(VanillaOutOfMemoryErrorProblem::class);
         $this->addPossibleInsightClass(VelocityAuthServerProblem::class);
+        $this->addPossibleInsightClass(VelocityPortBindProblem::class);
         $this->addPossibleInsightClass(VelocityVersionInformation::class);
     }
 }
