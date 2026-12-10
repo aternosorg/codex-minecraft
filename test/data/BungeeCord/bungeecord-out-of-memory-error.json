@@ -1,0 +1,177 @@
+{
+    "id": "bungeecord\/proxy",
+    "name": "BungeeCord",
+    "type": "Proxy Log",
+    "version": "1.17-R0.1-SNAPSHOT:bda1605:1598",
+    "title": "BungeeCord 1.17-R0.1-SNAPSHOT:bda1605:1598 Proxy Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "14:24:22 [INFO]",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "14:24:22 [INFO] Using mbed TLS based native cipher."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "14:24:22 [INFO]",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "14:24:22 [INFO] Using zlib based native compressor."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "14:24:22 [INFO]",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "14:24:22 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.17-R0.1-SNAPSHOT:bda1605:1598"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "14:24:22 [INFO]",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "14:24:22 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "14:24:22 [INFO]",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "14:24:22 [INFO] Epoll is working, utilising it!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "14:24:22 [INFO]",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "14:24:22 [INFO] Listening on \/0.0.0.0:25577"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "14:31:02 [WARNING]",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "14:31:02 [WARNING] [\/203.0.113.7:51234] <-> InitialHandler - encountered exception"
+                },
+                {
+                    "number": 8,
+                    "content": "java.lang.OutOfMemoryError: Java heap space"
+                },
+                {
+                    "number": 9,
+                    "content": "\tat java.util.Arrays.copyOf(Arrays.java:3537)"
+                },
+                {
+                    "number": 10,
+                    "content": "\tat io.netty.buffer.UnpooledHeapByteBuf.capacity(UnpooledHeapByteBuf.java:139)"
+                },
+                {
+                    "number": 11,
+                    "content": "\tat io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)"
+                },
+                {
+                    "number": 12,
+                    "content": "\tat java.lang.Thread.run(Thread.java:833)"
+                },
+                {
+                    "number": 13,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The server ran out of memory ('Java heap space').",
+                "counter": 1,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "14:31:02 [WARNING]",
+                    "lines": [
+                        {
+                            "number": 7,
+                            "content": "14:31:02 [WARNING] [\/203.0.113.7:51234] <-> InitialHandler - encountered exception"
+                        },
+                        {
+                            "number": 8,
+                            "content": "java.lang.OutOfMemoryError: Java heap space"
+                        },
+                        {
+                            "number": 9,
+                            "content": "\tat java.util.Arrays.copyOf(Arrays.java:3537)"
+                        },
+                        {
+                            "number": 10,
+                            "content": "\tat io.netty.buffer.UnpooledHeapByteBuf.capacity(UnpooledHeapByteBuf.java:139)"
+                        },
+                        {
+                            "number": 11,
+                            "content": "\tat io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\tat java.lang.Thread.run(Thread.java:833)"
+                        },
+                        {
+                            "number": 13,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Give the server more memory."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "BungeeCord version: 1.17-R0.1-SNAPSHOT:bda1605:1598",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "14:24:22 [INFO]",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "14:24:22 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.17-R0.1-SNAPSHOT:bda1605:1598"
+                        }
+                    ]
+                },
+                "label": "BungeeCord version",
+                "value": "1.17-R0.1-SNAPSHOT:bda1605:1598"
+            }
+        ]
+    }
+}

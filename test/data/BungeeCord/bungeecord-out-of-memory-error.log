@@ -1,0 +1,12 @@
+14:24:22 [INFO] Using mbed TLS based native cipher.
+14:24:22 [INFO] Using zlib based native compressor.
+14:24:22 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.17-R0.1-SNAPSHOT:bda1605:1598
+14:24:22 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:24:22 [INFO] Epoll is working, utilising it!
+14:24:22 [INFO] Listening on /0.0.0.0:25577
+14:31:02 [WARNING] [/203.0.113.7:51234] <-> InitialHandler - encountered exception
+java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3537)
+	at io.netty.buffer.UnpooledHeapByteBuf.capacity(UnpooledHeapByteBuf.java:139)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at java.lang.Thread.run(Thread.java:833)

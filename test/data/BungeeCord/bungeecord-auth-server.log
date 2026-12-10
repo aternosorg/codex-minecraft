@@ -1,0 +1,14 @@
+14:24:22 [INFO] Using mbed TLS based native cipher.
+14:24:22 [INFO] Using zlib based native compressor.
+14:24:22 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.17-R0.1-SNAPSHOT:bda1605:1598
+14:24:22 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:24:22 [INFO] Epoll is working, utilising it!
+14:24:22 [INFO] Listening on /0.0.0.0:25577
+14:25:10 [INFO] [Steve|/203.0.113.7:51234] <-> InitialHandler has connected
+14:25:20 [SEVERE] Error authenticating Steve with minecraft.net
+io.netty.channel.ConnectTimeoutException: connection timed out after 5000 ms: sessionserver.mojang.com/203.0.113.50:443
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe$2.run(AbstractEpollChannel.java:615)
+	at io.netty.util.concurrent.PromiseTask.runTask(PromiseTask.java:98)
+	at io.netty.util.concurrent.ScheduledFutureTask.run(ScheduledFutureTask.java:153)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+	at java.lang.Thread.run(Thread.java:833)
