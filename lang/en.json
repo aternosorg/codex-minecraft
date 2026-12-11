@@ -199,6 +199,8 @@
   "proxy-port-in-use-problem": "The proxy cannot use the port {{port}}, because another program already uses it.",
   "proxy-address-unavailable-problem": "The proxy cannot use the address '{{address}}', because it does not belong to this machine.",
   "proxy-backend-online-mode-problem": "The server '{{server-name}}' is in online mode, so players cannot join it through the proxy.",
+  "proxy-backend-unreachable-problem": "The proxy cannot reach the server '{{server-name}}', so players cannot join it.",
   "proxy-port-change-solution": "Change the port {{port}} in '{{file-path}}' to a free port.",
-  "proxy-port-free-solution": "Stop the other program that uses the port {{port}}, for example another instance of the proxy."
+  "proxy-port-free-solution": "Stop the other program that uses the port {{port}}, for example another instance of the proxy.",
+  "proxy-server-check-solution": "Make sure that the server '{{server-name}}' is running and that its address in '{{file-path}}' is correct."
 }
