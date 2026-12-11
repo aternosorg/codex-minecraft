@@ -8,6 +8,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityAuthServerProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityBackendBungeeCordDisabledProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityBackendBungeeForwardingProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityBackendForwardingMissingProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityBackendOnlineModeProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityForwardingSecretMismatchProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityModernForwardingDisabledProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityPortBindProblem;
@@ -21,6 +22,7 @@ class VelocityAnalyser extends MinecraftAnalyser
         $this->addPossibleInsightClass(VelocityBackendBungeeCordDisabledProblem::class);
         $this->addPossibleInsightClass(VelocityBackendBungeeForwardingProblem::class);
         $this->addPossibleInsightClass(VelocityBackendForwardingMissingProblem::class);
+        $this->addPossibleInsightClass(VelocityBackendOnlineModeProblem::class);
         $this->addPossibleInsightClass(VelocityForwardingSecretMismatchProblem::class);
         $this->addPossibleInsightClass(VelocityModernForwardingDisabledProblem::class);
         $this->addPossibleInsightClass(VelocityPortBindProblem::class);
