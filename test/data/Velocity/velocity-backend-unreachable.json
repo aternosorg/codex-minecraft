@@ -1,0 +1,328 @@
+{
+    "id": "velocity\/proxy",
+    "name": "Velocity",
+    "type": "Proxy Log",
+    "version": "3.4.0-SNAPSHOT (git-a1b2c3d4-b512)",
+    "title": "Velocity 3.4.0-SNAPSHOT (git-a1b2c3d4-b512) Proxy Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.4.0-SNAPSHOT (git-a1b2c3d4-b512)..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins..."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 0 plugins"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [Netty epoll Boss #0\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[11:17:13] [Netty epoll Boss #0\/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on \/0.0.0.0:25577"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.Velocity]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[11:17:13] [main\/INFO] [com.velocitypowered.proxy.Velocity]: Done (0.7s)!"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Steve (\/203.0.113.7:51234) has connected"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51234): unable to connect to server lobby"
+                },
+                {
+                    "number": 10,
+                    "content": "io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: \/127.0.0.1:25566"
+                },
+                {
+                    "number": 11,
+                    "content": "Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused"
+                },
+                {
+                    "number": 12,
+                    "content": "\tat io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[velocity.jar:3.4.0-SNAPSHOT (git-a1b2c3d4-b512)]"
+                },
+                {
+                    "number": 13,
+                    "content": "\tat io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[velocity.jar:3.4.0-SNAPSHOT (git-a1b2c3d4-b512)]"
+                },
+                {
+                    "number": 14,
+                    "content": "\tat java.base\/java.lang.Thread.run(Thread.java:1583) [?:?]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[12:00:05] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51234) has disconnected: Unable to connect you to lobby. Please try again later."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Alex (\/203.0.113.8:51302) has connected"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[12:00:31] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Alex (\/203.0.113.8:51302): unable to connect to server lobby"
+                },
+                {
+                    "number": 18,
+                    "content": "io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: \/127.0.0.1:25566"
+                },
+                {
+                    "number": 19,
+                    "content": "Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused"
+                },
+                {
+                    "number": 20,
+                    "content": "\tat io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[velocity.jar:3.4.0-SNAPSHOT (git-a1b2c3d4-b512)]"
+                },
+                {
+                    "number": 21,
+                    "content": "\tat java.base\/java.lang.Thread.run(Thread.java:1583) [?:?]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[12:00:31] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Alex (\/203.0.113.8:51302) has disconnected: Unable to connect you to lobby. Please try again later."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:01:10] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[12:01:10] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Steve (\/203.0.113.7:51240) has connected"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[12:01:10] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[12:01:10] [Netty epoll Worker #2\/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51240) has connected to lobby"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[12:01:42] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[12:01:42] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51240): unable to connect to server survival"
+                },
+                {
+                    "number": 26,
+                    "content": "io.netty.channel.ConnectTimeoutException: connection timed out after 5000 ms: \/10.0.0.5:25567"
+                },
+                {
+                    "number": 27,
+                    "content": "\tat io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe$2.run(AbstractEpollChannel.java:615) ~[velocity.jar:3.4.0-SNAPSHOT (git-a1b2c3d4-b512)]"
+                },
+                {
+                    "number": 28,
+                    "content": "\tat java.base\/java.lang.Thread.run(Thread.java:1583) [?:?]"
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The proxy cannot reach the server 'lobby', so players cannot join it.",
+                "counter": 2,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+                    "lines": [
+                        {
+                            "number": 9,
+                            "content": "[12:00:05] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51234): unable to connect to server lobby"
+                        },
+                        {
+                            "number": 10,
+                            "content": "io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: \/127.0.0.1:25566"
+                        },
+                        {
+                            "number": 11,
+                            "content": "Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused"
+                        },
+                        {
+                            "number": 12,
+                            "content": "\tat io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[velocity.jar:3.4.0-SNAPSHOT (git-a1b2c3d4-b512)]"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\tat io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[velocity.jar:3.4.0-SNAPSHOT (git-a1b2c3d4-b512)]"
+                        },
+                        {
+                            "number": 14,
+                            "content": "\tat java.base\/java.lang.Thread.run(Thread.java:1583) [?:?]"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Make sure that the server 'lobby' is running and that its address in 'velocity.toml' is correct."
+                    }
+                ]
+            },
+            {
+                "message": "The proxy cannot reach the server 'survival', so players cannot join it.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[12:01:42] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]:",
+                    "lines": [
+                        {
+                            "number": 25,
+                            "content": "[12:01:42] [Netty epoll Worker #3\/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (\/203.0.113.7:51240): unable to connect to server survival"
+                        },
+                        {
+                            "number": 26,
+                            "content": "io.netty.channel.ConnectTimeoutException: connection timed out after 5000 ms: \/10.0.0.5:25567"
+                        },
+                        {
+                            "number": 27,
+                            "content": "\tat io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe$2.run(AbstractEpollChannel.java:615) ~[velocity.jar:3.4.0-SNAPSHOT (git-a1b2c3d4-b512)]"
+                        },
+                        {
+                            "number": 28,
+                            "content": "\tat java.base\/java.lang.Thread.run(Thread.java:1583) [?:?]"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Make sure that the server 'survival' is running and that its address in 'velocity.toml' is correct."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Velocity version: 3.4.0-SNAPSHOT (git-a1b2c3d4-b512)",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[11:17:12] [main\/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.4.0-SNAPSHOT (git-a1b2c3d4-b512)..."
+                        }
+                    ]
+                },
+                "label": "Velocity version",
+                "value": "3.4.0-SNAPSHOT (git-a1b2c3d4-b512)"
+            }
+        ]
+    }
+}
