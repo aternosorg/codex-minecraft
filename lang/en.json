@@ -167,6 +167,7 @@
   "velocity-backend-forwarding-missing-problem": "The server '{{server-name}}' is not set up for Velocity forwarding, so players cannot join it through the proxy.",
   "velocity-modern-forwarding-disabled-problem": "The server '{{server-name}}' requires Velocity forwarding, but the proxy does not use modern forwarding, so players cannot join it.",
   "velocity-forwarding-secret-mismatch-problem": "The forwarding secret of the server '{{server-name}}' does not match the secret of the proxy, so players cannot join it.",
+  "velocity-backend-bungee-forwarding-problem": "The server '{{server-name}}' uses BungeeCord forwarding, but the proxy does not use legacy forwarding, so players cannot join it.",
   "velocity-secret-copy-solution": "On the server '{{server-name}}', set 'proxies.velocity.secret' in 'config/paper-global.yml' to the content of the file 'forwarding.secret' of the proxy.",
   "paper-velocity-secret-set-solution": "Set '{{setting}}' in '{{file-path}}' to the forwarding secret of your Velocity proxy, which is in the file 'forwarding.secret' of the proxy.",
   "default-world-plugin-missing-problem": "The setting '{{setting}}' of the world '{{world-name}}' in 'bukkit.yml' uses the plugin '{{plugin-name}}', but the plugin is not installed.",
