@@ -6,6 +6,7 @@ use Aternos\Codex\Minecraft\Analysis\Information\Velocity\VelocityVersionInforma
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityAuthServerProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityBackendForwardingMissingProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityModernForwardingDisabledProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Velocity\VelocityPortBindProblem;
 
 class VelocityAnalyser extends MinecraftAnalyser
@@ -15,6 +16,7 @@ class VelocityAnalyser extends MinecraftAnalyser
         $this->addPossibleInsightClass(VanillaOutOfMemoryErrorProblem::class);
         $this->addPossibleInsightClass(VelocityAuthServerProblem::class);
         $this->addPossibleInsightClass(VelocityBackendForwardingMissingProblem::class);
+        $this->addPossibleInsightClass(VelocityModernForwardingDisabledProblem::class);
         $this->addPossibleInsightClass(VelocityPortBindProblem::class);
         $this->addPossibleInsightClass(VelocityVersionInformation::class);
     }
