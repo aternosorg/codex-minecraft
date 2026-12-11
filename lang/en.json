@@ -198,6 +198,7 @@
   "mod-memory-usage-solution": "Remove mods that use a lot of memory.",
   "proxy-port-in-use-problem": "The proxy cannot use the port {{port}}, because another program already uses it.",
   "proxy-address-unavailable-problem": "The proxy cannot use the address '{{address}}', because it does not belong to this machine.",
+  "proxy-backend-online-mode-problem": "The server '{{server-name}}' is in online mode, so players cannot join it through the proxy.",
   "proxy-port-change-solution": "Change the port {{port}} in '{{file-path}}' to a free port.",
   "proxy-port-free-solution": "Stop the other program that uses the port {{port}}, for example another instance of the proxy."
 }
