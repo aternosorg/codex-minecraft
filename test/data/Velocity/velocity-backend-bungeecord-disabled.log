@@ -1,0 +1,17 @@
+[11:17:12] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.4.0-SNAPSHOT (git-a1b2c3d4-b512)...
+[11:17:12] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
+[11:17:13] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers
+[11:17:13] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
+[11:17:13] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 0 plugins
+[11:17:13] [Netty epoll Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /0.0.0.0:25577
+[11:17:13] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (0.7s)!
+[12:00:05] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Steve (/203.0.113.7:51234) has connected
+[12:00:05] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Steve -> lobby has connected
+[12:00:05] [Netty epoll Worker #3/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (/203.0.113.7:51234): disconnected while connecting to lobby: Unknown data in login hostname, did you forget to enable BungeeCord in spigot.yml?
+[12:00:05] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Steve -> lobby has disconnected
+[12:00:05] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Steve (/203.0.113.7:51234) has disconnected: Unable to connect to lobby: Unknown data in login hostname, did you forget to enable BungeeCord in spigot.yml?
+[12:00:31] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Alex (/203.0.113.8:51302) has connected
+[12:00:31] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Alex -> lobby has connected
+[12:00:31] [Netty epoll Worker #3/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Alex (/203.0.113.8:51302): disconnected while connecting to lobby: Unknown data in login hostname, did you forget to enable BungeeCord in spigot.yml?
+[12:00:31] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Alex -> lobby has disconnected
+[12:00:31] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Alex (/203.0.113.8:51302) has disconnected: Unable to connect to lobby: Unknown data in login hostname, did you forget to enable BungeeCord in spigot.yml?
