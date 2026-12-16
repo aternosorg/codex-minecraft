@@ -130,7 +130,7 @@
     "client-only-mod-problem": "O mod '{{mod-name}}' não pode ser executado em um servidor. Ele é um mod exclusivo para cliente ou usa código exclusivo de cliente.",
     "circular-plugin-dependency-problem": "Detectado um ciclo de dependências entre plugins: {{cycle}}.",
     "restricted-plugin-name-problem": "Um plugin tem um nome não permitido.",
-    "paper-newer-world-config-problem": "O arquivo de configuração do Paper para o mundo '{{world-name}}' foi criado em uma versão do Paper mais recente (Versão da configuração {{config-version}}, esse servidor suporta arquivos até a versão {{supported-version}}). As configurações talvez não funcionem como esperado.",
+    "paper-newer-world-config-problem": "O arquivo de configuração do Paper para o mundo '{{world-name}}' foi criado em uma versão mais recente (versão da configuração {{config-version}}, esse servidor suporta arquivos até a versão {{supported-version}}). As configurações talvez não funcionem como esperado.",
     "paper-config-reset-solution": "Faça backup do arquivo '{{file-path}}' e exclua-o. O Paper vai recriá-lo com as configurações padrão.",
     "paper-world-config-reset-solution": "Faça backup e exclua o arquivo 'paper-world.yml' do mundo '{{world-name}}'. O Paper vai recriá-lo com as configurações padrão.",
     "mod-fabric-loader-version-problem": "O mod '{{mod-name}}' requer a versão {{loader-version}} do Fabric Loader ou superior, mas a versão {{installed-version}} está instalada.",
