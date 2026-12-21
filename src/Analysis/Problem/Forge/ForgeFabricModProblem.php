@@ -4,7 +4,7 @@ namespace Aternos\Codex\Minecraft\Analysis\Problem\Forge;
 
 use Aternos\Codex\Analysis\InsightInterface;
 use Aternos\Codex\Minecraft\Analysis\Solution\File\FileDeleteSolution;
-use Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModInstallDifferentVersionSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModInstallVersionForDifferentModLoaderSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
 
 /**
@@ -56,7 +56,7 @@ class ForgeFabricModProblem extends ForgeProblem
     {
         $this->fileName = $matches["file"];
         $this->addSolution(new FileDeleteSolution("mods/" . $this->getFileName()));
-        $this->addSolution(new ModInstallDifferentVersionSolution($this->getFileName()));
+        $this->addSolution(new ModInstallVersionForDifferentModLoaderSolution($this->getFileName(), "Forge"));
     }
 
     /**
