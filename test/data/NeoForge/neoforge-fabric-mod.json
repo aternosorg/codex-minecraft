@@ -634,7 +634,7 @@
                         "message": "Delete the file '\/home\/container\/mods\/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar'."
                     },
                     {
-                        "message": "Install a different version of the mod 'fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar'."
+                        "message": "Install the NeoForge version of the mod 'fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar' instead, if there is one."
                     }
                 ]
             }

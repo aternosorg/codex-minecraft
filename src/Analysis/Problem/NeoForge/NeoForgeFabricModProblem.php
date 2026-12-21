@@ -5,7 +5,7 @@ namespace Aternos\Codex\Minecraft\Analysis\Problem\NeoForge;
 use Aternos\Codex\Analysis\InsightInterface;
 use Aternos\Codex\Minecraft\Analysis\Solution\File\FileDeleteSolution;
 use Aternos\Codex\Minecraft\Analysis\Solution\File\FilePathType;
-use Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModInstallDifferentVersionSolution;
+use Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModInstallVersionForDifferentModLoaderSolution;
 use Aternos\Codex\Minecraft\Translator\Translator;
 
 /**
@@ -64,7 +64,7 @@ class NeoForgeFabricModProblem extends NeoForgeProblem
     {
         $this->path = $matches["path"];
         $this->addSolution($this->createFileDeleteSolution());
-        $this->addSolution(new ModInstallDifferentVersionSolution($this->getFileName()));
+        $this->addSolution(new ModInstallVersionForDifferentModLoaderSolution($this->getFileName(), "NeoForge"));
     }
 
     /**
