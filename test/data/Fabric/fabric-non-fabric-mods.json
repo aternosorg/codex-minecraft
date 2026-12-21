@@ -439,7 +439,7 @@
                         "message": "Delete the file 'mods\/plainlib-1.0.jar'."
                     },
                     {
-                        "message": "Install a different version of the mod 'plainlib-1.0.jar'."
+                        "message": "Install the Fabric version of the mod 'plainlib-1.0.jar' instead, if there is one."
                     }
                 ]
             },
@@ -474,7 +474,7 @@
                         "message": "Delete the file 'mods\/EssentialsX-2.21.0.jar'."
                     },
                     {
-                        "message": "Install a different version of the mod 'EssentialsX-2.21.0.jar'."
+                        "message": "Install the Fabric version of the mod 'EssentialsX-2.21.0.jar' instead, if there is one."
                     }
                 ]
             },
@@ -509,7 +509,7 @@
                         "message": "Delete the file 'mods\/jei-1.21.1-neoforge-19.21.0.247.jar'."
                     },
                     {
-                        "message": "Install a different version of the mod 'jei-1.21.1-neoforge-19.21.0.247.jar'."
+                        "message": "Install the Fabric version of the mod 'jei-1.21.1-neoforge-19.21.0.247.jar' instead, if there is one."
                     }
                 ]
             }
