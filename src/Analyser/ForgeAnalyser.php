@@ -10,6 +10,7 @@ use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeCoremodLoadProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeCorruptModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeExtractedModJarProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFabricModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfigInvalidProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeFmlConfirmProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeInvalidModFileProblem;
@@ -80,6 +81,7 @@ class ForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(ForgeCoremodLoadProblem::class);
         $this->addPossibleInsightClass(ForgeInvalidModFileProblem::class);
         $this->addPossibleInsightClass(ForgeNonForgeModFileProblem::class);
+        $this->addPossibleInsightClass(ForgeFabricModProblem::class);
         $this->addPossibleInsightClass(ForgeFmlConfigInvalidProblem::class);
     }
 }
