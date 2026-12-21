@@ -1,0 +1,696 @@
+{
+    "id": "neoforge\/server",
+    "name": "NeoForge",
+    "type": "Server Log",
+    "version": "1.21.1",
+    "title": "NeoForge 1.21.1 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:00.980] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[20Dez.2026 18:20:00.980] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.3"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.011] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[20Dez.2026 18:20:01.011] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forgeserver"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.027] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[20Dez.2026 18:20:01.027] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:\/home\/container\/libraries\/net\/fabricmc\/sponge-mixin\/0.16.4+mixin.0.8.7\/sponge-mixin-0.16.4+mixin.0.8.7.jar%2373!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.153] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[20Dez.2026 18:20:01.153] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found mod file \"server-1.21.1-20240808.144430-srg.jar\" [locator: production server provider +net.neoforged:neoforge:21.1.268:server]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.160] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[20Dez.2026 18:20:01.160] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found mod file \"neoforge-21.1.268-universal.jar\" [locator: PathBasedLocator[name=neoforge, paths=[libraries\/net\/neoforged\/neoforge\/21.1.268\/neoforge-21.1.268-universal.jar]], reader: mod manifest]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.172] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[20Dez.2026 18:20:01.172] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File \/home\/container\/mods\/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar is a Fabric mod and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator\/]: Found 2 dependencies adding them to mods collection"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found gamelibrary file \"mixinextras-neoforge-0.5.5.jar\" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found library file \"net.neoforged.neoforge-coremods-21.1.268.jar\" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[20Dez.2026 18:20:01.195] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]: "
+                },
+                {
+                    "number": 13,
+                    "content": "     Mod List:"
+                },
+                {
+                    "number": 14,
+                    "content": "\t\tName Version (Mod Id)"
+                },
+                {
+                    "number": 15,
+                    "content": ""
+                },
+                {
+                    "number": 16,
+                    "content": "\t\tMinecraft 1.21.1 (minecraft)"
+                },
+                {
+                    "number": 17,
+                    "content": "\t\tNeoForge 21.1.268 (neoforge)"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.342] [main\/INFO] [cpw.mods.modlauncher.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[20Dez.2026 18:20:01.342] [main\/INFO] [cpw.mods.modlauncher.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:01.917] [main\/INFO] [MixinExtras|Service\/]:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "[20Dez.2026 18:20:01.917] [main\/INFO] [MixinExtras|Service\/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5)."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:03.534] [modloading-worker-0\/INFO] [net.neoforged.neoforge.common.NeoForgeMod\/NEOFORGE-MOD]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[20Dez.2026 18:20:03.534] [modloading-worker-0\/INFO] [net.neoforged.neoforge.common.NeoForgeMod\/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:03.643] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[20Dez.2026 18:20:03.643] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: Mods loaded with 1 issues"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:03.644] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[20Dez.2026 18:20:03.644] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: fml.modloadingissue.brokenfile.fabric [[]]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:03.654] [main\/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService\/]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[20Dez.2026 18:20:03.654] [main\/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService\/]: Environment: Environment[sessionHost=https:\/\/sessionserver.mojang.com, servicesHost=https:\/\/api.minecraftservices.com, name=PROD]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:03.673] [main\/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder\/]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[20Dez.2026 18:20:03.673] [main\/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder\/]: Assets URL 'union:\/home\/container\/libraries\/net\/minecraft\/server\/1.21.1-20240808.144430\/server-1.21.1-20240808.144430-srg.jar%23118!\/assets\/.mcassetsroot' uses unexpected schema"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:03.674] [main\/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder\/]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[20Dez.2026 18:20:03.674] [main\/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder\/]: Assets URL 'union:\/home\/container\/libraries\/net\/minecraft\/server\/1.21.1-20240808.144430\/server-1.21.1-20240808.144430-srg.jar%23118!\/data\/.mcassetsroot' uses unexpected schema"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:03.909] [main\/INFO] [net.minecraft.server.Main\/]:",
+            "lines": [
+                {
+                    "number": 26,
+                    "content": "[20Dez.2026 18:20:03.909] [main\/INFO] [net.minecraft.server.Main\/]: No existing world data, creating new world"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.145] [main\/INFO] [net.minecraft.world.item.crafting.RecipeManager\/]:",
+            "lines": [
+                {
+                    "number": 27,
+                    "content": "[20Dez.2026 18:20:04.145] [main\/INFO] [net.minecraft.world.item.crafting.RecipeManager\/]: Loaded 1290 recipes"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.200] [main\/INFO] [net.minecraft.advancements.AdvancementTree\/]:",
+            "lines": [
+                {
+                    "number": 28,
+                    "content": "[20Dez.2026 18:20:04.200] [main\/INFO] [net.minecraft.advancements.AdvancementTree\/]: Loaded 1399 advancements"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 29,
+                    "content": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Starting minecraft server version 1.21.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 30,
+                    "content": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Loading properties"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Default game type: SURVIVAL"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "[20Dez.2026 18:20:04.415] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Generating keypair"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.452] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "[20Dez.2026 18:20:04.452] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Starting Minecraft server on *:25597"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.463] [Server thread\/INFO] [net.minecraft.server.network.ServerConnectionListener\/]:",
+            "lines": [
+                {
+                    "number": 34,
+                    "content": "[20Dez.2026 18:20:04.463] [Server thread\/INFO] [net.minecraft.server.network.ServerConnectionListener\/]: Using default channel type"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 35,
+                    "content": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]: **** SERVER IS RUNNING IN OFFLINE\/INSECURE MODE!"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 36,
+                    "content": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]: The server will make no attempt to authenticate usernames. Beware."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "[20Dez.2026 18:20:04.480] [Server thread\/WARN] [net.minecraft.server.dedicated.DedicatedServer\/]: To change this, set \"online-mode\" to \"true\" in the server.properties file."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:04.496] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "[20Dez.2026 18:20:04.496] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Preparing level \"world\""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:05.934] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "[20Dez.2026 18:20:05.934] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Preparing start region for dimension minecraft:overworld"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:05.943] [Worker-Main-11\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[20Dez.2026 18:20:05.943] [Worker-Main-11\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]: Preparing spawn area: 2%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:06.436] [Worker-Main-17\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[20Dez.2026 18:20:06.436] [Worker-Main-17\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]: Preparing spawn area: 2%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:06.944] [Worker-Main-1\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[20Dez.2026 18:20:06.944] [Worker-Main-1\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]: Preparing spawn area: 22%"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:07.263] [Server thread\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]:",
+            "lines": [
+                {
+                    "number": 44,
+                    "content": "[20Dez.2026 18:20:07.263] [Server thread\/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener\/]: Time elapsed: 1329 ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:07.263] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "[20Dez.2026 18:20:07.263] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Done (2.778s)! For help, type \"help\""
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:07.269] [LanServerPinger #1\/WARN] [net.minecraft.client.server.LanServerPinger\/]:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "[20Dez.2026 18:20:07.269] [LanServerPinger #1\/WARN] [net.minecraft.client.server.LanServerPinger\/]: LanServerPinger: No route to host"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:07.276] [Server thread\/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI\/]:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "[20Dez.2026 18:20:07.276] [Server thread\/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI\/]: Successfully initialized permission handler neoforge:default_handler"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.679] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "[20Dez.2026 18:20:08.679] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Stopping the server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.726] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 49,
+                    "content": "[20Dez.2026 18:20:08.726] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Stopping server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.727] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 50,
+                    "content": "[20Dez.2026 18:20:08.727] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving players"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.727] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 51,
+                    "content": "[20Dez.2026 18:20:08.727] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving worlds"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.868] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 52,
+                    "content": "[20Dez.2026 18:20:08.868] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving chunks for level 'ServerLevel[world]'\/minecraft:overworld"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.905] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 53,
+                    "content": "[20Dez.2026 18:20:08.905] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving chunks for level 'ServerLevel[world]'\/minecraft:the_nether"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.913] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 54,
+                    "content": "[20Dez.2026 18:20:08.913] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Saving chunks for level 'ServerLevel[world]'\/minecraft:the_end"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 55,
+                    "content": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: ThreadedAnvilChunkStorage (world): All chunks are saved"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 56,
+                    "content": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 57,
+                    "content": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 58,
+                    "content": "[20Dez.2026 18:20:08.922] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+                },
+                {
+                    "number": 59,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The file 'fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar' in the mods folder is a Fabric mod and is ignored by NeoForge.",
+                "counter": 1,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "[20Dez.2026 18:20:01.172] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+                    "lines": [
+                        {
+                            "number": 8,
+                            "content": "[20Dez.2026 18:20:01.172] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File \/home\/container\/mods\/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar is a Fabric mod and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/home\/container\/mods\/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar'."
+                    },
+                    {
+                        "message": "Install a different version of the mod 'fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar'."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.21.1",
+                "counter": 3,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.21.1"
+            },
+            {
+                "message": "NeoForge version: 21.1.268",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[20Dez.2026 18:20:00.979] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, nogui]"
+                        }
+                    ]
+                },
+                "label": "NeoForge version",
+                "value": "21.1.268"
+            },
+            {
+                "message": "Java version: 21.0.13.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[20Dez.2026 18:20:00.980] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 3,
+                            "content": "[20Dez.2026 18:20:00.980] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.3"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "21.0.13.1"
+            }
+        ]
+    }
+}

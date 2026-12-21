@@ -8,6 +8,7 @@ use Aternos\Codex\Minecraft\Analysis\Information\NeoForge\NeoForgeVersionInforma
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeFabricModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaModOutOfMemoryErrorProblem;
 
@@ -22,5 +23,6 @@ class NeoForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(NeoForgeJavaVersionInformation::class);
         $this->addPossibleInsightClass(ForgeClientOnlyModProblem::class);
         $this->addPossibleInsightClass(ForgeMixinApplyProblem::class);
+        $this->addPossibleInsightClass(NeoForgeFabricModProblem::class);
     }
 }
