@@ -25,6 +25,8 @@
     "mod-dependency-problem-plural": "Моду '{{mod-name}}' не хватает необходимых модов {{dependency-mod-list}}.",
     "mod-duplicate-problem": "Есть несколько файлов для мода '{{mod-name}}': '{{first-mod-path}}' и '{{second-mod-path}}'.",
     "mod-duplicate-problem-no-path": "Для имени мода '{{mod-name}} существует несколько файлов модов.",
+    "mod-file-corrupt-problem": "Файл мода '{{file-path}}' повреждён или неполный.",
+    "mod-file-unknown-corrupt-problem": "Файл в папке модов повреждён или неполный.",
     "mod-exception-problem": "Мод '{{mod-name}}' выдал исключение.",
     "mod-fatal-problem": "Мод '{{mod-name}}' выдал критическую ошибку.",
     "world-missing-mod-problem": "Мир был сохранен с модом '{{mod-name}}', который отсутствует.",
@@ -93,5 +95,10 @@
     "auth-server-solution": "Повторите попытку через несколько минут. Если проблема повторится, попробуйте поискать об известных проблемах с серверами аутентификации на официальных каналах Mojang/Microsoft.",
     "overworld-settings-missing-problem": "Отсутствуют настройки верхнего мира",
     "missing-datapack-mod-problem": "Дата пак отсутствует, так как мод '{{mod-name}}' не может быть установлен.",
-    "out-of-memory-error-problem": "Сервер исчерпал память ('{{memory-area}}')."
+    "check-permissions-solution": "Проверьте разрешения файла '{{path}}'.",
+    "restricted-plugin-name-problem": "Название плагина не допускается",
+    "out-of-memory-error-problem": "Сервер исчерпал память ('{{memory-area}}').",
+    "increase-memory-solution": "Дать серверу больше памяти.",
+    "plugin-memory-usage-solution": "Убрать плагины, использующие много памяти.",
+    "mod-memory-usage-solution": "Убрать моды, использующие много памяти."
 }
