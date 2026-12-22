@@ -1,0 +1,37 @@
+[23:22:12] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[23:22:12] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23:22:12] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23:22:12] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[23:22:12] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[23:22:12] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23:22:12] [main/INFO]: Reloading ResourceManager: Default
+[23:22:12] [Worker-Main-2/INFO]: Loaded 7 recipes
+[23:22:12] [Worker-Main-2/INFO]: Loaded 1137 advancements
+[23:22:13] [Server thread/INFO]: Starting minecraft server version 1.17.1
+[23:22:13] [Server thread/INFO]: Loading properties
+[23:22:13] [Server thread/INFO]: Default game type: SURVIVAL
+[23:22:13] [Server thread/INFO]: Generating keypair
+[23:22:13] [Server thread/INFO]: Starting Minecraft server on *:55087
+[23:22:13] [Server thread/INFO]: Using epoll channel type
+[23:22:13] [Server thread/INFO]: Preparing level "world"
+[23:22:15] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:22:15] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:16] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:16] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:17] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:17] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:18] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:18] [Worker-Main-6/INFO]: Preparing spawn area: 2%
+[23:22:19] [Worker-Main-2/INFO]: Preparing spawn area: 9%
+[23:22:19] [Worker-Main-2/INFO]: Preparing spawn area: 18%
+[23:22:20] [Worker-Main-2/INFO]: Preparing spawn area: 29%
+[23:22:20] [Worker-Main-2/INFO]: Preparing spawn area: 38%
+[23:22:21] [Worker-Main-2/INFO]: Preparing spawn area: 50%
+[23:22:21] [Worker-Main-2/INFO]: Preparing spawn area: 57%
+[23:22:22] [Worker-Main-2/INFO]: Preparing spawn area: 63%
+[23:22:22] [Worker-Main-2/INFO]: Preparing spawn area: 68%
+[23:22:23] [Worker-Main-2/INFO]: Preparing spawn area: 68%
+[23:22:23] [Worker-Main-2/INFO]: Preparing spawn area: 72%
+[23:22:24] [Worker-Main-2/INFO]: Preparing spawn area: 91%
+[23:22:24] [Server thread/INFO]: Time elapsed: 8717 ms
+[23:22:24] [Server thread/INFO]: Done (11.038s)! For help, type "help"

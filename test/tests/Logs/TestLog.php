@@ -38,7 +38,7 @@ class TestLog
             if ($file->getExtension() !== "log") {
                 continue;
             }
-            // e.g. "Vanilla/Bukkit/Paper/paper-plugin-disabling.log"
+            // e.g. "Paper/paper-plugin-disabling.log" or "Paper/Server/1.21.4.log"
             $logPaths[] = substr($file->getPathname(), strlen($basePath) + 1);
         }
         sort($logPaths);
@@ -48,6 +48,36 @@ class TestLog
             $testLogs[] = new TestLog($logPath);
         }
         return $testLogs;
+    }
+
+    /**
+     * Logs directly in the folder of their software, their output is compared with the JSON file next to them
+     *
+     * @return TestLog[]
+     */
+    public static function getAnalysisLogs(): array
+    {
+        return array_filter(static::getAll(), fn(TestLog $testLog) => !$testLog->isStartLog());
+    }
+
+    /**
+     * Logs of a normal start, their path says which software, type and version has to be detected
+     *
+     * @return TestLog[]
+     */
+    public static function getStartLogs(): array
+    {
+        return array_filter(static::getAll(), fn(TestLog $testLog) => $testLog->isStartLog());
+    }
+
+    /**
+     * Start logs are in a folder below the one of their software, e.g. "Fabric/Server/1.21.4.log"
+     *
+     * @return bool
+     */
+    public function isStartLog(): bool
+    {
+        return substr_count($this->logPath, "/") > 1;
     }
 
     /**

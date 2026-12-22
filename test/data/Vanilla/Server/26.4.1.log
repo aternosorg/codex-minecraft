@@ -1,0 +1,16 @@
+[16:28:24] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[16:28:24] [ServerMain/INFO]: Starting json RPC server on 0.0.0.0:9900
+[16:28:24] [ServerMain/INFO]: Json-RPC Management connection listening on 0.0.0.0:9900
+[16:28:24] [Worker-Main-2/INFO]: No existing world data, creating new world
+[16:28:24] [Worker-Main-2/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[16:28:25] [Worker-Main-2/INFO]: Loaded 1919 advancements
+[16:28:25] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[16:28:25] [Server thread/INFO]: Loading properties
+[16:28:25] [Server thread/INFO]: Default game type: SURVIVAL
+[16:28:25] [Server thread/INFO]: Starting Minecraft server on *:56121
+[16:28:25] [Server thread/INFO]: Preparing level "world"
+[16:28:25] [Server thread/INFO]: Selecting global world spawn...
+[16:28:26] [Server thread/INFO]: Loading 0 persistent chunks...
+[16:28:26] [Server thread/INFO]: Preparing spawn area: 100%
+[16:28:26] [Server thread/INFO]: Time elapsed: 1502 ms
+[16:28:26] [Server thread/INFO]: Done (1.589s)! For help, type "help"

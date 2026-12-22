@@ -1,0 +1,144 @@
+[19:02:29] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[19:02:29] [main/INFO]: Found new data pack file/bukkit, loading it automatically
+[19:02:30] [main/INFO]: Reloading ResourceManager: Default, bukkit
+[19:02:30] [Worker-Main-12/INFO]: Loaded 7 recipes
+[19:02:31] [Server thread/INFO]: Starting minecraft server version 1.16.5
+[19:02:31] [Server thread/INFO]: Loading properties
+[19:02:31] [Server thread/INFO]: This server is running CraftBukkit version 3096-Spigot-9fb885e-296df56 (MC: 1.16.5) (Implementing API version 1.16.5-R0.1-SNAPSHOT)
+[19:02:31] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:02:31] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:02:31] [Server thread/INFO]: Debug logging is disabled
+[19:02:31] [Server thread/INFO]: Default game type: SURVIVAL
+[19:02:31] [Server thread/INFO]: Generating keypair
+[19:02:31] [Server thread/INFO]: Starting Minecraft server on *:56121
+[19:02:31] [Server thread/INFO]: Using epoll channel type
+[19:02:31] [Server thread/INFO]: Preparing level "world"
+[19:02:31] [Server thread/INFO]: -------- World Settings For [world] --------
+[19:02:31] [Server thread/INFO]: Mob Spawn Range: 6
+[19:02:31] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Potato Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[19:02:31] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:02:31] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[19:02:31] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:02:31] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Bastion: 30084232 Fortress: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[19:02:31] [Server thread/INFO]: Max TNT Explosions: 100
+[19:02:31] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:02:31] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:02:31] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:02:31] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:02:31] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:02:31] [Server thread/INFO]: View Distance: 10
+[19:02:31] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:02:31] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:02:31] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[19:02:33] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[19:02:33] [Server thread/INFO]: Mob Spawn Range: 6
+[19:02:33] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Potato Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[19:02:33] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:02:33] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[19:02:33] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:02:33] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Bastion: 30084232 Fortress: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[19:02:33] [Server thread/INFO]: Max TNT Explosions: 100
+[19:02:33] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:02:33] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:02:33] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:02:33] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:02:33] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:02:33] [Server thread/INFO]: View Distance: 10
+[19:02:33] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:02:33] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:02:33] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[19:02:33] [Server thread/WARN]: Unable to find spawn biome
+[19:02:34] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[19:02:34] [Server thread/INFO]: Mob Spawn Range: 6
+[19:02:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Potato Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[19:02:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:02:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[19:02:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:02:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Bastion: 30084232 Fortress: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[19:02:34] [Server thread/INFO]: Max TNT Explosions: 100
+[19:02:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:02:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:02:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:02:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:02:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:02:34] [Server thread/INFO]: View Distance: 10
+[19:02:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:02:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:02:34] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[19:02:34] [Server thread/WARN]: Unable to find spawn biome
+[19:02:34] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[19:02:34] [Worker-Main-14/INFO]: Preparing spawn area: 0%
+[19:02:35] [Worker-Main-9/INFO]: Preparing spawn area: 2%
+[19:02:35] [Worker-Main-8/INFO]: Preparing spawn area: 4%
+[19:02:36] [Worker-Main-9/INFO]: Preparing spawn area: 11%
+[19:02:36] [Worker-Main-12/INFO]: Preparing spawn area: 16%
+[19:02:37] [Worker-Main-12/INFO]: Preparing spawn area: 23%
+[19:02:37] [Worker-Main-10/INFO]: Preparing spawn area: 34%
+[19:02:38] [Worker-Main-9/INFO]: Preparing spawn area: 44%
+[19:02:38] [Worker-Main-10/INFO]: Preparing spawn area: 53%
+[19:02:39] [Worker-Main-9/INFO]: Preparing spawn area: 62%
+[19:02:39] [Worker-Main-12/INFO]: Preparing spawn area: 71%
+[19:02:40] [Worker-Main-9/INFO]: Preparing spawn area: 81%
+[19:02:40] [Worker-Main-8/INFO]: Preparing spawn area: 92%
+[19:02:40] [Server thread/INFO]: Time elapsed: 6344 ms
+[19:02:40] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[19:02:40] [Worker-Main-10/INFO]: Preparing spawn area: 0%
+[19:02:41] [Worker-Main-11/INFO]: Preparing spawn area: 8%
+[19:02:41] [Worker-Main-8/INFO]: Preparing spawn area: 22%
+[19:02:42] [Worker-Main-13/INFO]: Preparing spawn area: 36%
+[19:02:42] [Worker-Main-12/INFO]: Preparing spawn area: 51%
+[19:02:43] [Worker-Main-10/INFO]: Preparing spawn area: 68%
+[19:02:43] [Worker-Main-10/INFO]: Preparing spawn area: 79%
+[19:02:44] [Worker-Main-11/INFO]: Preparing spawn area: 95%
+[19:02:44] [Server thread/INFO]: Time elapsed: 3574 ms
+[19:02:44] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[19:02:44] [Worker-Main-11/INFO]: Preparing spawn area: 0%
+[19:02:44] [Worker-Main-13/INFO]: Preparing spawn area: 42%
+[19:02:45] [Server thread/INFO]: Time elapsed: 889 ms
+[19:02:45] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:02:45] [Server thread/INFO]: Done (13.509s)! For help, type "help"

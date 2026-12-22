@@ -1,0 +1,40 @@
+[22:47:09] [main/INFO]: Loading Minecraft 1.21.1 with Quilt Loader 0.31.0-beta.9
+[22:47:09] [main/INFO]: Loading mappings: jar:file:/server/libraries/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar!/mappings/mappings.tiny
+[22:47:09] [main/INFO]: Loaded mapping namespaces: [official, intermediary]
+[22:47:09] [main/INFO]: Target namespace: intermediary
+[22:47:09] [main/INFO]: Preparing JARs on first launch, this may take a few seconds...
+[22:47:10] [main/INFO]: Not reusing previous transform cache since it has 3 different keys. (Add '-Dloader.transform_cache.log_changed_keys=true' to see all changes).
+[22:47:11] [main/INFO]: Loading 4 mods:
+| Index | Mod                      | ID           | Version       | Type    | File Hash (SHA-1)                        | File(s)                                                                                        | Sub-File                                    |
+|------:|--------------------------|--------------|---------------|---------|------------------------------------------|------------------------------------------------------------------------------------------------|---------------------------------------------|
+|     1 | Minecraft                | minecraft    | 1.21.1        | Builtin | a3f9eecfd9ef5a2c21f4127ac2ae960773375e2e | <game>/.cache/quilt_loader/remappedJars/minecraft-1.21.1-0.31.0-beta.9/server-intermediary.jar |                                             |
+|     3 | MixinExtras              | mixinextras  | 0.5.5         | Fabric  | 69c7e031814c1f4c7f4e0acc643a22786d57ac16 | <game>/libraries/org/quiltmc/quilt-loader/0.31.0-beta.9/quilt-loader-0.31.0-beta.9.jar         | /META-INF/jars/mixinextras-fabric-0.5.5.jar |
+|     0 | OpenJDK 64-Bit Server VM | java         | 21            | Builtin |                                          | /opt/java/openjdk                                                                              |                                             |
+|     2 | Quilt Loader             | quilt_loader | 0.31.0-beta.9 | Quilt   | 69c7e031814c1f4c7f4e0acc643a22786d57ac16 | <game>/libraries/org/quiltmc/quilt-loader/0.31.0-beta.9/quilt-loader-0.31.0-beta.9.jar         |                                             |
+|------:|--------------------------|--------------|---------------|---------|------------------------------------------|------------------------------------------------------------------------------------------------|---------------------------------------------|
+Mod Table Version: 2
+Plugin Types: {quilted_fabric_loader=[Fabric], quilt_loader=[Quilt, Builtin]}
+[22:47:11] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/server/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Quilt Env=SERVER
+[22:47:13] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[22:47:13] [main/WARN]: Assets URL 'quilt.zfs://minecraft-1.21.1.i0:0/assets/.mcassetsroot' uses unexpected schema
+[22:47:13] [main/WARN]: Assets URL 'quilt.zfs://minecraft-1.21.1.i0:0/data/.mcassetsroot' uses unexpected schema
+[22:47:13] [main/INFO]: No existing world data, creating new world
+[22:47:13] [main/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:47:13] [main/INFO]: Loaded 1290 recipes
+[22:47:13] [main/INFO]: Loaded 1399 advancements
+[22:47:14] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[22:47:14] [Server thread/INFO]: Loading properties
+[22:47:14] [Server thread/INFO]: Default game type: SURVIVAL
+[22:47:14] [Server thread/INFO]: Generating keypair
+[22:47:14] [Server thread/INFO]: Starting Minecraft server on *:12808
+[22:47:14] [Server thread/INFO]: Using epoll channel type
+[22:47:14] [Server thread/INFO]: Preparing level "world"
+[22:47:19] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[22:47:19] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[22:47:19] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[22:47:20] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[22:47:20] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[22:47:21] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[22:47:21] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[22:47:22] [Server thread/INFO]: Time elapsed: 2735 ms
+[22:47:22] [Server thread/INFO]: Done (7.788s)! For help, type "help"

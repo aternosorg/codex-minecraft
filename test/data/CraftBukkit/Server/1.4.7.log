@@ -1,0 +1,29 @@
+2026-12-21 23:11:58 [INFO] Starting minecraft server version 1.4.7
+2026-12-21 23:11:58 [INFO] Loading properties
+2026-12-21 23:11:58 [INFO] Default game type: SURVIVAL
+2026-12-21 23:11:58 [INFO] Generating keypair
+2026-12-21 23:11:58 [INFO] Starting Minecraft server on *:12808
+2026-12-21 23:11:58 [INFO] This server is running CraftBukkit version git-Bukkit-1.4.7-R1.0-b2624jnks (MC: 1.4.7) (Implementing API version 1.4.7-R1.0)
+2026-12-21 23:11:58 [WARNING] Failed to load operators list: java.io.FileNotFoundException: ./ops.txt (No such file or directory)
+2026-12-21 23:11:58 [WARNING] Failed to load white-list: java.io.FileNotFoundException: ./white-list.txt (No such file or directory)
+2026-12-21 23:11:58 [INFO] Preparing level "world"
+2026-12-21 23:11:58 [INFO] Preparing start region for level 0 (Seed: 7439390670328810929)
+2026-12-21 23:11:59 [SEVERE] Exception in thread "Thread-6" 
+2026-12-21 23:11:59 [SEVERE] org.bukkit.craftbukkit.libs.com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:180)
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:755)
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:694)
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.v1_4_R1.updater.BukkitDLUpdaterService.fetchArtifact(BukkitDLUpdaterService.java:51)
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.v1_4_R1.updater.BukkitDLUpdaterService.getArtifact(BukkitDLUpdaterService.java:28)
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.v1_4_R1.updater.AutoUpdater$1.run(AutoUpdater.java:77)
+2026-12-21 23:11:59 [SEVERE] Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.expect(JsonReader.java:339)
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.beginObject(JsonReader.java:322)
+2026-12-21 23:11:59 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:168)
+2026-12-21 23:11:59 [SEVERE] 	... 5 more
+2026-12-21 23:11:59 [INFO] Preparing spawn area: 40%
+2026-12-21 23:12:00 [INFO] Preparing spawn area: 93%
+2026-12-21 23:12:01 [INFO] Preparing start region for level 1 (Seed: 7439390670328810929)
+2026-12-21 23:12:01 [INFO] Preparing spawn area: 81%
+2026-12-21 23:12:02 [INFO] Preparing start region for level 2 (Seed: 7439390670328810929)
+2026-12-21 23:12:02 [INFO] Done (3.851s)! For help, type "help" or "?"

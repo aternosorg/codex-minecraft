@@ -1,0 +1,52 @@
+[21:31:28] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-LTS; Eclipse Adoptium Temurin-25.0.5.1+2) on Linux 6.12.122+deb13-amd64 (amd64)
+[21:31:28] [ServerMain/INFO]: [bootstrap] Loading Folia 26.2-7-ver/26.2.x@14b7fee (2026-08-25T13:29:28Z) for Minecraft 26.2
+[21:31:28] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[21:31:28] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[21:31:30] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[21:31:30] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[21:31:30] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 326.5ms
+[21:31:30] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[21:31:31] [Worker-Main-1/INFO]: No existing world data, creating new world
+[21:31:31] [ServerMain/INFO]: Loaded 1585 recipes
+[21:31:31] [ServerMain/INFO]: Loaded 1688 advancements
+[21:31:31] [Server thread/INFO]: Starting minecraft server version 26.2
+[21:31:31] [Server thread/INFO]: Loading properties
+[21:31:31] [Server thread/INFO]: This server is running Folia version 26.2-7-ver/26.2.x@14b7fee (2026-08-25T13:29:28Z) (Implementing API version 26.2.build.7-beta)
+[21:31:31] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[21:31:31] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:31:31] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:31:32] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[21:31:32] [Server thread/INFO]: [io.papermc.paper.threadedregions.TickRegions] Initialised EDF Folia scheduler with initial 1 target thread(s)
+[21:31:32] [Server thread/INFO]: Default game type: SURVIVAL
+[21:31:32] [Server thread/INFO]: Generating keypair
+[21:31:32] [Server thread/INFO]: Starting Minecraft server on *:55087
+[21:31:32] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[21:31:32] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[21:31:32] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[21:31:32] [Server thread/INFO]: Preparing level "world"
+[21:31:32] [Server thread/INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[21:31:37] [Server thread/INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[21:31:38] [Server thread/INFO]: Selecting spawn point for level 'minecraft:the_end'...
+[21:31:38] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[21:31:38] [Server thread/INFO]: Preparing spawn area: 100%
+[21:31:38] [Server thread/INFO]: Prepared spawn area in 5741 ms
+[21:31:38] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[21:31:38] [Server thread/INFO]: Preparing spawn area: 100%
+[21:31:38] [Server thread/INFO]: Prepared spawn area in 517 ms
+[21:31:38] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[21:31:38] [Server thread/INFO]: Preparing spawn area: 100%
+[21:31:38] [Server thread/INFO]: Prepared spawn area in 131 ms
+[21:31:38] [Server thread/INFO]: Done preparing level "world" (5.918s)
+[21:31:38] [Server thread/INFO]: [spark] The spark plugin has been preferred but was not loaded. The bundled spark profiler will enabled instead.
+[21:31:38] [Server thread/INFO]: [spark] The spark profiler will not be enabled because it is currently disabled in the configuration.
+[21:31:38] [Server thread/INFO]: Starting GS4 status listener
+[21:31:38] [Server thread/INFO]: Thread Query Listener started
+[21:31:38] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[21:31:38] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:31:38] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:31:38] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:31:38] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[21:31:38] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[21:31:38] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[21:31:38] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[21:31:38] [Server thread/INFO]: Done (10.506s)! For help, type "help"

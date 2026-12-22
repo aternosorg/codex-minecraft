@@ -1,0 +1,77 @@
+[21:43:36] [main/INFO]: ModLauncher running: args [--launchTarget, forge_server, nogui]
+[21:43:36] [main/INFO]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 17.0.21.1+2
+[21:43:36] [main/INFO]: ModLauncher 10.1.2 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.12.122+deb13-amd64
+[21:43:36] [main/INFO]: ImmediateWindowProvider not loading because launch target is forge_server
+[21:43:36] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=jar:file:///server/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar!/ Service=ModLauncher Env=SERVER
+[21:43:36] [main/INFO]: Found mod file forge-1.20.3-49.0.2-server.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@74a195a4
+[21:43:36] [main/INFO]: Found mod file mclanguage-1.20.3-49.0.2.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@60baef24
+[21:43:36] [main/INFO]: Found mod file lowcodelanguage-1.20.3-49.0.2.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@60baef24
+[21:43:36] [main/INFO]: Found mod file forge-1.20.3-49.0.2-universal.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@60baef24
+[21:43:36] [main/INFO]: Found mod file fmlcore-1.20.3-49.0.2.jar of type LIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@60baef24
+[21:43:36] [main/INFO]: Found mod file javafmllanguage-1.20.3-49.0.2.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@60baef24
+[21:43:36] [main/INFO]: No dependencies to load found. Skipping!
+[21:43:36] [main/INFO]: Launching target 'forge_server' with arguments [nogui]
+[21:43:36] [main/WARN]: Configuration conflict: there is more than one oshi.properties file on the classpath: [jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties, jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties, jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties, jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.properties]
+[21:43:36] [main/WARN]: Configuration conflict: there is more than one oshi.architecture.properties file on the classpath: [jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties, jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties, jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties, jar:file:///server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties, jar:file:/server/libraries/com/github/oshi/oshi-core/6.4.5/oshi-core-6.4.5.jar!/oshi.architecture.properties]
+[21:43:38] [modloading-worker-0/INFO]: Forge mod loading, version 49.0.2, for MC 1.20.3 with MCP 20231205.124940
+[21:43:38] [modloading-worker-0/INFO]: MinecraftForge v49.0.2 Initialized
+[21:43:39] [Forge Version Check/INFO]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[21:43:39] [Forge Version Check/INFO]: [forge] Found status: BETA Current: 49.0.2 Target: 49.0.2
+[21:43:39] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21:43:39] [main/INFO]: No existing world data, creating new world
+[21:43:39] [main/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[21:43:40] [main/INFO]: Loaded 7 recipes
+[21:43:40] [main/INFO]: Loaded 1271 advancements
+[21:43:40] [Server thread/INFO]: Starting minecraft server version 1.20.3
+[21:43:40] [Server thread/INFO]: Loading properties
+[21:43:40] [Server thread/INFO]: Default game type: SURVIVAL
+[21:43:40] [Server thread/INFO]: Generating keypair
+[21:43:40] [Server thread/INFO]: Starting Minecraft server on *:12808
+[21:43:40] [Server thread/INFO]: Using epoll channel type
+[21:43:40] [Server thread/WARN]: Configuration file ./world/serverconfig/forge-server.toml is not correct. Correcting
+[21:43:40] [Server thread/WARN]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[21:43:40] [Server thread/WARN]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[21:43:40] [Server thread/WARN]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[21:43:40] [Server thread/WARN]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[21:43:40] [Server thread/WARN]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[21:43:40] [Server thread/WARN]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[21:43:40] [Server thread/WARN]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[21:43:40] [Server thread/WARN]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[21:43:40] [Server thread/INFO]: Preparing level "world"
+[21:43:44] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[21:43:45] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:45] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:45] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:46] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:46] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:47] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:47] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:48] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:48] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:49] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:49] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:50] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:50] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:51] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:51] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:52] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:52] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:53] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:53] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:54] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:54] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:55] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:55] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:56] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:56] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:57] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:57] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:58] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:58] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:59] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:43:59] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:44:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:44:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:44:01] [Worker-Main-1/INFO]: Preparing spawn area: 1%
+[21:44:01] [Server thread/INFO]: Time elapsed: 17118 ms
+[21:44:01] [Server thread/INFO]: Done (21.151s)! For help, type "help"

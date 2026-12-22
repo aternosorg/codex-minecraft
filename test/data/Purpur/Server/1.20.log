@@ -1,0 +1,37 @@
+[22:19:20] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[22:19:20] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[22:19:20] [ServerMain/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:19:20] [ServerMain/INFO]: Loaded 7 recipes
+[22:19:20] [Server thread/INFO]: Starting minecraft server version 1.20
+[22:19:20] [Server thread/INFO]: Loading properties
+[22:19:20] [Server thread/INFO]: This server is running Purpur version git-Purpur-1990 (MC: 1.20) (Implementing API version 1.20-R0.1-SNAPSHOT) (Git: 788c14f on HEAD)
+[22:19:20] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[22:19:20] [Server thread/INFO]: Using 4 threads for Netty based IO
+[22:19:20] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 1 worker threads, and gen parallelism of 1 threads
+[22:19:21] [Server thread/INFO]: Default game type: SURVIVAL
+[22:19:21] [Server thread/INFO]: Generating keypair
+[22:19:21] [Server thread/INFO]: Starting Minecraft server on *:12808
+[22:19:21] [Server thread/INFO]: Using epoll channel type
+[22:19:21] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[22:19:21] [Server thread/INFO]: Paper: Using OpenSSL 3.0.x (Linux x86_64) cipher from Velocity.
+[22:19:21] [Server thread/INFO]: [spark] Loading server plugin spark v1.10.202
+[22:19:21] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[22:19:21] [Server thread/INFO]: Preparing level "world"
+[22:19:21] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:19:25] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:19:25] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:19:26] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[22:19:26] [Server thread/INFO]: Time elapsed: 65 ms
+[22:19:26] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[22:19:26] [Server thread/INFO]: Time elapsed: 28 ms
+[22:19:26] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[22:19:26] [Server thread/INFO]: Time elapsed: 43 ms
+[22:19:26] [Server thread/INFO]: [spark] Enabling spark v1.10.202
+[22:19:26] [Server thread/INFO]: [spark] Using Paper ServerTickStartEvent for tick monitoring
+[22:19:26] [Server thread/INFO]: [spark] Starting background profiler...
+[22:19:26] [Server thread/INFO]: Starting GS4 status listener
+[22:19:26] [Server thread/INFO]: Thread Query Listener started
+[22:19:26] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[22:19:26] [Server thread/INFO]: JMX monitoring enabled
+[22:19:26] [Server thread/INFO]: Running delayed init tasks
+[22:19:26] [Server thread/INFO]: Done (5.768s)! For help, type "help"

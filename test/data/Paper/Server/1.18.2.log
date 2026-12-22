@@ -1,0 +1,30 @@
+[18:06:48] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[18:06:48] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[18:06:49] [Worker-Main-1/INFO]: Loaded 7 recipes
+[18:06:49] [Server thread/INFO]: Starting minecraft server version 1.18.2
+[18:06:49] [Server thread/INFO]: Loading properties
+[18:06:49] [Server thread/INFO]: This server is running Paper version git-Paper-388 (MC: 1.18.2) (Implementing API version 1.18.2-R0.1-SNAPSHOT) (Git: fc9ee65 on ver/1.18.2)
+[18:06:49] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:06:49] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:06:49] [Server thread/INFO]: Default game type: SURVIVAL
+[18:06:49] [Server thread/INFO]: Generating keypair
+[18:06:49] [Server thread/INFO]: Starting Minecraft server on *:56121
+[18:06:49] [Server thread/INFO]: Using epoll channel type
+[18:06:49] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[18:06:49] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[18:06:50] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:06:50] [Server thread/INFO]: Preparing level "world"
+[18:06:54] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[18:06:54] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[18:06:54] [Server thread/INFO]: Time elapsed: 98 ms
+[18:06:54] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[18:06:54] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[18:06:54] [Server thread/INFO]: Time elapsed: 211 ms
+[18:06:54] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[18:06:54] [Server thread/INFO]: Time elapsed: 58 ms
+[18:06:54] [Server thread/INFO]: Starting GS4 status listener
+[18:06:54] [Server thread/INFO]: Thread Query Listener started
+[18:06:54] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[18:06:54] [Server thread/INFO]: JMX monitoring enabled
+[18:06:54] [Server thread/INFO]: Running delayed init tasks
+[18:06:54] [Server thread/INFO]: Done (4.607s)! For help, type "help"

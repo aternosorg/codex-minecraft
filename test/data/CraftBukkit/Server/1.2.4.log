@@ -1,0 +1,20 @@
+2026-12-21 23:06:06 [INFO] Starting minecraft server version 1.2.4
+2026-12-21 23:06:06 [INFO] Loading properties
+2026-12-21 23:06:06 [INFO] Starting Minecraft server on *:55087
+2026-12-21 23:06:06 [INFO] This server is running CraftBukkit version git-Bukkit-1.2.4-R1.0-b2126jnks (MC: 1.2.4) (Implementing API version 1.2.4-R1.0)
+2026-12-21 23:06:06 [WARNING] Failed to load ban list: java.io.FileNotFoundException: banned-players.txt (No such file or directory)
+2026-12-21 23:06:06 [WARNING] Failed to load ip ban list: java.io.FileNotFoundException: banned-ips.txt (No such file or directory)
+2026-12-21 23:06:06 [WARNING] Failed to load operators list: java.io.FileNotFoundException: ops.txt (No such file or directory)
+2026-12-21 23:06:06 [WARNING] Failed to load white-list: java.io.FileNotFoundException: white-list.txt (No such file or directory)
+2026-12-21 23:06:06 [INFO] Preparing level "world"
+2026-12-21 23:06:06 [INFO] Default game type: 0
+2026-12-21 23:06:06 [WARNING] Could not get information about this CraftBukkit version; perhaps you are running a custom one?: IOException
+2026-12-21 23:06:06 [WARNING] Could not get latest artifact information: IOException
+2026-12-21 23:06:06 [INFO] Preparing start region for level 0 (Seed: 9181122778792235298)
+2026-12-21 23:06:07 [INFO] Preparing spawn area: 44%
+2026-12-21 23:06:08 [INFO] Preparing start region for level 1 (Seed: 9181122778792235298)
+2026-12-21 23:06:08 [INFO] Preparing spawn area: 0%
+2026-12-21 23:06:09 [INFO] Preparing spawn area: 40%
+2026-12-21 23:06:10 [INFO] Preparing start region for level 2 (Seed: 9181122778792235298)
+2026-12-21 23:06:10 [INFO] Preparing spawn area: 32%
+2026-12-21 23:06:11 [INFO] Done (4.465s)! For help, type "help" or "?"

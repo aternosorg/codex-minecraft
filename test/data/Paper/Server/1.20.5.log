@@ -1,0 +1,41 @@
+[22:09:11] [Paper Plugin Remapper Thread - 1/INFO]: [ReobfServer] Remapping server...
+[22:09:14] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[22:09:14] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[22:09:14] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[22:09:14] [ServerMain/INFO]: No existing world data, creating new world
+[22:09:14] [ServerMain/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:09:14] [ServerMain/INFO]: Loaded 1175 recipes
+[22:09:15] [ServerMain/INFO]: Loaded 1276 advancements
+[22:09:15] [Server thread/INFO]: Starting minecraft server version 1.20.5
+[22:09:15] [Server thread/INFO]: Loading properties
+[22:09:15] [Paper Plugin Remapper Thread - 1/INFO]: [ReobfServer] Done remapping server in 3739ms.
+[22:09:15] [Server thread/INFO]: This server is running Paper version git-Paper-22 (MC: 1.20.5) (Implementing API version 1.20.5-R0.1-SNAPSHOT) (Git: 8f7ac62)
+[22:09:15] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[22:09:15] [Server thread/INFO]: Using 4 threads for Netty based IO
+[22:09:16] [Server thread/WARN]: [!] The timings profiler has been enabled but has been scheduled for removal from Paper in the future.
+    We recommend installing the spark profiler as a replacement: https://spark.lucko.me/
+    For more information please visit: https://github.com/PaperMC/Paper/issues/8948
+[22:09:16] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 1 worker threads, and gen parallelism of 1 threads
+[22:09:16] [Server thread/INFO]: Default game type: SURVIVAL
+[22:09:16] [Server thread/INFO]: Generating keypair
+[22:09:16] [Server thread/INFO]: Starting Minecraft server on *:55087
+[22:09:16] [Server thread/INFO]: Using epoll channel type
+[22:09:16] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[22:09:16] [Server thread/INFO]: Paper: Using OpenSSL 3.0.x (Linux x86_64) cipher from Velocity.
+[22:09:16] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[22:09:16] [Server thread/INFO]: Preparing level "world"
+[22:09:16] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:09:21] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:09:21] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:09:21] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[22:09:35] [Server thread/INFO]: Time elapsed: 13383 ms
+[22:09:35] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[22:09:39] [Server thread/INFO]: Time elapsed: 4308 ms
+[22:09:39] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[22:09:40] [Server thread/INFO]: Time elapsed: 858 ms
+[22:09:40] [Server thread/INFO]: Starting GS4 status listener
+[22:09:40] [Server thread/INFO]: Thread Query Listener started
+[22:09:40] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[22:09:40] [Server thread/INFO]: JMX monitoring enabled
+[22:09:40] [Server thread/INFO]: Running delayed init tasks
+[22:09:40] [Server thread/INFO]: Done (25.074s)! For help, type "help"

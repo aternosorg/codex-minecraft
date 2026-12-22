@@ -1,0 +1,28 @@
+[23:12:34] [Server thread/INFO]: Starting minecraft server version 1.7.2
+[23:12:34] [Server thread/INFO]: Loading properties
+[23:12:34] [Server thread/INFO]: Default game type: SURVIVAL
+[23:12:34] [Server thread/INFO]: Generating keypair
+[23:12:34] [Server thread/INFO]: Starting Minecraft server on *:55087
+[23:12:34] [Server thread/INFO]: This server is running CraftBukkit version git-Bukkit-1.6.4-R2.0-49-g5a2dda2-b2957jnks (MC: 1.7.2) (Implementing API version 1.7.2-R0.1-SNAPSHOT)
+[23:12:35] [Server thread/INFO]: Preparing level "world"
+[23:12:35] [Server thread/INFO]: Preparing start region for level 0 (Seed: 7874940908045014304)
+[23:12:35] [Thread-7/WARN]: Exception in thread "Thread-7" 
+[23:12:35] [Thread-7/WARN]: org.bukkit.craftbukkit.libs.com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:180)
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:755)
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:694)
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.v1_7_R1.updater.BukkitDLUpdaterService.fetchArtifact(BukkitDLUpdaterService.java:53)
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.v1_7_R1.updater.BukkitDLUpdaterService.getArtifact(BukkitDLUpdaterService.java:30)
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.v1_7_R1.updater.AutoUpdater$1.run(AutoUpdater.java:77)
+[23:12:35] [Thread-7/WARN]: Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.expect(JsonReader.java:339)
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.beginObject(JsonReader.java:322)
+[23:12:35] [Thread-7/WARN]: 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:168)
+[23:12:35] [Thread-7/WARN]: 	... 5 more
+[23:12:36] [Server thread/INFO]: Preparing spawn area: 37%
+[23:12:37] [Server thread/INFO]: Preparing spawn area: 74%
+[23:12:37] [Server thread/INFO]: Preparing start region for level 1 (Seed: 7874940908045014304)
+[23:12:38] [Server thread/INFO]: Preparing spawn area: 59%
+[23:12:39] [Server thread/INFO]: Preparing start region for level 2 (Seed: 7874940908045014304)
+[23:12:39] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[23:12:39] [Server thread/INFO]: Done (4.908s)! For help, type "help" or "?"

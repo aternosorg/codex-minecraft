@@ -1,0 +1,21 @@
+[23:27:54] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[23:27:55] [ServerMain/INFO]: No existing world data, creating new world
+[23:27:55] [ServerMain/INFO]: Loaded 1337 recipes
+[23:27:55] [ServerMain/INFO]: Loaded 1448 advancements
+[23:27:55] [Server thread/INFO]: Starting minecraft server version 1.21.3
+[23:27:55] [Server thread/INFO]: Loading properties
+[23:27:55] [Server thread/INFO]: Default game type: SURVIVAL
+[23:27:55] [Server thread/INFO]: Generating keypair
+[23:27:55] [Server thread/INFO]: Starting Minecraft server on *:12808
+[23:27:55] [Server thread/INFO]: Using epoll channel type
+[23:27:55] [Server thread/INFO]: Preparing level "world"
+[23:27:59] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:27:59] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:28:00] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:28:00] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:28:01] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:28:01] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:28:02] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:28:02] [Worker-Main-1/INFO]: Preparing spawn area: 6%
+[23:28:02] [Server thread/INFO]: Time elapsed: 3130 ms
+[23:28:02] [Server thread/INFO]: Done (7.142s)! For help, type "help"

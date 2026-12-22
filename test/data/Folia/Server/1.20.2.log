@@ -1,0 +1,30 @@
+[21:29:12] [ServerMain/INFO]: Environment: Environment[accountsHost=https://api.mojang.com, sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21:29:12] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[21:29:13] [ServerMain/INFO]: Loaded 7 recipes
+[21:29:13] [Server thread/INFO]: Starting minecraft server version 1.20.2
+[21:29:13] [Server thread/INFO]: Loading properties
+[21:29:13] [Server thread/INFO]: This server is running Folia version git-Folia-20 (MC: 1.20.2) (Implementing API version 1.20.2-R0.1-SNAPSHOT) (Git: 1e5e215)
+[21:29:13] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:29:13] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:29:14] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 1 worker threads, and gen parallelism of 1 threads
+[21:29:14] [Server thread/WARN]: [!] The timings system cannot be enabled on Folia, and has been scheduled for removal from Paper in the future.
+    We recommend installing the spark profiler as a replacement: https://spark.lucko.me/
+    For more information please visit: https://github.com/PaperMC/Paper/issues/8948
+[21:29:14] [Server thread/INFO]: [io.papermc.paper.threadedregions.TickRegions] Regionised ticking is enabled with 1 tick threads
+[21:29:14] [Server thread/INFO]: Default game type: SURVIVAL
+[21:29:14] [Server thread/INFO]: Generating keypair
+[21:29:14] [Server thread/INFO]: Starting Minecraft server on *:12808
+[21:29:14] [Server thread/INFO]: Using epoll channel type
+[21:29:14] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[21:29:14] [Server thread/INFO]: Paper: Using OpenSSL 3.0.x (Linux x86_64) cipher from Velocity.
+[21:29:14] [Server thread/INFO]: Preparing level "world"
+[21:29:14] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[21:29:14] [Server thread/INFO]: Time elapsed: 4 ms
+[21:29:14] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[21:29:14] [Server thread/INFO]: Time elapsed: 2 ms
+[21:29:14] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[21:29:14] [Server thread/INFO]: Time elapsed: 1 ms
+[21:29:14] [Server thread/INFO]: Starting GS4 status listener
+[21:29:14] [Server thread/INFO]: Thread Query Listener started
+[21:29:14] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[21:29:14] [Server thread/INFO]: Done (0.979s)! For help, type "help"

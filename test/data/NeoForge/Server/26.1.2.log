@@ -1,0 +1,49 @@
+[21:59:59] [main/INFO]: JVM Uptime at startup: 254ms
+[21:59:59] [main/INFO]: Starting FancyModLoader version 11.0.15 (DEDICATED_SERVER in PROD)
+[21:59:59] [main/INFO]: Game directory: /server
+[21:59:59] [main/INFO]: Found 2 early service jars (out of 67) in 8ms
+[21:59:59] [main/INFO]: Loading FML Early Services:
+[21:59:59] [main/INFO]:  - libraries/net/neoforged/fancymodloader/earlydisplay/11.0.15/earlydisplay-11.0.15.jar
+[21:59:59] [main/INFO]:  - libraries/net/neoforged/fancymodloader/loader/11.0.15/loader-11.0.15.jar
+[21:59:59] [main/INFO]: Not loading early display in headless mode.
+[21:59:59] [main/INFO]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[21:59:59] [main/INFO]: Found mod file "minecraft-server-patched-26.1.2.130.jar" [locator: game locator, reader: mod manifest]
+[21:59:59] [main/INFO]: Found mod file "neoforge-26.1.2.130-universal.jar" [locator: game locator, reader: mod manifest]
+[22:00:00] [main/INFO]: Found 2 dependencies adding them to mods collection
+[22:00:00] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-26.1.2.130-universal.jar, locator: jarinjar, reader: mod manifest]
+[22:00:00] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-26.1.2.130.jar" [parent: neoforge-26.1.2.130-universal.jar, locator: jarinjar, reader: mod manifest]
+[22:00:00] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 26.1.2 (minecraft)
+		NeoForge 26.1.2.130 (neoforge)
+[22:00:00] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/server/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=FML Env=SERVER
+[22:00:00] [main/INFO]: Loading FML Plugins:
+[22:00:00] [main/INFO]:  - ~libraries/net/neoforged/neoforge/26.1.2.130/neoforge-26.1.2.130-universal.jar > net.neoforged.neoforge-coremods-26.1.2.130.jar
+[22:00:00] [main/INFO]: Building game content classloader:
+ - minecraft (jar(~libraries/net/neoforged/minecraft-server-patched/26.1.2.130/minecraft-server-patched-26.1.2.130.jar))
+ - mixinextras.neoforge (jar(~libraries/net/neoforged/neoforge/26.1.2.130/neoforge-26.1.2.130-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (jar(~libraries/net/neoforged/neoforge/26.1.2.130/neoforge-26.1.2.130-universal.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+[22:00:00] [main/INFO]: Built game content classloader in 17ms
+[22:00:00] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[22:00:02] [modloading-worker-0/INFO]: NeoForge mod loading, version 26.1.2.130, for MC 26.1.2
+[22:00:03] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[22:00:03] [Worker-Main-1/INFO]: No existing world data, creating new world
+[22:00:04] [main/INFO]: Loaded 1515 recipes
+[22:00:04] [main/INFO]: Loaded 1617 advancements
+[22:00:04] [main/INFO]: Loaded 0 recipe priority overrides
+[22:00:04] [Server thread/INFO]: Starting json RPC server on 0.0.0.0:9900
+[22:00:04] [Server thread/INFO]: Json-RPC Management connection listening on 0.0.0.0:9900
+[22:00:04] [Server thread/INFO]: Starting minecraft server version 26.1.2
+[22:00:04] [Server thread/INFO]: Loading properties
+[22:00:04] [Server thread/INFO]: Default game type: SURVIVAL
+[22:00:04] [Server thread/INFO]: Generating keypair
+[22:00:04] [Server thread/INFO]: Starting Minecraft server on *:55087
+[22:00:04] [Server thread/INFO]: Preparing level "world"
+[22:00:04] [Server thread/INFO]: Selecting global world spawn...
+[22:00:09] [Server thread/INFO]: Loading 0 persistent chunks...
+[22:00:09] [Server thread/INFO]: Preparing spawn area: 100%
+[22:00:09] [Server thread/INFO]: Time elapsed: 4792 ms
+[22:00:09] [Server thread/INFO]: Done (5.098s)! For help, type "help"

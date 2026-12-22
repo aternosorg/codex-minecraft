@@ -1,0 +1,53 @@
+[23:23:41] [ServerMain/INFO]: Building unoptimized datafixer
+[23:23:41] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[23:23:42] [ServerMain/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[23:23:42] [ServerMain/INFO]: Loaded 7 recipes
+[23:23:42] [ServerMain/INFO]: Loaded 1179 advancements
+[23:23:42] [Server thread/INFO]: Starting minecraft server version 1.19.2
+[23:23:42] [Server thread/INFO]: Loading properties
+[23:23:42] [Server thread/INFO]: Default game type: SURVIVAL
+[23:23:42] [Server thread/INFO]: Generating keypair
+[23:23:42] [Server thread/INFO]: Starting Minecraft server on *:55087
+[23:23:42] [Server thread/INFO]: Using epoll channel type
+[23:23:42] [Server thread/INFO]: Preparing level "world"
+[23:23:48] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:23:49] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:49] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:49] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:50] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:50] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:51] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:51] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:52] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:52] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:53] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:53] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:54] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:54] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:55] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:55] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:56] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:56] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:57] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:57] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:58] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:58] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:59] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:23:59] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:01] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:01] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:02] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:02] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:03] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:03] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:04] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:04] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:24:05] [Worker-Main-1/INFO]: Preparing spawn area: 9%
+[23:24:05] [Worker-Main-1/INFO]: Preparing spawn area: 19%
+[23:24:06] [Worker-Main-1/INFO]: Preparing spawn area: 42%
+[23:24:07] [Worker-Main-1/INFO]: Preparing spawn area: 66%
+[23:24:07] [Worker-Main-1/INFO]: Preparing spawn area: 83%
+[23:24:08] [Server thread/INFO]: Time elapsed: 19658 ms
+[23:24:08] [Server thread/INFO]: Done (25.605s)! For help, type "help"

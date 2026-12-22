@@ -12,6 +12,9 @@
         <testsuite name="logs">
             <directory>test/tests/Logs/</directory>
         </testsuite>
+        <testsuite name="detection">
+            <directory>test/tests/Detection/</directory>
+        </testsuite>
         <testsuite name="translator">
             <directory>test/tests/Translator/</directory>
         </testsuite>
