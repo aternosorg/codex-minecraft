@@ -11,6 +11,7 @@ use Aternos\Codex\Log\DetectableLogInterface;
 use Aternos\Codex\Minecraft\Log\Type\ClientLogTypeInterface;
 use Aternos\Codex\Minecraft\Log\Type\ContentLogTypeInterface;
 use Aternos\Codex\Minecraft\Log\Type\CrashReportLogTypeInterface;
+use Aternos\Codex\Minecraft\Log\Type\LogType;
 use Aternos\Codex\Minecraft\Log\Type\NetworkProtocolErrorReportLogTypeInterface;
 use Aternos\Codex\Minecraft\Log\Type\ProxyLogTypeInterface;
 use Aternos\Codex\Minecraft\Log\Type\ServerLogTypeInterface;
@@ -81,19 +82,27 @@ class MinecraftLog extends AnalysableLog implements DetectableLogInterface
     }
 
     /**
+     * @return LogType|null
+     */
+    public function getType(): ?LogType
+    {
+        return match (true) {
+            $this instanceof ServerLogTypeInterface => LogType::SERVER,
+            $this instanceof ClientLogTypeInterface => LogType::CLIENT,
+            $this instanceof ProxyLogTypeInterface => LogType::PROXY,
+            $this instanceof CrashReportLogTypeInterface => LogType::CRASH_REPORT,
+            $this instanceof NetworkProtocolErrorReportLogTypeInterface => LogType::NETWORK_PROTOCOL_ERROR_REPORT,
+            $this instanceof ContentLogTypeInterface => LogType::CONTENT,
+            default => null
+        };
+    }
+
+    /**
      * @return string|null
      */
     public function getTypeId(): ?string
     {
-        return match (true) {
-            $this instanceof ServerLogTypeInterface => "server",
-            $this instanceof ClientLogTypeInterface => "client",
-            $this instanceof ProxyLogTypeInterface => "proxy",
-            $this instanceof CrashReportLogTypeInterface => "crash-report",
-            $this instanceof NetworkProtocolErrorReportLogTypeInterface => "network-protocol-error-report",
-            $this instanceof ContentLogTypeInterface => "content",
-            default => null
-        };
+        return $this->getType()?->value;
     }
 
     /**
