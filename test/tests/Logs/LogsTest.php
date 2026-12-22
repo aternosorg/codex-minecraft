@@ -7,12 +7,10 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 /**
- * Detects, parses and analyses every log directly in the folder of its software in test/data
- * and compares the result with the JSON file next to it.
+ * Detects, parses and analyses every log in test/data and compares the result with the JSON file next to it.
  *
  * Every log is its own data set named after its path below test/data,
  * so a new log is tested without generating a test method for it.
- * Logs of a normal start have no JSON file, see DetectionTest.
  */
 class LogsTest extends TestCase
 {
@@ -21,7 +19,7 @@ class LogsTest extends TestCase
      */
     public static function provideLogPaths(): Generator
     {
-        foreach (TestLog::getAnalysisLogs() as $testLog) {
+        foreach (TestLog::getAll() as $testLog) {
             yield $testLog->getLogPath() => [$testLog->getLogPath()];
         }
     }

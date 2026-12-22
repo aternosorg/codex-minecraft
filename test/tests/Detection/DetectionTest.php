@@ -2,13 +2,12 @@
 
 namespace Aternos\Codex\Minecraft\Test\Detection;
 
-use Aternos\Codex\Minecraft\Test\Logs\TestLog;
 use Generator;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 /**
- * Detects and analyses the logs of normal starts in test/data/<Software>/<Type>/<version>.log.
+ * Detects and analyses the logs of normal starts in test/start-logs/<Software>/<Type>/<version>.log.
  *
  * The path of a log says what has to be detected,
  * e.g. "Fabric/Server/1.21.4.log" is a FabricServerLog of version 1.21.4.
@@ -20,8 +19,8 @@ class DetectionTest extends TestCase
      */
     public static function provideStartLogPaths(): Generator
     {
-        foreach (TestLog::getStartLogs() as $testLog) {
-            yield $testLog->getLogPath() => [$testLog->getLogPath()];
+        foreach (StartLog::getAll() as $startLog) {
+            yield $startLog->getLogPath() => [$startLog->getLogPath()];
         }
     }
 
@@ -36,7 +35,7 @@ class DetectionTest extends TestCase
         [$software, $type, $fileName] = explode("/", $logPath);
         $version = basename($fileName, ".log");
 
-        $log = new TestLog($logPath)->getParsedLog();
+        $log = new StartLog($logPath)->getParsedLog();
         $analysis = $log->analyse();
 
         // Logs of old versions have their own class, e.g. OldVanillaServerLog
