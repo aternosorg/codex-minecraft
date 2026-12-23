@@ -14,7 +14,8 @@ use Aternos\Codex\Minecraft\Translator\Translator;
  * The plain "Attempted to load class ... for invalid dist DEDICATED_SERVER" line is not matched on its own,
  * because it is also logged for skipped client mixins and caught class scans, which are harmless.
  *
- * Used by Forge and NeoForge, which print the "Loading errors encountered" block in slightly different formats.
+ * NeoForge has its own NeoForgeClientOnlyModProblem. Its format is still matched here, because Arclight also exists
+ * for NeoForge and is always analysed with the Forge problems.
  */
 class ForgeClientOnlyModProblem extends ForgeModProblem
 {
@@ -22,7 +23,7 @@ class ForgeClientOnlyModProblem extends ForgeModProblem
      * Matches the cause line Forge prints below the failing mod in a "Loading errors encountered" block, e.g.
      * "§7java.lang.RuntimeException: Attempted to load class X for invalid dist DEDICATED_SERVER" or
      * "§7java.lang.UnsupportedOperationException: Attempting to load a clientside only mod [EMF] on the server, refusing"
-     * NeoForge indents it instead: "\t  java.lang.RuntimeException: Attempted to load class X for invalid dist DEDICATED_SERVER"
+     * Arclight on NeoForge indents it instead: "\t  java.lang.RuntimeException: Attempted to load class X for invalid dist DEDICATED_SERVER"
      */
     public const string CLIENT_ONLY_CAUSE = '\h*(?:§7)?(?:[\w.$]+: )*(?:Attempted to load class (?<className>\S+) for invalid dist DEDICATED_SERVER|Attempting to load a clientside only mod)';
 
@@ -40,7 +41,7 @@ class ForgeClientOnlyModProblem extends ForgeModProblem
     /**
      * Matches the failing mod and the cause line below it, e.g. on Forge
      * "Backpacked (backpacked) has failed to load correctly" followed by CLIENT_ONLY_CAUSE,
-     * or on NeoForge "\t- Controlify (controlify) has failed to load correctly" followed by CLIENT_ONLY_CAUSE
+     * or on Arclight for NeoForge "\t- Controlify (controlify) has failed to load correctly" followed by CLIENT_ONLY_CAUSE
      *
      * The crash report in the log repeats the line with a label in front of it,
      * which is not part of the name: "\tFailure message: Backpacked (backpacked) has failed to load correctly"

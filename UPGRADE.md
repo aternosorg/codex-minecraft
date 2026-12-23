@@ -3,6 +3,16 @@
 Classes that were renamed or moved, by release.
 Replace the old fully qualified class names with the new ones.
 
+## 8.0.0: own problems for NeoForge
+
+NeoForge logs no longer use the problem classes of Forge.
+The old classes still exist and are used for Forge logs, so this only matters for code that looks for them in the analysis of NeoForge logs.
+
+| Class in NeoForge logs before | Class in NeoForge logs now |
+|---|---|
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeClientOnlyModProblem` |
+| `Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem` | `Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeMixinApplyProblem` |
+
 ## 7.0.0: outliers and software-neutral folders
 
 | Old class | New class |

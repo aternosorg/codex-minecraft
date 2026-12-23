@@ -14,7 +14,7 @@ use Aternos\Codex\Parser\PatternParser;
 abstract class ForgeLog extends VanillaLog
 {
     /**
-     * Start of an INFO line from the main thread, used by the Forge and NeoForge detectors.
+     * Start of an INFO line from the main thread.
      * Usually the level is in the thread bracket, in newer versions followed by the logger:
      *   [12:00:00] [main/INFO]:
      *   [12:00:00] [main/INFO] [cpw.mods.modlauncher.Launcher/]:
@@ -24,7 +24,7 @@ abstract class ForgeLog extends VanillaLog
     public const string MAIN_INFO_PREFIX = '^\[[^\]]+\] \[main(?:\/INFO\](?: \[[^\]]+\])?|\] \[[^\]]+\/INFO\]): ';
 
     /**
-     * Matches the Java version in the start line of ModLauncher, which is used by Forge since 1.13 and by NeoForge.
+     * Matches the Java version in the start line of ModLauncher, which is used by Forge since 1.13.
      * The version of ModLauncher is optional and can contain "-" and "+", the part "by <vendor>" is missing in old versions:
      *   [12:00:00] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 8.1.3+8.1.3+main-8.1.x.c94d18ec starting: java version 1.8.0_514 by Temurin
      *   [12:00:00] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher starting: java version 1.8.0_514
