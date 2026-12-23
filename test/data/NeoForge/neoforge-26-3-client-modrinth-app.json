@@ -417,15 +417,27 @@
         "information": [
             {
                 "message": "Minecraft version: 26.3",
-                "counter": 1,
+                "counter": 2,
                 "entry": {
                     "level": 6,
                     "time": null,
-                    "prefix": "[23:15:26] [modloading-worker-0] [net.neoforged.neoforge.common.NeoForgeMod\/INFO]:",
+                    "prefix": "[23:15:20] [ForkJoinPool.commonPool-worker-1] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/INFO]:",
                     "lines": [
                         {
-                            "number": 33,
-                            "content": "[23:15:26] [modloading-worker-0] [net.neoforged.neoforge.common.NeoForgeMod\/INFO]: NeoForge mod loading, version 26.3.0.103, for MC 26.3"
+                            "number": 17,
+                            "content": "[23:15:20] [ForkJoinPool.commonPool-worker-1] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/INFO]: Mod List:"
+                        },
+                        {
+                            "number": 18,
+                            "content": "\t\tName Version (Mod Id)"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\t\tMinecraft 26.3 (minecraft)"
+                        },
+                        {
+                            "number": 20,
+                            "content": "\t\tNeoForge **.**.**.** (neoforge)"
                         }
                     ]
                 },

@@ -1,0 +1,344 @@
+{
+    "id": "neoforge\/server",
+    "name": "NeoForge",
+    "type": "Server Log",
+    "version": "26.3",
+    "title": "NeoForge 26.3 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.550] [main\/INFO] [net.neoforged.fml.startup.Entrypoint\/]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[23Dez.2026 11:46:59.550] [main\/INFO] [net.neoforged.fml.startup.Entrypoint\/]: JVM Uptime at startup: 35ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.553] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[23Dez.2026 11:46:59.553] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in PROD)"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.553] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[23Dez.2026 11:46:59.553] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Game directory: \/server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.573] [main\/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[23Dez.2026 11:46:59.573] [main\/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery\/]: Found 2 early service jars (out of 67) in 8ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.574] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[23Dez.2026 11:46:59.574] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Loading FML Early Services:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.574] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[23Dez.2026 11:46:59.574] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:  - libraries\/net\/neoforged\/fancymodloader\/loader\/12.0.17\/loader-12.0.17.jar"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.574] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[23Dez.2026 11:46:59.574] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:  - libraries\/net\/neoforged\/fancymodloader\/earlydisplay\/12.0.17\/earlydisplay-12.0.17.jar"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.576] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[23Dez.2026 11:46:59.576] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]: Not loading early display in headless mode."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.582] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[23Dez.2026 11:46:59.582] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator\/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.666] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[23Dez.2026 11:46:59.666] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator\/]: Found 2 dependencies adding them to mods collection"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.667] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[23Dez.2026 11:46:59.667] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]: "
+                },
+                {
+                    "number": 12,
+                    "content": "     Mod List:"
+                },
+                {
+                    "number": 13,
+                    "content": "\t\tName Version (Mod Id)"
+                },
+                {
+                    "number": 14,
+                    "content": ""
+                },
+                {
+                    "number": 15,
+                    "content": "\t\tMinecraft 26.3 (minecraft)"
+                },
+                {
+                    "number": 16,
+                    "content": "\t\tNeoForge 26.3.0.119 (neoforge)"
+                },
+                {
+                    "number": 17,
+                    "content": "\t\tTest TESTA 1.0.0 (testa)"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.671] [main\/ERROR] [net.neoforged.fml.loading.ModSorter\/LOADING]:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "[23Dez.2026 11:46:59.671] [main\/ERROR] [net.neoforged.fml.loading.ModSorter\/LOADING]: Missing or unsupported mandatory dependencies:"
+                },
+                {
+                    "number": 19,
+                    "content": "\tMod ID: 'testb', Requested by: 'testa', Expected range: '[1.0,)', Actual version: '[MISSING]'"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.681] [main\/ERROR] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[23Dez.2026 11:46:59.681] [main\/ERROR] [net.neoforged.fml.loading.FMLLoader\/]: Mod testa requires testb 1.0 or above"
+                },
+                {
+                    "number": 21,
+                    "content": "Currently, testb is not installed"
+                },
+                {
+                    "number": 22,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.681] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[23Dez.2026 11:46:59.681] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Closing FML Loader 5286c33a"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.688] [main\/INFO] [net.neoforged.fml.ModLoader\/]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[23Dez.2026 11:46:59.688] [main\/INFO] [net.neoforged.fml.ModLoader\/]: Clearing ModLoader"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:59.689] [main\/ERROR] [net.neoforged.fml.startup.Entrypoint\/]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[23Dez.2026 11:46:59.689] [main\/ERROR] [net.neoforged.fml.startup.Entrypoint\/]: Failed to start FML: net.neoforged.fml.ModLoadingException: Loading errors encountered:"
+                },
+                {
+                    "number": 26,
+                    "content": "\t- Mod testa requires testb 1.0 or above"
+                },
+                {
+                    "number": 27,
+                    "content": "\t  Currently, testb is not installed"
+                },
+                {
+                    "number": 28,
+                    "content": "\t  "
+                },
+                {
+                    "number": 29,
+                    "content": ""
+                },
+                {
+                    "number": 30,
+                    "content": "\tat net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:363)"
+                },
+                {
+                    "number": 31,
+                    "content": "\tat net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65)"
+                },
+                {
+                    "number": 32,
+                    "content": "\tat net.neoforged.fml.startup.Server.main(Server.java:17)"
+                },
+                {
+                    "number": 33,
+                    "content": ""
+                },
+                {
+                    "number": 34,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [],
+        "information": [
+            {
+                "message": "Minecraft version: 26.3",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[23Dez.2026 11:46:59.667] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
+                    "lines": [
+                        {
+                            "number": 11,
+                            "content": "[23Dez.2026 11:46:59.667] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]: "
+                        },
+                        {
+                            "number": 12,
+                            "content": "     Mod List:"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\t\tName Version (Mod Id)"
+                        },
+                        {
+                            "number": 14,
+                            "content": ""
+                        },
+                        {
+                            "number": 15,
+                            "content": "\t\tMinecraft 26.3 (minecraft)"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\t\tNeoForge 26.3.0.119 (neoforge)"
+                        },
+                        {
+                            "number": 17,
+                            "content": "\t\tTest TESTA 1.0.0 (testa)"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "26.3"
+            },
+            {
+                "message": "NeoForge version: 26.3.0.119",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[23Dez.2026 11:46:59.667] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
+                    "lines": [
+                        {
+                            "number": 11,
+                            "content": "[23Dez.2026 11:46:59.667] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]: "
+                        },
+                        {
+                            "number": 12,
+                            "content": "     Mod List:"
+                        },
+                        {
+                            "number": 13,
+                            "content": "\t\tName Version (Mod Id)"
+                        },
+                        {
+                            "number": 14,
+                            "content": ""
+                        },
+                        {
+                            "number": 15,
+                            "content": "\t\tMinecraft 26.3 (minecraft)"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\t\tNeoForge 26.3.0.119 (neoforge)"
+                        },
+                        {
+                            "number": 17,
+                            "content": "\t\tTest TESTA 1.0.0 (testa)"
+                        }
+                    ]
+                },
+                "label": "NeoForge version",
+                "value": "26.3.0.119"
+            }
+        ]
+    }
+}

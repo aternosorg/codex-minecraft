@@ -1379,15 +1379,39 @@
         "information": [
             {
                 "message": "Minecraft version: 26.1",
-                "counter": 1,
+                "counter": 2,
                 "entry": {
                     "level": 6,
                     "time": null,
-                    "prefix": "[30Mar2026 12:21:06.790] [modloading-worker-0\/INFO] [net.neoforged.neoforge.common.NeoForgeMod\/NEOFORGE-MOD]:",
+                    "prefix": "[30Mar2026 12:21:03.973] [ForkJoinPool.commonPool-worker-15\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
                     "lines": [
                         {
-                            "number": 43,
-                            "content": "[30Mar2026 12:21:06.790] [modloading-worker-0\/INFO] [net.neoforged.neoforge.common.NeoForgeMod\/NEOFORGE-MOD]: NeoForge mod loading, version 26.1.0.1-beta, for MC 26.1"
+                            "number": 13,
+                            "content": "[30Mar2026 12:21:03.973] [ForkJoinPool.commonPool-worker-15\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:"
+                        },
+                        {
+                            "number": 14,
+                            "content": "     Mod List:"
+                        },
+                        {
+                            "number": 15,
+                            "content": "\t\tName Version (Mod Id)"
+                        },
+                        {
+                            "number": 16,
+                            "content": ""
+                        },
+                        {
+                            "number": 17,
+                            "content": "\t\tmclo.gs 3.1.2-SNAPSHOT (mclogs)"
+                        },
+                        {
+                            "number": 18,
+                            "content": "\t\tMinecraft 26.1 (minecraft)"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\t\tNeoForge **.**.**.**-beta (neoforge)"
                         }
                     ]
                 },

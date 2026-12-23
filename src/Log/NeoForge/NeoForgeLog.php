@@ -15,6 +15,14 @@ use Aternos\Codex\Parser\PatternParser;
 abstract class NeoForgeLog extends VanillaLog
 {
     /**
+     * Matches the start line of FancyModLoader up to the side, which is CLIENT or DEDICATED_SERVER.
+     * It is logged since NeoForge 1.21.9, which no longer uses ModLauncher, and before the mods are loaded:
+     *   [23Dez.2026 11:46:59.553] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in PROD)
+     *   [23:15:17] [main] [net.neoforged.fml.loading.FMLLoader/INFO]: Starting FancyModLoader version 12.0.12 (CLIENT in PROD)
+     */
+    protected const string FANCY_MOD_LOADER_START = ForgeLog::MAIN_INFO_PREFIX . 'Starting FancyModLoader version \S+ \(';
+
+    /**
      * Same entry format as Forge, see ForgeLog::$pattern.
      */
     protected static string $pattern = '/^(\[(?:\S+ )?(?:[0-9]{2}:?){3}(?:\.[0-9]+)?\] (?:\[[^\]\/]+\] )?\[[^\]]+\/(\w+)\](?: \[([^\]]+)\])?:).*$/';
