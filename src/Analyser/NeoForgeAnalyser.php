@@ -8,9 +8,14 @@ use Aternos\Codex\Minecraft\Analysis\Information\NeoForge\NeoForgeVersionInforma
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeBukkitPluginProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeFabricModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeForgeModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeInvalidModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyVersionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeOptiFineProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeQuiltModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaModOutOfMemoryErrorProblem;
 
@@ -28,5 +33,10 @@ class NeoForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(NeoForgeFabricModProblem::class);
         $this->addPossibleInsightClass(NeoForgeModDependencyProblem::class);
         $this->addPossibleInsightClass(NeoForgeModDependencyVersionProblem::class);
+        $this->addPossibleInsightClass(NeoForgeForgeModProblem::class);
+        $this->addPossibleInsightClass(NeoForgeQuiltModProblem::class);
+        $this->addPossibleInsightClass(NeoForgeBukkitPluginProblem::class);
+        $this->addPossibleInsightClass(NeoForgeOptiFineProblem::class);
+        $this->addPossibleInsightClass(NeoForgeInvalidModFileProblem::class);
     }
 }

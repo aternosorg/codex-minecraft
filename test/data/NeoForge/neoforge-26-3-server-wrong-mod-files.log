@@ -1,0 +1,57 @@
+[23Dez.2026 14:13:18.879] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 113ms
+[23Dez.2026 14:13:18.887] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in PROD)
+[23Dez.2026 14:13:18.887] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: /server
+[23Dez.2026 14:13:18.921] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 72) in 14ms
+[23Dez.2026 14:13:18.922] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[23Dez.2026 14:13:18.922] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/loader/12.0.17/loader-12.0.17.jar
+[23Dez.2026 14:13:18.922] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/earlydisplay/12.0.17/earlydisplay-12.0.17.jar
+[23Dez.2026 14:13:18.926] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[23Dez.2026 14:13:18.938] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[23Dez.2026 14:13:19.114] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File mods/testforge.jar is for Minecraft Forge or an older version of NeoForge, and cannot be loaded
+[23Dez.2026 14:13:19.115] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File mods/testoldforge.jar is for an old version of Minecraft Forge and cannot be loaded
+[23Dez.2026 14:13:19.115] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File mods/testoptifine.jar is an incompatible version of OptiFine
+[23Dez.2026 14:13:19.116] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File mods/testplain.jar is not a valid mod file
+[23Dez.2026 14:13:19.116] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File mods/testplugin.jar is a Bukkit or Bukkit-implementor (Spigot, Paper, etc.) plugin and cannot be loaded
+[23Dez.2026 14:13:19.117] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File mods/testquilt.jar is a Quilt mod and cannot be loaded
+[23Dez.2026 14:13:19.192] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[23Dez.2026 14:13:19.193] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 26.3 (minecraft)
+		NeoForge 26.3.0.119 (neoforge)
+[23Dez.2026 14:13:19.219] [main/WARN] [net.neoforged.fml.loading.FMLLoader/]: File mods/testforge.jar is for Minecraft Forge or an older version of NeoForge, and cannot be loaded
+[23Dez.2026 14:13:19.219] [main/WARN] [net.neoforged.fml.loading.FMLLoader/]: File mods/testoldforge.jar is for an old version of Minecraft Forge and cannot be loaded
+[23Dez.2026 14:13:19.220] [main/WARN] [net.neoforged.fml.loading.FMLLoader/]: File mods/testoptifine.jar is an incompatible version of OptiFine
+[23Dez.2026 14:13:19.220] [main/WARN] [net.neoforged.fml.loading.FMLLoader/]: File mods/testplain.jar is not a valid mod file
+[23Dez.2026 14:13:19.220] [main/WARN] [net.neoforged.fml.loading.FMLLoader/]: File mods/testplugin.jar is a Bukkit or Bukkit-implementor (Spigot, Paper, etc.) plugin and cannot be loaded
+[23Dez.2026 14:13:19.220] [main/WARN] [net.neoforged.fml.loading.FMLLoader/]: File mods/testquilt.jar is a Quilt mod and cannot be loaded
+[23Dez.2026 14:13:19.316] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/server/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=SERVER
+[23Dez.2026 14:13:19.340] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[23Dez.2026 14:13:19.340] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - ~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar > net.neoforged.neoforge-coremods-26.3.0.119.jar
+[23Dez.2026 14:13:19.420] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+ - minecraft (jar(~libraries/net/neoforged/minecraft-server-patched/26.3.0.119/minecraft-server-patched-26.3.0.119.jar))
+ - mixinextras.neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+[23Dez.2026 14:13:19.438] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 23ms
+[23Dez.2026 14:13:20.551] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[23Dez.2026 14:13:27.707] [modloading-worker-1/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.3.0.119, for MC 26.3
+[23Dez.2026 14:13:28.337] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.VersionChecker/]: No mods enabled for version check
+[23Dez.2026 14:13:28.414] [main/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader/LOADING]: Mods loaded with 6 issues
+[23Dez.2026 14:13:28.414] [main/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader/LOADING]: fml.modloadingissue.brokenfile.minecraft_forge [[]]
+[23Dez.2026 14:13:28.414] [main/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader/LOADING]: fml.modloadingissue.brokenfile.oldforge [[]]
+[23Dez.2026 14:13:28.414] [main/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader/LOADING]: fml.modloadingissue.brokenfile.optifine [[]]
+[23Dez.2026 14:13:28.415] [main/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader/LOADING]: fml.modloadingissue.brokenfile.unknown [[]]
+[23Dez.2026 14:13:28.415] [main/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader/LOADING]: fml.modloadingissue.brokenfile.bukkit [[]]
+[23Dez.2026 14:13:28.415] [main/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader/LOADING]: fml.modloadingissue.brokenfile.quilt [[]]
+[23Dez.2026 14:13:28.433] [main/INFO] [com.mojang.authlib.services.MinecraftServicesDiscoveryService/]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[23Dez.2026 14:13:29.757] [Worker-Main-15/INFO] [net.minecraft.server.Main/]: No existing world data, creating new world
+[23Dez.2026 14:13:30.794] [Worker-Main-16/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1866 advancements
+[23Dez.2026 14:13:30.941] [main/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[23Dez.2026 14:13:31.030] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 26.3
+[23Dez.2026 14:13:31.030] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[23Dez.2026 14:13:31.031] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[23Dez.2026 14:13:31.031] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[23Dez.2026 14:13:31.090] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:35804
+[14:13:35] [Server thread/INFO]: Successfully initialized permission handler neoforge:default_handler

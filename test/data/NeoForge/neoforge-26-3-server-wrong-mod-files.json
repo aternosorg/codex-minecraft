@@ -1,0 +1,786 @@
+{
+    "id": "neoforge\/server",
+    "name": "NeoForge",
+    "type": "Server Log",
+    "version": "26.3",
+    "title": "NeoForge 26.3 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.879] [main\/INFO] [net.neoforged.fml.startup.Entrypoint\/]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[23Dez.2026 14:13:18.879] [main\/INFO] [net.neoforged.fml.startup.Entrypoint\/]: JVM Uptime at startup: 113ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.887] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[23Dez.2026 14:13:18.887] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in PROD)"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.887] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[23Dez.2026 14:13:18.887] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Game directory: \/server"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.921] [main\/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[23Dez.2026 14:13:18.921] [main\/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery\/]: Found 2 early service jars (out of 72) in 14ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.922] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[23Dez.2026 14:13:18.922] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Loading FML Early Services:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.922] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[23Dez.2026 14:13:18.922] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:  - libraries\/net\/neoforged\/fancymodloader\/loader\/12.0.17\/loader-12.0.17.jar"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.922] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[23Dez.2026 14:13:18.922] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:  - libraries\/net\/neoforged\/fancymodloader\/earlydisplay\/12.0.17\/earlydisplay-12.0.17.jar"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.926] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[23Dez.2026 14:13:18.926] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]: Not loading early display in headless mode."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:18.938] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[23Dez.2026 14:13:18.938] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator\/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production."
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.114] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[23Dez.2026 14:13:19.114] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testforge.jar is for Minecraft Forge or an older version of NeoForge, and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testoldforge.jar is for an old version of Minecraft Forge and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 12,
+                    "content": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testoptifine.jar is an incompatible version of OptiFine"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testplain.jar is not a valid mod file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testplugin.jar is a Bukkit or Bukkit-implementor (Spigot, Paper, etc.) plugin and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.117] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "[23Dez.2026 14:13:19.117] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testquilt.jar is a Quilt mod and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.192] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "[23Dez.2026 14:13:19.192] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator\/]: Found 2 dependencies adding them to mods collection"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.193] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "[23Dez.2026 14:13:19.193] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]: "
+                },
+                {
+                    "number": 18,
+                    "content": "     Mod List:"
+                },
+                {
+                    "number": 19,
+                    "content": "\t\tName Version (Mod Id)"
+                },
+                {
+                    "number": 20,
+                    "content": ""
+                },
+                {
+                    "number": 21,
+                    "content": "\t\tMinecraft 26.3 (minecraft)"
+                },
+                {
+                    "number": 22,
+                    "content": "\t\tNeoForge 26.3.0.119 (neoforge)"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.219] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "[23Dez.2026 14:13:19.219] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]: File mods\/testforge.jar is for Minecraft Forge or an older version of NeoForge, and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.219] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "[23Dez.2026 14:13:19.219] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]: File mods\/testoldforge.jar is for an old version of Minecraft Forge and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]: File mods\/testoptifine.jar is an incompatible version of OptiFine"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 26,
+                    "content": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]: File mods\/testplain.jar is not a valid mod file"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 27,
+                    "content": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]: File mods\/testplugin.jar is a Bukkit or Bukkit-implementor (Spigot, Paper, etc.) plugin and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 28,
+                    "content": "[23Dez.2026 14:13:19.220] [main\/WARN] [net.neoforged.fml.loading.FMLLoader\/]: File mods\/testquilt.jar is a Quilt mod and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.316] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 29,
+                    "content": "[23Dez.2026 14:13:19.316] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:\/server\/libraries\/net\/fabricmc\/sponge-mixin\/0.17.5+mixin.0.8.7\/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.340] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 30,
+                    "content": "[23Dez.2026 14:13:19.340] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Loading FML Plugins:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.340] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "[23Dez.2026 14:13:19.340] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:  - ~libraries\/net\/neoforged\/neoforge\/26.3.0.119\/neoforge-26.3.0.119-universal.jar > net.neoforged.neoforge-coremods-26.3.0.119.jar"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.420] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "[23Dez.2026 14:13:19.420] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Building game content classloader:"
+                },
+                {
+                    "number": 33,
+                    "content": " - minecraft (jar(~libraries\/net\/neoforged\/minecraft-server-patched\/26.3.0.119\/minecraft-server-patched-26.3.0.119.jar))"
+                },
+                {
+                    "number": 34,
+                    "content": " - mixinextras.neoforge (jar(~libraries\/net\/neoforged\/neoforge\/26.3.0.119\/neoforge-26.3.0.119-universal.jar > mixinextras-neoforge-0.5.5.jar))"
+                },
+                {
+                    "number": 35,
+                    "content": " - neoforge (jar(~libraries\/net\/neoforged\/neoforge\/26.3.0.119\/neoforge-26.3.0.119-universal.jar))"
+                },
+                {
+                    "number": 36,
+                    "content": " - net.neoforged.fml.generated (empty(VirtualJar\/net.neoforged.fml.generated))"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:19.438] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]:",
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "[23Dez.2026 14:13:19.438] [main\/INFO] [net.neoforged.fml.loading.FMLLoader\/]: Built game content classloader in 23ms"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:20.551] [main\/INFO] [MixinExtras|Service\/]:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "[23Dez.2026 14:13:20.551] [main\/INFO] [MixinExtras|Service\/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5)."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:27.707] [modloading-worker-1\/INFO] [net.neoforged.neoforge.common.NeoForgeMod\/NEOFORGE-MOD]:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "[23Dez.2026 14:13:27.707] [modloading-worker-1\/INFO] [net.neoforged.neoforge.common.NeoForgeMod\/NEOFORGE-MOD]: NeoForge mod loading, version 26.3.0.119, for MC 26.3"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.337] [modloading-worker-0\/INFO] [net.neoforged.neoforge.common.VersionChecker\/]:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "[23Dez.2026 14:13:28.337] [modloading-worker-0\/INFO] [net.neoforged.neoforge.common.VersionChecker\/]: No mods enabled for version check"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: Mods loaded with 6 issues"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: fml.modloadingissue.brokenfile.minecraft_forge [[]]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: fml.modloadingissue.brokenfile.oldforge [[]]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 44,
+                    "content": "[23Dez.2026 14:13:28.414] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: fml.modloadingissue.brokenfile.optifine [[]]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.415] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "[23Dez.2026 14:13:28.415] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: fml.modloadingissue.brokenfile.unknown [[]]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.415] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "[23Dez.2026 14:13:28.415] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: fml.modloadingissue.brokenfile.bukkit [[]]"
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.415] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "[23Dez.2026 14:13:28.415] [main\/WARN] [net.neoforged.neoforge.server.loading.ServerModLoader\/LOADING]: fml.modloadingissue.brokenfile.quilt [[]]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:28.433] [main\/INFO] [com.mojang.authlib.services.MinecraftServicesDiscoveryService\/]:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "[23Dez.2026 14:13:28.433] [main\/INFO] [com.mojang.authlib.services.MinecraftServicesDiscoveryService\/]: Environment: Environment[discoveryUrl=https:\/\/discovery.minecraftservices.com\/minecraft\/client, name=PROD]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:29.757] [Worker-Main-15\/INFO] [net.minecraft.server.Main\/]:",
+            "lines": [
+                {
+                    "number": 49,
+                    "content": "[23Dez.2026 14:13:29.757] [Worker-Main-15\/INFO] [net.minecraft.server.Main\/]: No existing world data, creating new world"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:30.794] [Worker-Main-16\/INFO] [net.minecraft.advancements.AdvancementTree\/]:",
+            "lines": [
+                {
+                    "number": 50,
+                    "content": "[23Dez.2026 14:13:30.794] [Worker-Main-16\/INFO] [net.minecraft.advancements.AdvancementTree\/]: Loaded 1866 advancements"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:30.941] [main\/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager\/]:",
+            "lines": [
+                {
+                    "number": 51,
+                    "content": "[23Dez.2026 14:13:30.941] [main\/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager\/]: Loaded 0 recipe priority overrides"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:31.030] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 52,
+                    "content": "[23Dez.2026 14:13:31.030] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Starting minecraft server version 26.3"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:31.030] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 53,
+                    "content": "[23Dez.2026 14:13:31.030] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Loading properties"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:31.031] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 54,
+                    "content": "[23Dez.2026 14:13:31.031] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Default game type: SURVIVAL"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:31.031] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]:",
+            "lines": [
+                {
+                    "number": 55,
+                    "content": "[23Dez.2026 14:13:31.031] [Server thread\/INFO] [net.minecraft.server.MinecraftServer\/]: Generating keypair"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 14:13:31.090] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]:",
+            "lines": [
+                {
+                    "number": 56,
+                    "content": "[23Dez.2026 14:13:31.090] [Server thread\/INFO] [net.minecraft.server.dedicated.DedicatedServer\/]: Starting Minecraft server on *:35804"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[14:13:35] [Server thread\/INFO]:",
+            "lines": [
+                {
+                    "number": 57,
+                    "content": "[14:13:35] [Server thread\/INFO]: Successfully initialized permission handler neoforge:default_handler"
+                },
+                {
+                    "number": 58,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The file 'testforge.jar' in the mods folder is a mod for Forge or an older version of NeoForge and is ignored by NeoForge.",
+                "counter": 2,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.114] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+                    "lines": [
+                        {
+                            "number": 10,
+                            "content": "[23Dez.2026 14:13:19.114] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testforge.jar is for Minecraft Forge or an older version of NeoForge, and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file 'mods\/testforge.jar'."
+                    },
+                    {
+                        "message": "Install the NeoForge version of the mod 'testforge.jar' instead, if there is one."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testoldforge.jar' in the mods folder is a mod for Forge or an older version of NeoForge and is ignored by NeoForge.",
+                "counter": 2,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+                    "lines": [
+                        {
+                            "number": 11,
+                            "content": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testoldforge.jar is for an old version of Minecraft Forge and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file 'mods\/testoldforge.jar'."
+                    },
+                    {
+                        "message": "Install the NeoForge version of the mod 'testoldforge.jar' instead, if there is one."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testoptifine.jar' in the mods folder is a version of OptiFine that is not compatible with NeoForge.",
+                "counter": 2,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+                    "lines": [
+                        {
+                            "number": 12,
+                            "content": "[23Dez.2026 14:13:19.115] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testoptifine.jar is an incompatible version of OptiFine"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file 'mods\/testoptifine.jar'."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testplain.jar' in the mods folder is not a valid mod file.",
+                "counter": 2,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+                    "lines": [
+                        {
+                            "number": 13,
+                            "content": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testplain.jar is not a valid mod file"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file 'mods\/testplain.jar'."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testplugin.jar' in the mods folder is a plugin for Bukkit, Spigot or Paper and is ignored by NeoForge.",
+                "counter": 2,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+                    "lines": [
+                        {
+                            "number": 14,
+                            "content": "[23Dez.2026 14:13:19.116] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testplugin.jar is a Bukkit or Bukkit-implementor (Spigot, Paper, etc.) plugin and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file 'mods\/testplugin.jar'."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testquilt.jar' in the mods folder is a Quilt mod and is ignored by NeoForge.",
+                "counter": 2,
+                "entry": {
+                    "level": 4,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.117] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+                    "lines": [
+                        {
+                            "number": 15,
+                            "content": "[23Dez.2026 14:13:19.117] [main\/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Skipping jar. File mods\/testquilt.jar is a Quilt mod and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file 'mods\/testquilt.jar'."
+                    },
+                    {
+                        "message": "Install the NeoForge version of the mod 'testquilt.jar' instead, if there is one."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 26.3",
+                "counter": 3,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.193] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
+                    "lines": [
+                        {
+                            "number": 17,
+                            "content": "[23Dez.2026 14:13:19.193] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]: "
+                        },
+                        {
+                            "number": 18,
+                            "content": "     Mod List:"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\t\tName Version (Mod Id)"
+                        },
+                        {
+                            "number": 20,
+                            "content": ""
+                        },
+                        {
+                            "number": 21,
+                            "content": "\t\tMinecraft 26.3 (minecraft)"
+                        },
+                        {
+                            "number": 22,
+                            "content": "\t\tNeoForge 26.3.0.119 (neoforge)"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "26.3"
+            },
+            {
+                "message": "NeoForge version: 26.3.0.119",
+                "counter": 2,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[23Dez.2026 14:13:19.193] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]:",
+                    "lines": [
+                        {
+                            "number": 17,
+                            "content": "[23Dez.2026 14:13:19.193] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/]: "
+                        },
+                        {
+                            "number": 18,
+                            "content": "     Mod List:"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\t\tName Version (Mod Id)"
+                        },
+                        {
+                            "number": 20,
+                            "content": ""
+                        },
+                        {
+                            "number": 21,
+                            "content": "\t\tMinecraft 26.3 (minecraft)"
+                        },
+                        {
+                            "number": 22,
+                            "content": "\t\tNeoForge 26.3.0.119 (neoforge)"
+                        }
+                    ]
+                },
+                "label": "NeoForge version",
+                "value": "26.3.0.119"
+            }
+        ]
+    }
+}
