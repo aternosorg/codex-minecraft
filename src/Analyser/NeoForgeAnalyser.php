@@ -8,6 +8,8 @@ use Aternos\Codex\Minecraft\Analysis\Information\NeoForge\NeoForgeVersionInforma
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModFatalProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModJavaVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeFabricModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyVersionProblem;
@@ -25,6 +27,8 @@ class NeoForgeAnalyser extends VanillaAnalyser
         $this->addPossibleInsightClass(NeoForgeJavaVersionInformation::class);
         $this->addPossibleInsightClass(ForgeClientOnlyModProblem::class);
         $this->addPossibleInsightClass(ForgeMixinApplyProblem::class);
+        $this->addPossibleInsightClass(ForgeModFatalProblem::class);
+        $this->addPossibleInsightClass(ForgeModJavaVersionProblem::class);
         $this->addPossibleInsightClass(NeoForgeFabricModProblem::class);
         $this->addPossibleInsightClass(NeoForgeModDependencyProblem::class);
         $this->addPossibleInsightClass(NeoForgeModDependencyVersionProblem::class);

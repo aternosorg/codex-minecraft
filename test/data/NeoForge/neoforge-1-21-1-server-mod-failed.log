@@ -1,0 +1,37 @@
+[23Dez.2026 13:43:38.728] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.242, --fml.fmlVersion, 4.0.43, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, nogui]
+[23Dez.2026 13:43:38.730] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1
+[23Dez.2026 13:43:38.730] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.3
+[23Dez.2026 13:43:38.773] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[23Dez.2026 13:43:38.795] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2373!/ Service=ModLauncher Env=SERVER
+[23Dez.2026 13:43:38.963] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.1-20240808.144430-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.1.242:server]
+[23Dez.2026 13:43:38.973] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.242-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries/net/neoforged/neoforge/21.1.242/neoforge-21.1.242-universal.jar]], reader: mod manifest]
+[23Dez.2026 13:43:38.975] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "testa-1.0.0.jar" [locator: {mods folder locator at /server/mods}, reader: mod manifest]
+[23Dez.2026 13:43:39.030] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[23Dez.2026 13:43:39.031] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.242-universal.jar, locator: jarinjar, reader: mod manifest]
+[23Dez.2026 13:43:39.031] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.242.jar" [parent: neoforge-21.1.242-universal.jar, locator: jarinjar, reader: mod manifest]
+[23Dez.2026 13:43:39.031] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.242 (neoforge)
+		Test TESTA 1.0.0 (testa)
+[23Dez.2026 13:43:39.296] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[23Dez.2026 13:43:40.247] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[23Dez.2026 13:43:42.558] [modloading-worker-0/ERROR] [net.neoforged.fml.javafmlmod.FMLModContainer/LOADING]: Failed to create mod instance. ModID: testa, class testmod.testa.Main
+java.lang.IllegalStateException: Test failure in the constructor
+	at TRANSFORMER/testa@1.0.0/testmod.testa.Main.<init>(Main.java:4) ~[testa-1.0.0.jar%23120!/:?]
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+[23Dez.2026 13:43:42.566] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.242, for MC 1.21.1
+[23Dez.2026 13:43:42.641] [main/FATAL] [net.neoforged.fml.ModLoader/LOADING]: Failed to wait for future Mod Construction, 1 errors found
+[23Dez.2026 13:43:42.961] [main/ERROR] [net.minecraft.CrashReport/]: Negative index in crash report handler (0/18)
+[23Dez.2026 13:43:42.969] [main/FATAL] [net.neoforged.neoforge.common.NeoForgeMod/]: Preparing crash report with UUID 0a47108c-4020-45e5-b12d-dc3cf208040a
+[23Dez.2026 13:43:42.969] [main/FATAL] [net.neoforged.neoforge.server.loading.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-23_13.43.42-fml.txt
+[23Dez.2026 13:43:42.970] [main/FATAL] [net.neoforged.neoforge.common.NeoForgeMod/]: Preparing crash report with UUID 493f7497-e8a4-455d-a2ff-fad92e9febfc
+[23Dez.2026 13:43:42.970] [main/ERROR] [net.minecraft.server.Main/FATAL]: Failed to start the minecraft server
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Test TESTA (testa) has failed to load correctly
+	  java.lang.IllegalStateException: Test failure in the constructor
+
+	at MC-BOOTSTRAP/fml_loader@4.0.43/net.neoforged.fml.ModLoader.waitForFuture(ModLoader.java:281) ~[loader-4.0.43.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.43/net.neoforged.fml.ModLoader.dispatchParallelTask(ModLoader.java:244) ~[loader-4.0.43.jar%2359!/:4.0]

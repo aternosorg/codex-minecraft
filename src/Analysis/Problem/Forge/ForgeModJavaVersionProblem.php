@@ -38,13 +38,15 @@ class ForgeModJavaVersionProblem extends ForgeModProblem
      * §7java.lang.UnsupportedClassVersionError: testmod/testa/Main has been compiled by a more recent version of the Java Runtime (class file version 69.0), this version of the Java Runtime only recognizes class file versions up to 61.0
      *
      * The mod is named in the exception, in the list of errors and in the crash report ("Failure message: …").
+     * NeoForge adds the mod ID and lists the errors with a dash, both are not part of the name:
+     * "\t- Test TESTA (testa) has class loading errors"
      *
      * @inheritDoc
      */
     public static function getPatterns(): array
     {
         return [
-            '/(?:^\h*|ModLoadingException: |Failure message: )(?<mod>[^:\n]+?) has class loading errors\n\h*(?:§7)?(?:[\w.$]+\.)?UnsupportedClassVersionError: [^\n]+ \(class file version (?<version>\d+)\.\d+\)/m'
+            '/(?:^\h*(?:- )?|ModLoadingException: |Failure message: )(?<mod>[^:\n]+?)(?: \([a-z0-9_]+\))? has class loading errors\n\h*(?:§7)?(?:[\w.$]+\.)?UnsupportedClassVersionError: [^\n]+ \(class file version (?<version>\d+)\.\d+\)/m'
         ];
     }
 
