@@ -3,7 +3,7 @@
 Classes that were renamed or moved, by release.
 Replace the old fully qualified class names with the new ones.
 
-## 7.1.0: own problems for NeoForge
+## 8.0.0: own problems for NeoForge
 
 NeoForge logs no longer use the problem classes of Forge.
 The old classes still exist and are used for Forge logs, so this only matters for code that looks for them in the analysis of NeoForge logs.
