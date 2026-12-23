@@ -1,0 +1,33 @@
+[23Dez.2026 11:46:59.550] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 35ms
+[23Dez.2026 11:46:59.553] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in PROD)
+[23Dez.2026 11:46:59.553] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: /server
+[23Dez.2026 11:46:59.573] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 67) in 8ms
+[23Dez.2026 11:46:59.574] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[23Dez.2026 11:46:59.574] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/loader/12.0.17/loader-12.0.17.jar
+[23Dez.2026 11:46:59.574] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/earlydisplay/12.0.17/earlydisplay-12.0.17.jar
+[23Dez.2026 11:46:59.576] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[23Dez.2026 11:46:59.582] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[23Dez.2026 11:46:59.666] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[23Dez.2026 11:46:59.667] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 26.3 (minecraft)
+		NeoForge 26.3.0.119 (neoforge)
+		Test TESTA 1.0.0 (testa)
+[23Dez.2026 11:46:59.671] [main/ERROR] [net.neoforged.fml.loading.ModSorter/LOADING]: Missing or unsupported mandatory dependencies:
+	Mod ID: 'testb', Requested by: 'testa', Expected range: '[1.0,)', Actual version: '[MISSING]'
+[23Dez.2026 11:46:59.681] [main/ERROR] [net.neoforged.fml.loading.FMLLoader/]: Mod testa requires testb 1.0 or above
+Currently, testb is not installed
+
+[23Dez.2026 11:46:59.681] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Closing FML Loader 5286c33a
+[23Dez.2026 11:46:59.688] [main/INFO] [net.neoforged.fml.ModLoader/]: Clearing ModLoader
+[23Dez.2026 11:46:59.689] [main/ERROR] [net.neoforged.fml.startup.Entrypoint/]: Failed to start FML: net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Mod testa requires testb 1.0 or above
+	  Currently, testb is not installed
+	  
+
+	at net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:363)
+	at net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65)
+	at net.neoforged.fml.startup.Server.main(Server.java:17)
+

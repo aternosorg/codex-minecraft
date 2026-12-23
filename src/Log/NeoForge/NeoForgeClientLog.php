@@ -18,7 +18,7 @@ class NeoForgeClientLog extends NeoForgeLog implements ClientLogTypeInterface
             new MultiPatternDetector()
                 ->addPattern('/' . ForgeLog::MAIN_INFO_PREFIX . 'ModLauncher running: .*--fml\.neoForgeVersion/m')
                 ->addPattern('/' . ForgeLog::MAIN_INFO_PREFIX . 'Launching target \'(fml|forge)client\' with arguments/m'),
-            new SinglePatternDetector()->setPattern('/' . ForgeLog::MAIN_INFO_PREFIX . 'Starting FancyModLoader version [0-9.]+ \(CLIENT/m'),
+            new SinglePatternDetector()->setPattern('/' . static::FANCY_MOD_LOADER_START . 'CLIENT in /m'),
         ];
     }
 }
