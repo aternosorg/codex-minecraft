@@ -1,0 +1,48 @@
+[23Dez.2026 13:43:47.920] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 37ms
+[23Dez.2026 13:43:47.925] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in PROD)
+[23Dez.2026 13:43:47.925] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: /server
+[23Dez.2026 13:43:47.946] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 67) in 8ms
+[23Dez.2026 13:43:47.946] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[23Dez.2026 13:43:47.946] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/loader/12.0.17/loader-12.0.17.jar
+[23Dez.2026 13:43:47.947] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/earlydisplay/12.0.17/earlydisplay-12.0.17.jar
+[23Dez.2026 13:43:47.949] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[23Dez.2026 13:43:47.957] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[23Dez.2026 13:43:48.065] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[23Dez.2026 13:43:48.067] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 26.3 (minecraft)
+		NeoForge 26.3.0.119 (neoforge)
+		Test TESTA 1.0.0 (testa)
+[23Dez.2026 13:43:48.118] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/server/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=SERVER
+[23Dez.2026 13:43:48.125] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[23Dez.2026 13:43:48.125] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - ~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar > net.neoforged.neoforge-coremods-26.3.0.119.jar
+[23Dez.2026 13:43:48.157] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+ - minecraft (jar(~libraries/net/neoforged/minecraft-server-patched/26.3.0.119/minecraft-server-patched-26.3.0.119.jar))
+ - mixinextras.neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - testa (jar(mods/testa-1.0.0.jar))
+[23Dez.2026 13:43:48.163] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 9ms
+[23Dez.2026 13:43:48.770] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[23Dez.2026 13:43:50.443] [main/ERROR] [net.neoforged.fml.javafmlmod.FMLModContainer/LOADING]: Failed to load class testmod.testa.Main
+java.lang.UnsupportedClassVersionError: testmod/testa/Main has been compiled by a more recent version of the Java Runtime (class file version 71.0), this version of the Java Runtime only recognizes class file versions up to 69.0
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method) ~[?:?]
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:962) ~[?:?]
+[23Dez.2026 13:43:50.447] [main/FATAL] [net.neoforged.fml.ModLoader/CORE]: Error during pre-loading phase: Test TESTA (testa) has class loading errors
+java.lang.UnsupportedClassVersionError: testmod/testa/Main has been compiled by a more recent version of the Java Runtime (class file version 71.0), this version of the Java Runtime only recognizes class file versions up to 69.0
+java.lang.UnsupportedClassVersionError: testmod/testa/Main has been compiled by a more recent version of the Java Runtime (class file version 71.0), this version of the Java Runtime only recognizes class file versions up to 69.0
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method) ~[?:?]
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:962) ~[?:?]
+[23Dez.2026 13:43:50.806] [main/ERROR] [net.minecraft.CrashReport/]: Negative index in crash report handler (0/4)
+[23Dez.2026 13:43:50.827] [main/FATAL] [net.neoforged.neoforge.server.loading.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-23_13.43.50-fml.txt
+[23Dez.2026 13:43:50.844] [main/ERROR] [net.minecraft.server.Main/FATAL]: Failed to start the minecraft server
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Test TESTA (testa) has class loading errors
+	  java.lang.UnsupportedClassVersionError: testmod/testa/Main has been compiled by a more recent version of the Java Runtime (class file version 71.0), this version of the Java Runtime only recognizes class file versions up to 69.0
+
+	at net.neoforged.fml.ModLoader.throwIfErrors(ModLoader.java:113) ~[loader-12.0.17.jar:12.0]
+	at net.neoforged.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:96) ~[loader-12.0.17.jar:12.0]
+[23Dez.2026 13:43:50.845] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Closing FML Loader 6559c89e
+[23Dez.2026 13:43:50.845] [main/INFO] [net.neoforged.fml.ModLoader/]: Clearing ModLoader

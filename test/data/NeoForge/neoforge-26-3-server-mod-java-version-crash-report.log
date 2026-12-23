@@ -1,0 +1,38 @@
+---- Minecraft Crash Report ----
+// Quite honestly, I wouldn't worry myself about that.
+
+Time: 2026-12-23 13:43:50
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: main
+Stacktrace:
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method) ~[?:?] {}
+-- Mod loading issue for: testa --
+Details:
+	Mod file: /server/mods/testa-1.0.0.jar
+	Failure message: Test TESTA (testa) has class loading errors
+		java.lang.UnsupportedClassVersionError: testmod/testa/Main has been compiled by a more recent version of the Java Runtime (class file version 71.0), this version of the Java Runtime only recognizes class file versions up to 69.0
+	Mod version: 1.0.0
+	Mod issues URL: <No issues URL found>
+	Exception message: java.lang.UnsupportedClassVersionError: testmod/testa/Main has been compiled by a more recent version of the Java Runtime (class file version 71.0), this version of the Java Runtime only recognizes class file versions up to 69.0
+Stacktrace:
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method) ~[?:?] {}
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:962) ~[?:?] {}
+
+
+-- System Details --
+Details:
+	Minecraft Version: 26.3
+	Minecraft Version ID: 26.3
+	Java Version: 25.0.5.1, Oracle Corporation
+	Mod List: 
+		minecraft-server-patched-26.3.0.119.jar           |Minecraft                     |minecraft                     |26.3                |Manifest: 93e9e9e1ada41ab77ac8f1fffce76a6c801c66cc3f2042b9a2dec8158b3b2b9e
+		neoforge-26.3.0.119-universal.jar                 |NeoForge                      |neoforge                      |26.3.0.119          |Manifest: 855cf47e39d09415d7212f4043c2ade2f2d7104615643f098b4cbb28d20a7fe1
+		testa-1.0.0.jar                                   |Test TESTA                    |testa                         |1.0.0               |Manifest: 10af855ad48f54af7cf797ddd8ad3c5e51718c3e688f31eaa6c4ebd9b5ae6751

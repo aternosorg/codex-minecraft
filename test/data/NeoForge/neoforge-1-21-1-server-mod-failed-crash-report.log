@@ -1,0 +1,40 @@
+---- Minecraft Crash Report ----
+// Why is it breaking :(
+
+Time: 2026-12-23 13:43:42
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: main
+Stacktrace:
+	at TRANSFORMER/testa@1.0.0/testmod.testa.Main.<init>(Main.java:4) ~[testa-1.0.0.jar%23120!/:?] {re:classloading}
+-- Mod loading issue for: testa --
+Details:
+	Mod file: /server/mods/testa-1.0.0.jar
+	Failure message: Test TESTA (testa) has failed to load correctly
+		java.lang.IllegalStateException: Test failure in the constructor
+	Mod version: 1.0.0
+	Mod issues URL: <No issues URL found>
+	Exception message: java.lang.IllegalStateException: Test failure in the constructor
+Stacktrace:
+	at TRANSFORMER/testa@1.0.0/testmod.testa.Main.<init>(Main.java:4) ~[testa-1.0.0.jar%23120!/:?] {re:classloading}
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?] {}
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Java Version: 21.0.13.1, Homebrew
+	ModLauncher: 11.0.5+main.901c6ea8
+	Mod List: 
+		server-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE
+		neoforge-21.1.242-universal.jar                   |NeoForge                      |neoforge                      |21.1.242            |Manifest: NOSIGNATURE
+		testa-1.0.0.jar                                   |Test TESTA                    |testa                         |1.0.0               |Manifest: NOSIGNATURE
+	NeoForge: 21.1.242
