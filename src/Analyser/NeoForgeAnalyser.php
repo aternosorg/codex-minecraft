@@ -8,8 +8,8 @@ use Aternos\Codex\Minecraft\Analysis\Information\NeoForge\NeoForgeVersionInforma
 use Aternos\Codex\Minecraft\Analysis\Information\Vanilla\VanillaVersionInformation;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeClientOnlyModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeMixinApplyProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeBukkitPluginProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeFabricModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeBukkitPluginProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeForgeModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeInvalidModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyProblem;

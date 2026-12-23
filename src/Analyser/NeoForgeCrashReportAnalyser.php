@@ -3,8 +3,8 @@
 namespace Aternos\Codex\Minecraft\Analyser;
 
 use Aternos\Codex\Minecraft\Analysis\Information\NeoForge\NeoForgeVersionInformation;
-use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeBukkitPluginProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeFabricModProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeBukkitPluginProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeForgeModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeInvalidModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyProblem;
