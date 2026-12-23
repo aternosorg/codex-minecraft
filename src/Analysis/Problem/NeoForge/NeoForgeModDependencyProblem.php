@@ -2,15 +2,30 @@
 
 namespace Aternos\Codex\Minecraft\Analysis\Problem\NeoForge;
 
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModDependencyProblem;
+use Aternos\Codex\Analysis\InsightInterface;
 use Aternos\Codex\Minecraft\Analysis\Solution\Mod\ModInstallSolution;
+use Aternos\Codex\Minecraft\Translator\Translator;
 
 /**
  * A mod requires another mod that is not installed. NeoForge does not start.
  * A required mod that is installed in another version is reported by NeoForgeModDependencyVersionProblem.
  */
-class NeoForgeModDependencyProblem extends ForgeModDependencyProblem
+class NeoForgeModDependencyProblem extends NeoForgeModProblem
 {
+    protected string $dependencyName;
+
+    /**
+     * @inheritDoc
+     */
+    public function getMessage(): string
+    {
+        return Translator::getInstance()->getTranslation("mod-dependency-problem", [
+            "mod-name" => $this->getModName(),
+            // the translation has no quotes around this placeholder
+            "dependency-mod-name" => "'" . $this->getDependencyName() . "'"
+        ]);
+    }
+
     /**
      * Matches a requirement and the line below it, which says that the required mod is not installed.
      *
@@ -40,13 +55,33 @@ class NeoForgeModDependencyProblem extends ForgeModDependencyProblem
     public function setMatches(array $matches, mixed $patternKey): void
     {
         $this->modName = $matches["mod"];
-        $this->dependencyMods[] = $matches["dependency"];
+        $this->dependencyName = $matches["dependency"];
 
-        $solution = new ModInstallSolution($matches["dependency"]);
+        $solution = new ModInstallSolution($this->getDependencyName());
         // "1.0 or above" names the lowest version, "below 3.0" does not
         if (preg_match('/^\d\S*/', $matches["required"], $versionMatches)) {
             $solution->setModVersion($versionMatches[0]);
         }
         $this->addSolution($solution);
+    }
+
+    /**
+     * @return string the ID of the required mod
+     */
+    public function getDependencyName(): string
+    {
+        return $this->dependencyName;
+    }
+
+    /**
+     * A mod that requires several missing mods has one problem for each of them.
+     *
+     * @inheritDoc
+     */
+    public function isEqual(InsightInterface $insight): bool
+    {
+        return parent::isEqual($insight)
+            && $insight instanceof static
+            && $this->getDependencyName() === $insight->getDependencyName();
     }
 }

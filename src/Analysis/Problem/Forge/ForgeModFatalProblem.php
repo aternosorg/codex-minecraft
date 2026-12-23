@@ -29,7 +29,7 @@ class ForgeModFatalProblem extends ForgeModProblem
      * or a mod that failed to load on newer Forge versions:
      * Oculus (oculus) has failed to load correctly
      *
-     * NeoForge lists the errors with a dash in front of the name, which is not part of it:
+     * Arclight also exists for NeoForge, which lists the errors with a dash in front of the name that is not part of it:
      * "\t- Oculus (oculus) has failed to load correctly"
      *
      * The crash report in the log repeats the same line with a label in front of it,

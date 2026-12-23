@@ -4,7 +4,6 @@ namespace Aternos\Codex\Minecraft\Log\NeoForge;
 
 use Aternos\Codex\Detective\MultiPatternDetector;
 use Aternos\Codex\Detective\SinglePatternDetector;
-use Aternos\Codex\Minecraft\Log\Forge\ForgeLog;
 use Aternos\Codex\Minecraft\Log\Type\ClientLogTypeInterface;
 
 class NeoForgeClientLog extends NeoForgeLog implements ClientLogTypeInterface
@@ -16,8 +15,8 @@ class NeoForgeClientLog extends NeoForgeLog implements ClientLogTypeInterface
     {
         return [
             new MultiPatternDetector()
-                ->addPattern('/' . ForgeLog::MAIN_INFO_PREFIX . 'ModLauncher running: .*--fml\.neoForgeVersion/m')
-                ->addPattern('/' . ForgeLog::MAIN_INFO_PREFIX . 'Launching target \'(fml|forge)client\' with arguments/m'),
+                ->addPattern('/' . static::MAIN_INFO_PREFIX . 'ModLauncher running: .*--fml\.neoForgeVersion/m')
+                ->addPattern('/' . static::MAIN_INFO_PREFIX . 'Launching target \'(fml|forge)client\' with arguments/m'),
             new SinglePatternDetector()->setPattern('/' . static::FANCY_MOD_LOADER_START . 'CLIENT in /m'),
         ];
     }

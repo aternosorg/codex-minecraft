@@ -3,14 +3,14 @@
 namespace Aternos\Codex\Minecraft\Analyser;
 
 use Aternos\Codex\Minecraft\Analysis\Information\NeoForge\NeoForgeVersionInformation;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModFatalProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\Forge\ForgeModJavaVersionProblem;
-use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeFabricModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeBukkitPluginProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeFabricModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeForgeModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeInvalidModFileProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModDependencyVersionProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModFatalProblem;
+use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeModJavaVersionProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeOptiFineProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\NeoForge\NeoForgeQuiltModProblem;
 use Aternos\Codex\Minecraft\Analysis\Problem\Vanilla\VanillaOutOfMemoryErrorProblem;
@@ -23,8 +23,8 @@ class NeoForgeCrashReportAnalyser extends VanillaCrashReportAnalyser
         parent::__construct();
         $this->overridePossibleInsightClass(VanillaOutOfMemoryErrorProblem::class, VanillaModOutOfMemoryErrorProblem::class);
         $this->addPossibleInsightClass(NeoForgeVersionInformation::class);
-        $this->addPossibleInsightClass(ForgeModFatalProblem::class);
-        $this->addPossibleInsightClass(ForgeModJavaVersionProblem::class);
+        $this->addPossibleInsightClass(NeoForgeModFatalProblem::class);
+        $this->addPossibleInsightClass(NeoForgeModJavaVersionProblem::class);
         $this->addPossibleInsightClass(NeoForgeFabricModProblem::class);
         $this->addPossibleInsightClass(NeoForgeModDependencyProblem::class);
         $this->addPossibleInsightClass(NeoForgeModDependencyVersionProblem::class);
