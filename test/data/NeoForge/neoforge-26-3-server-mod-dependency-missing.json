@@ -255,7 +255,36 @@
         }
     ],
     "analysis": {
-        "problems": [],
+        "problems": [
+            {
+                "message": "The mod 'testa' is missing the required mod 'testb'.",
+                "counter": 2,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[23Dez.2026 11:46:59.681] [main\/ERROR] [net.neoforged.fml.loading.FMLLoader\/]:",
+                    "lines": [
+                        {
+                            "number": 20,
+                            "content": "[23Dez.2026 11:46:59.681] [main\/ERROR] [net.neoforged.fml.loading.FMLLoader\/]: Mod testa requires testb 1.0 or above"
+                        },
+                        {
+                            "number": 21,
+                            "content": "Currently, testb is not installed"
+                        },
+                        {
+                            "number": 22,
+                            "content": ""
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'testb' with version 1.0."
+                    }
+                ]
+            }
+        ],
         "information": [
             {
                 "message": "Minecraft version: 26.3",
