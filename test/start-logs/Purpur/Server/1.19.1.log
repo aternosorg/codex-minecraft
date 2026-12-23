@@ -1,0 +1,38 @@
+[22:18:32] [ServerMain/INFO]: Building unoptimized datafixer
+[22:18:32] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[22:18:32] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[22:18:33] [ServerMain/INFO]: Loaded 7 recipes
+[22:18:33] [Server thread/INFO]: Starting minecraft server version 1.19.1
+[22:18:33] [Server thread/INFO]: Loading properties
+[22:18:33] [Server thread/INFO]: This server is running Purpur version git-Purpur-1751 (MC: 1.19.1) (Implementing API version 1.19.1-R0.1-SNAPSHOT) (Git: 2f994e7 on HEAD)
+[22:18:33] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[22:18:33] [Server thread/INFO]: Using 4 threads for Netty based IO
+[22:18:34] [Server thread/INFO]: [Pufferfish] Max SIMD vector size on this system is 512 bits (int)
+[22:18:34] [Server thread/INFO]: [Pufferfish] Max SIMD vector size on this system is 512 bits (float)
+[22:18:34] [Server thread/INFO]: [Pufferfish] SIMD operations detected as functional. Will replace some operations with faster versions.
+[22:18:34] [Server thread/INFO]: Default game type: SURVIVAL
+[22:18:34] [Server thread/INFO]: Generating keypair
+[22:18:34] [Server thread/INFO]: Starting Minecraft server on *:55087
+[22:18:34] [Server thread/INFO]: Using epoll channel type
+[22:18:34] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[22:18:34] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[22:18:34] [Server thread/INFO]: [spark] Loading spark v1.10.202
+[22:18:34] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[22:18:34] [Server thread/INFO]: Preparing level "world"
+[22:18:34] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[22:18:41] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[22:18:41] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[22:18:41] [Server thread/INFO]: Time elapsed: 106 ms
+[22:18:41] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[22:18:41] [Server thread/INFO]: Time elapsed: 124 ms
+[22:18:41] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[22:18:41] [Server thread/INFO]: Time elapsed: 86 ms
+[22:18:41] [Server thread/INFO]: [spark] Enabling spark v1.10.202
+[22:18:41] [Server thread/INFO]: [spark] Using Paper ServerTickStartEvent for tick monitoring
+[22:18:41] [Server thread/INFO]: [spark] Starting background profiler...
+[22:18:42] [Server thread/INFO]: Starting GS4 status listener
+[22:18:42] [Server thread/INFO]: Thread Query Listener started
+[22:18:42] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[22:18:42] [Server thread/INFO]: JMX monitoring enabled
+[22:18:42] [Server thread/INFO]: Running delayed init tasks
+[22:18:42] [Server thread/INFO]: Done (8.218s)! For help, type "help"

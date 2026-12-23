@@ -1,0 +1,28 @@
+2026-12-21 23:12:05 [INFO] Starting minecraft server version 1.5.2
+2026-12-21 23:12:05 [INFO] Loading properties
+2026-12-21 23:12:05 [INFO] Default game type: SURVIVAL
+2026-12-21 23:12:05 [INFO] Generating keypair
+2026-12-21 23:12:05 [INFO] Starting Minecraft server on *:55087
+2026-12-21 23:12:05 [INFO] This server is running CraftBukkit version git-Bukkit-1.5.2-R1.0-b2788jnks (MC: 1.5.2) (Implementing API version 1.5.2-R1.0)
+2026-12-21 23:12:05 [INFO] Preparing level "world"
+2026-12-21 23:12:05 [INFO] Preparing start region for level 0 (Seed: 6279516761549761465)
+2026-12-21 23:12:06 [SEVERE] Exception in thread "Thread-6" 
+2026-12-21 23:12:06 [SEVERE] org.bukkit.craftbukkit.libs.com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:180)
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:755)
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:694)
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.v1_5_R3.updater.BukkitDLUpdaterService.fetchArtifact(BukkitDLUpdaterService.java:51)
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.v1_5_R3.updater.BukkitDLUpdaterService.getArtifact(BukkitDLUpdaterService.java:28)
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.v1_5_R3.updater.AutoUpdater$1.run(AutoUpdater.java:77)
+2026-12-21 23:12:06 [SEVERE] Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.expect(JsonReader.java:339)
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.beginObject(JsonReader.java:322)
+2026-12-21 23:12:06 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:168)
+2026-12-21 23:12:06 [SEVERE] 	... 5 more
+2026-12-21 23:12:06 [INFO] Preparing spawn area: 49%
+2026-12-21 23:12:07 [INFO] Preparing start region for level 1 (Seed: 6279516761549761465)
+2026-12-21 23:12:07 [INFO] Preparing spawn area: 0%
+2026-12-21 23:12:08 [INFO] Preparing spawn area: 83%
+2026-12-21 23:12:09 [INFO] Preparing start region for level 2 (Seed: 6279516761549761465)
+2026-12-21 23:12:09 [INFO] Server permissions file permissions.yml is empty, ignoring it
+2026-12-21 23:12:09 [INFO] Done (3.847s)! For help, type "help" or "?"

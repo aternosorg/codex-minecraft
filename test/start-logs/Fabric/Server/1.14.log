@@ -1,0 +1,41 @@
+[16:24:41] [main/INFO]: Loading Minecraft 1.14 with Fabric Loader 0.20.1
+[16:24:42] [main/INFO]: Loading 4 mods:
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 8
+	- minecraft 1.14
+[16:24:42] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/server/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[16:24:43] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[16:24:43] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:24:43] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:24:43] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[16:24:43] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:24:43] [Server thread/INFO]: Starting minecraft server version 1.14
+[16:24:43] [Server thread/INFO]: Loading properties
+[16:24:43] [Server thread/INFO]: Default game type: SURVIVAL
+[16:24:43] [Server thread/INFO]: Generating keypair
+[16:24:43] [Server thread/INFO]: Starting Minecraft server on *:56121
+[16:24:43] [Server thread/INFO]: Using epoll channel type
+[16:24:43] [Server thread/INFO]: Preparing level "world"
+[16:24:43] [Server thread/INFO]: Found new data pack vanilla, loading it automatically
+[16:24:43] [Server thread/INFO]: Reloading ResourceManager: Default
+[16:24:44] [Server thread/INFO]: Loaded 6 recipes
+[16:24:44] [Server thread/INFO]: Loaded 811 advancements
+[16:24:46] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[16:24:46] [Server-Worker-6/INFO]: Preparing spawn area: 0%
+[16:24:47] [Server-Worker-1/INFO]: Preparing spawn area: 3%
+[16:24:47] [Server-Worker-6/INFO]: Preparing spawn area: 12%
+[16:24:48] [Server-Worker-4/INFO]: Preparing spawn area: 15%
+[16:24:48] [Server-Worker-1/INFO]: Preparing spawn area: 26%
+[16:24:49] [Server-Worker-2/INFO]: Preparing spawn area: 33%
+[16:24:49] [Server-Worker-3/INFO]: Preparing spawn area: 37%
+[16:24:50] [Server-Worker-4/INFO]: Preparing spawn area: 44%
+[16:24:51] [Server-Worker-2/INFO]: Preparing spawn area: 54%
+[16:24:51] [Server-Worker-5/INFO]: Preparing spawn area: 62%
+[16:24:52] [Server-Worker-2/INFO]: Preparing spawn area: 68%
+[16:24:52] [Server-Worker-1/INFO]: Preparing spawn area: 75%
+[16:24:52] [Server-Worker-7/INFO]: Preparing spawn area: 84%
+[16:24:53] [Server-Worker-2/INFO]: Preparing spawn area: 90%
+[16:24:54] [Server-Worker-3/INFO]: Preparing spawn area: 94%
+[16:24:54] [Server thread/INFO]: Time elapsed: 7158 ms
+[16:24:54] [Server thread/INFO]: Done (10.380s)! For help, type "help"

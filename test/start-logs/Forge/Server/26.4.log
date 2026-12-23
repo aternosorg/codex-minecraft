@@ -1,0 +1,89 @@
+[21Dec2026 17:52:35.041] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_server, nogui]
+[21Dec2026 17:52:35.043] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 25.0.5.1+2-LTS
+[21Dec2026 17:52:35.044] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.6 starting: java version 25.0.5.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.12.122+deb13-amd64
+[21Dec2026 17:52:35.153] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_server
+[21Dec2026 17:52:35.248] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///server/libraries/org/spongepowered/mixin/0.8.7/mixin-0.8.7.jar!/ Service=ModLauncher Env=SERVER
+[21Dec2026 17:52:35.471] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[21Dec2026 17:52:35.606] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_server' with arguments [nogui]
+[21Dec2026 17:52:35.817] [main/WARN] [net.minecraft.SystemReport/]: Failed retrieving info for group hardware
+java.lang.IllegalStateException: No SystemInfoProvider found. Add oshi-core or oshi-core-ffm as a dependency, or use oshi-common alone if on Linux or NetBSD (native-free provider).
+	at SECURE-BOOTSTRAP/com.github.oshi.common@7.7.2/oshi.spi.SystemInfoFactory.create(SystemInfoFactory.java:66) ~[oshi-common-7.7.2.jar!/:7.7.2]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.SystemReport.lambda$new$4(SystemReport.java:77) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:132) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.SystemReport.<init>(SystemReport.java:77) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.CrashReport.preload(CrashReport.java:228) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.server.Main.main(Main.java:121) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@26.4-67.0.8/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:96) ~[fmlloader-26.4-67.0.8.jar:?]
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@26.4-67.0.8/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.lambda$makeService$0(CommonLaunchHandler.java:79) ~[fmlloader-26.4-67.0.8.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:84) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:104) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.run(Launcher.java:151) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.main(Launcher.java:110) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.BootstrapEntry.main(BootstrapEntry.java:17) ~[modlauncher-10.2.6.jar:?]
+	at net.minecraftforge.bootstrap@2.1.7/net.minecraftforge.bootstrap.Bootstrap.moduleMain(Bootstrap.java:188) [bootstrap-2.1.8.jar:2.1.8]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at net.minecraftforge.bootstrap.Bootstrap.bootstrapMain(Bootstrap.java:133) [bootstrap-2.1.8.jar:2.1.8]
+	at net.minecraftforge.bootstrap.Bootstrap.start(Bootstrap.java:53) [bootstrap-2.1.8.jar:2.1.8]
+	at net.minecraftforge.bootstrap.ForgeBootstrap.main(ForgeBootstrap.java:19) [bootstrap-2.1.8.jar:2.1.8]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at net.minecraftforge.bootstrap.shim.Main.main(Main.java:101) [forge-26.4-67.0.8-shim.jar:2.1.8]
+[21Dec2026 17:52:35.832] [main/WARN] [net.minecraft.SystemReport/]: Failed retrieving info for group software
+java.lang.IllegalStateException: No SystemInfoProvider found. Add oshi-core or oshi-core-ffm as a dependency, or use oshi-common alone if on Linux or NetBSD (native-free provider).
+	at SECURE-BOOTSTRAP/com.github.oshi.common@7.7.2/oshi.spi.SystemInfoFactory.create(SystemInfoFactory.java:66) ~[oshi-common-7.7.2.jar!/:7.7.2]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.SystemReport.lambda$new$5(SystemReport.java:79) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:132) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.SystemReport.<init>(SystemReport.java:79) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.CrashReport.preload(CrashReport.java:228) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.server.Main.main(Main.java:121) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@26.4-67.0.8/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:96) ~[fmlloader-26.4-67.0.8.jar:?]
+	at SECURE-BOOTSTRAP/net.minecraftforge.fmlloader@26.4-67.0.8/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.lambda$makeService$0(CommonLaunchHandler.java:79) ~[fmlloader-26.4-67.0.8.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:84) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:104) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.run(Launcher.java:151) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.Launcher.main(Launcher.java:110) ~[modlauncher-10.2.6.jar:?]
+	at SECURE-BOOTSTRAP/cpw.mods.modlauncher@10.2.6/cpw.mods.modlauncher.BootstrapEntry.main(BootstrapEntry.java:17) ~[modlauncher-10.2.6.jar:?]
+	at net.minecraftforge.bootstrap@2.1.7/net.minecraftforge.bootstrap.Bootstrap.moduleMain(Bootstrap.java:188) [bootstrap-2.1.8.jar:2.1.8]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at net.minecraftforge.bootstrap.Bootstrap.bootstrapMain(Bootstrap.java:133) [bootstrap-2.1.8.jar:2.1.8]
+	at net.minecraftforge.bootstrap.Bootstrap.start(Bootstrap.java:53) [bootstrap-2.1.8.jar:2.1.8]
+	at net.minecraftforge.bootstrap.ForgeBootstrap.main(ForgeBootstrap.java:19) [bootstrap-2.1.8.jar:2.1.8]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at net.minecraftforge.bootstrap.shim.Main.main(Main.java:101) [forge-26.4-67.0.8-shim.jar:2.1.8]
+[21Dec2026 17:52:38.929] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 67.0.8, for MC 26.4 with MCP 20261208.100910
+[21Dec2026 17:52:38.930] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v67.0.8 Initialized
+[21Dec2026 17:52:38.935] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
+[21Dec2026 17:52:39.057] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[21Dec2026 17:52:39.265] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: BETA Current: 67.0.8 Target: 67.0.8
+[21Dec2026 17:52:39.513] [main/INFO] [com.mojang.authlib.services.MinecraftServicesDiscoveryService/]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[21Dec2026 17:52:39.529] [main/INFO] [net.minecraft.server.jsonrpc.JsonRpc/]: Starting json RPC server on 0.0.0.0:9900
+[21Dec2026 17:52:39.598] [main/INFO] [net.minecraft.server.jsonrpc.ManagementServer/]: Json-RPC Management connection listening on 0.0.0.0:9900
+[21Dec2026 17:52:39.924] [Worker-Main-3/INFO] [net.minecraft.server.Main/]: No existing world data, creating new world
+[21Dec2026 17:52:39.925] [Worker-Main-3/WARN] [net.minecraft.server.dedicated.DedicatedServerProperties/]: Failed to parse level-type default, defaulting to minecraft:normal
+[21Dec2026 17:52:40.491] [Worker-Main-6/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1919 advancements
+[21Dec2026 17:52:40.594] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 26.4
+[21Dec2026 17:52:40.594] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[21Dec2026 17:52:40.594] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[21Dec2026 17:52:40.594] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:56121
+[21Dec2026 17:52:40.641] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/forge-server.toml is not correct. Correcting
+[21Dec2026 17:52:40.642] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SynchronizedConfig{DataHolder:{}}. 
+[21Dec2026 17:52:40.642] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[21Dec2026 17:52:40.642] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[21Dec2026 17:52:40.642] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[21Dec2026 17:52:40.642] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[21Dec2026 17:52:40.642] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[21Dec2026 17:52:40.647] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[21Dec2026 17:52:40.744] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Selecting global world spawn...
+[21Dec2026 17:52:42.465] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Loading 0 persistent chunks...
+[21Dec2026 17:52:42.466] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Preparing spawn area: 100%
+[21Dec2026 17:52:42.467] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Time elapsed: 1723 ms
+[21Dec2026 17:52:42.467] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (1.828s)! For help, type "help"

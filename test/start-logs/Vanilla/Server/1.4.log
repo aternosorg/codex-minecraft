@@ -1,0 +1,12 @@
+2026-12-21 19:30:00 [INFO] Starting minecraft server version 1.4
+2026-12-21 19:30:00 [INFO] Loading properties
+2026-12-21 19:30:00 [INFO] Default game type: SURVIVAL
+2026-12-21 19:30:00 [INFO] Generating keypair
+2026-12-21 19:30:00 [INFO] Starting Minecraft server on *:56121
+2026-12-21 19:30:00 [WARNING] Failed to load operators list: java.io.FileNotFoundException: ./ops.txt (No such file or directory)
+2026-12-21 19:30:00 [WARNING] Failed to load white-list: java.io.FileNotFoundException: ./white-list.txt (No such file or directory)
+2026-12-21 19:30:00 [INFO] Preparing level "world"
+2026-12-21 19:30:01 [INFO] Preparing start region for level 0
+2026-12-21 19:30:02 [INFO] Preparing spawn area: 38%
+2026-12-21 19:30:03 [INFO] Preparing spawn area: 76%
+2026-12-21 19:30:03 [INFO] Done (2.658s)! For help, type "help" or "?"

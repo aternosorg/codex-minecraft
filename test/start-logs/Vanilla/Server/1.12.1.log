@@ -1,0 +1,12 @@
+[19:17:33] [Server thread/INFO]: Starting minecraft server version 1.12.1
+[19:17:33] [Server thread/INFO]: Loading properties
+[19:17:33] [Server thread/INFO]: Default game type: SURVIVAL
+[19:17:33] [Server thread/INFO]: Generating keypair
+[19:17:33] [Server thread/INFO]: Starting Minecraft server on *:56121
+[19:17:33] [Server thread/INFO]: Using epoll channel type
+[19:17:33] [Server thread/INFO]: Preparing level "world"
+[19:17:33] [Server thread/INFO]: Loaded 488 advancements
+[19:17:33] [Server thread/INFO]: Preparing start region for level 0
+[19:17:34] [Server thread/INFO]: Preparing spawn area: 36%
+[19:17:35] [Server thread/INFO]: Preparing spawn area: 73%
+[19:17:36] [Server thread/INFO]: Done (2.955s)! For help, type "help" or "?"

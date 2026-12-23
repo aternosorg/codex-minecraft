@@ -1,0 +1,56 @@
+[20:42:09] [main/INFO]: Loading Minecraft 1.20 with Fabric Loader 0.20.1
+[20:42:09] [main/INFO]: Loading 4 mods:
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 17
+	- minecraft 1.20
+[20:42:09] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/server/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[20:42:11] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[20:42:11] [main/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[20:42:11] [main/INFO]: Loaded 7 recipes
+[20:42:11] [main/INFO]: Loaded 1271 advancements
+[20:42:11] [Server thread/INFO]: Starting minecraft server version 1.20
+[20:42:11] [Server thread/INFO]: Loading properties
+[20:42:11] [Server thread/INFO]: Default game type: SURVIVAL
+[20:42:11] [Server thread/INFO]: Generating keypair
+[20:42:11] [Server thread/INFO]: Starting Minecraft server on *:55087
+[20:42:11] [Server thread/INFO]: Using epoll channel type
+[20:42:11] [Server thread/INFO]: Preparing level "world"
+[20:42:15] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[20:42:16] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:16] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:16] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:17] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:17] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:18] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:18] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:19] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:19] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:20] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:20] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:21] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:21] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:22] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:22] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:23] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:23] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:24] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:24] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:25] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:25] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:26] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:26] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:27] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:27] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:28] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:28] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:29] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:29] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:30] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:30] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[20:42:32] [Worker-Main-1/INFO]: Preparing spawn area: 36%
+[20:42:33] [Server thread/INFO]: Time elapsed: 17971 ms
+[20:42:33] [Server thread/INFO]: Done (21.858s)! For help, type "help"

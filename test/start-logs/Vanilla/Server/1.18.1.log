@@ -1,0 +1,58 @@
+[23:22:33] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[23:22:33] [ServerMain/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23:22:33] [ServerMain/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23:22:33] [ServerMain/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[23:22:33] [ServerMain/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[23:22:33] [ServerMain/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[23:22:33] [ServerMain/INFO]: Reloading ResourceManager: Default
+[23:22:33] [Worker-Main-2/INFO]: Loaded 7 recipes
+[23:22:33] [Worker-Main-2/INFO]: Loaded 1141 advancements
+[23:22:34] [Server thread/INFO]: Starting minecraft server version 1.18.1
+[23:22:34] [Server thread/INFO]: Loading properties
+[23:22:34] [Server thread/INFO]: Default game type: SURVIVAL
+[23:22:34] [Server thread/INFO]: Generating keypair
+[23:22:34] [Server thread/INFO]: Starting Minecraft server on *:12808
+[23:22:34] [Server thread/INFO]: Using epoll channel type
+[23:22:34] [Server thread/INFO]: Preparing level "world"
+[23:22:36] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:22:37] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:37] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:37] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:38] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:38] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:39] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:39] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:40] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:40] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:41] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:41] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:42] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:42] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:43] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:43] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:44] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:44] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:45] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:45] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:46] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:46] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:47] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:47] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:48] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:48] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:49] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:49] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:50] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:50] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:51] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:22:51] [Worker-Main-6/INFO]: Preparing spawn area: 4%
+[23:22:52] [Worker-Main-6/INFO]: Preparing spawn area: 17%
+[23:22:52] [Worker-Main-6/INFO]: Preparing spawn area: 25%
+[23:22:53] [Worker-Main-6/INFO]: Preparing spawn area: 35%
+[23:22:53] [Worker-Main-6/INFO]: Preparing spawn area: 47%
+[23:22:54] [Worker-Main-6/INFO]: Preparing spawn area: 56%
+[23:22:54] [Worker-Main-6/INFO]: Preparing spawn area: 68%
+[23:22:55] [Worker-Main-6/INFO]: Preparing spawn area: 74%
+[23:22:55] [Worker-Main-6/INFO]: Preparing spawn area: 88%
+[23:22:57] [Server thread/INFO]: Time elapsed: 20338 ms
+[23:22:57] [Server thread/INFO]: Done (22.478s)! For help, type "help"

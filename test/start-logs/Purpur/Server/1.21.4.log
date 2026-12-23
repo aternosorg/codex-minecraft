@@ -1,0 +1,52 @@
+[22:21:58] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS; Eclipse Adoptium Temurin-21.0.13.1+2) on Linux 6.12.122+deb13-amd64 (amd64)
+[22:21:58] [ServerMain/INFO]: [bootstrap] Loading Purpur 1.21.4-2416-HEAD@51aafbc (2025-04-12T23:37:33Z) for Minecraft 1.21.4
+[22:21:58] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[22:21:58] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[22:21:58] [Paper Plugin Remapper Thread - 0/INFO]: [ReobfServer] Remapping server...
+[22:22:00] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[22:22:01] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[22:22:01] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[22:22:01] [ServerMain/INFO]: No existing world data, creating new world
+[22:22:01] [ServerMain/INFO]: Loaded 1370 recipes
+[22:22:01] [ServerMain/INFO]: Loaded 1481 advancements
+[22:22:01] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[22:22:02] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 130.3ms
+[22:22:02] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[22:22:02] [Server thread/INFO]: Loading properties
+[22:22:02] [Server thread/INFO]: This server is running Purpur version 1.21.4-2416-HEAD@51aafbc (2025-04-12T23:37:33Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[22:22:02] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[22:22:02] [Paper Plugin Remapper Thread - 0/INFO]: [ReobfServer] Done remapping server in 3503ms.
+[22:22:02] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[22:22:02] [Server thread/INFO]: Using 4 threads for Netty based IO
+[22:22:02] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[22:22:02] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[22:22:02] [Server thread/INFO]: Default game type: SURVIVAL
+[22:22:02] [Server thread/INFO]: Generating keypair
+[22:22:02] [Server thread/INFO]: Starting Minecraft server on *:12808
+[22:22:02] [Server thread/INFO]: Using epoll channel type
+[22:22:02] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[22:22:02] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[22:22:03] [Server thread/INFO]: Preparing level "world"
+[22:22:09] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[22:22:09] [Server thread/INFO]: Preparing spawn area: 0%
+[22:22:09] [Server thread/INFO]: Preparing spawn area: 2%
+[22:22:10] [Server thread/INFO]: Preparing spawn area: 8%
+[22:22:10] [Server thread/INFO]: Preparing spawn area: 18%
+[22:22:11] [Server thread/INFO]: Preparing spawn area: 42%
+[22:22:11] [Server thread/INFO]: Preparing spawn area: 57%
+[22:22:12] [Server thread/INFO]: Time elapsed: 2915 ms
+[22:22:12] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[22:22:12] [Server thread/INFO]: Preparing spawn area: 4%
+[22:22:12] [Server thread/INFO]: Preparing spawn area: 51%
+[22:22:12] [Server thread/INFO]: Time elapsed: 688 ms
+[22:22:12] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[22:22:12] [Server thread/INFO]: Preparing spawn area: 2%
+[22:22:12] [Server thread/INFO]: Time elapsed: 220 ms
+[22:22:12] [Server thread/INFO]: [spark] Starting background profiler...
+[22:22:13] [Server thread/INFO]: Done preparing level "world" (10.043s)
+[22:22:13] [Server thread/INFO]: Starting GS4 status listener
+[22:22:13] [Server thread/INFO]: Thread Query Listener started
+[22:22:13] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[22:22:13] [Server thread/INFO]: JMX monitoring enabled
+[22:22:13] [Server thread/INFO]: Running delayed init tasks
+[22:22:13] [Server thread/INFO]: Done (15.285s)! For help, type "help"

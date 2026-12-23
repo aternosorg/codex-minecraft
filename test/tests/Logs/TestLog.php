@@ -23,9 +23,9 @@ class TestLog
     }
 
     /**
-     * All logs in test/data, sorted by their path below it
+     * All logs in the folder BASE_PATH, sorted by their path below it
      *
-     * @return TestLog[]
+     * @return static[]
      */
     public static function getAll(): array
     {
@@ -38,14 +38,14 @@ class TestLog
             if ($file->getExtension() !== "log") {
                 continue;
             }
-            // e.g. "Vanilla/Bukkit/Paper/paper-plugin-disabling.log"
+            // e.g. "Paper/paper-plugin-disabling.log"
             $logPaths[] = substr($file->getPathname(), strlen($basePath) + 1);
         }
         sort($logPaths);
 
         $testLogs = [];
         foreach ($logPaths as $logPath) {
-            $testLogs[] = new TestLog($logPath);
+            $testLogs[] = new static($logPath);
         }
         return $testLogs;
     }

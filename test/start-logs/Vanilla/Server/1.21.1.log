@@ -1,0 +1,21 @@
+[23:26:58] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[23:26:58] [ServerMain/INFO]: No existing world data, creating new world
+[23:26:58] [ServerMain/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[23:26:58] [ServerMain/INFO]: Loaded 1290 recipes
+[23:26:58] [ServerMain/INFO]: Loaded 1399 advancements
+[23:26:59] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[23:26:59] [Server thread/INFO]: Loading properties
+[23:26:59] [Server thread/INFO]: Default game type: SURVIVAL
+[23:26:59] [Server thread/INFO]: Generating keypair
+[23:26:59] [Server thread/INFO]: Starting Minecraft server on *:55087
+[23:26:59] [Server thread/INFO]: Using epoll channel type
+[23:26:59] [Server thread/INFO]: Preparing level "world"
+[23:27:03] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:27:03] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:27:03] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:27:04] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:27:04] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:27:05] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[23:27:05] [Worker-Main-1/INFO]: Preparing spawn area: 97%
+[23:27:05] [Server thread/INFO]: Time elapsed: 2573 ms
+[23:27:05] [Server thread/INFO]: Done (6.534s)! For help, type "help"

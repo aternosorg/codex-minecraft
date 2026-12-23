@@ -1,0 +1,34 @@
+[18:07:37] [ServerMain/INFO]: Building unoptimized datafixer
+[18:07:38] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[18:07:38] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[18:07:39] [ServerMain/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[18:07:39] [ServerMain/INFO]: Loaded 7 recipes
+[18:07:39] [Server thread/INFO]: Starting minecraft server version 1.19.3
+[18:07:39] [Server thread/INFO]: Loading properties
+[18:07:39] [Server thread/INFO]: This server is running Paper version git-Paper-448 (MC: 1.19.3) (Implementing API version 1.19.3-R0.1-SNAPSHOT) (Git: 155aa36)
+[18:07:39] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:07:39] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:07:40] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 2 worker threads, and gen parallelism of 2 threads
+[18:07:40] [Server thread/INFO]: Default game type: SURVIVAL
+[18:07:40] [Server thread/INFO]: Generating keypair
+[18:07:40] [Server thread/INFO]: Starting Minecraft server on *:56121
+[18:07:40] [Server thread/INFO]: Using epoll channel type
+[18:07:40] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[18:07:40] [Server thread/INFO]: Paper: Using OpenSSL 3.0.x (Linux x86_64) cipher from Velocity.
+[18:07:40] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:07:40] [Server thread/INFO]: Preparing level "world"
+[18:07:40] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[18:07:44] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[18:07:44] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[18:07:45] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[18:07:45] [Server thread/INFO]: Time elapsed: 53 ms
+[18:07:45] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[18:07:45] [Server thread/INFO]: Time elapsed: 34 ms
+[18:07:45] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[18:07:45] [Server thread/INFO]: Time elapsed: 26 ms
+[18:07:45] [Server thread/INFO]: Starting GS4 status listener
+[18:07:45] [Server thread/INFO]: Thread Query Listener started
+[18:07:45] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[18:07:45] [Server thread/INFO]: JMX monitoring enabled
+[18:07:45] [Server thread/INFO]: Running delayed init tasks
+[18:07:45] [Server thread/INFO]: Done (5.542s)! For help, type "help"

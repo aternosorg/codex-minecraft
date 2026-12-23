@@ -1,0 +1,38 @@
+[19:23:27] [ServerMain/INFO]: Building unoptimized datafixer
+[19:23:27] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[19:23:28] [ServerMain/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[19:23:28] [ServerMain/INFO]: Loaded 7 recipes
+[19:23:28] [ServerMain/INFO]: Loaded 1179 advancements
+[19:23:29] [Server thread/INFO]: Starting minecraft server version 1.19
+[19:23:29] [Server thread/INFO]: Loading properties
+[19:23:29] [Server thread/INFO]: Default game type: SURVIVAL
+[19:23:29] [Server thread/INFO]: Generating keypair
+[19:23:29] [Server thread/INFO]: Starting Minecraft server on *:56121
+[19:23:29] [Server thread/INFO]: Using epoll channel type
+[19:23:29] [Server thread/INFO]: Preparing level "world"
+[19:23:38] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[19:23:38] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[19:23:38] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[19:23:39] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[19:23:39] [Worker-Main-7/INFO]: Preparing spawn area: 2%
+[19:23:40] [Worker-Main-4/INFO]: Preparing spawn area: 5%
+[19:23:41] [Worker-Main-1/INFO]: Preparing spawn area: 9%
+[19:23:41] [Worker-Main-1/INFO]: Preparing spawn area: 9%
+[19:23:41] [Worker-Main-2/INFO]: Preparing spawn area: 9%
+[19:23:42] [Worker-Main-4/INFO]: Preparing spawn area: 14%
+[19:23:42] [Worker-Main-7/INFO]: Preparing spawn area: 18%
+[19:23:43] [Worker-Main-4/INFO]: Preparing spawn area: 23%
+[19:23:43] [Worker-Main-7/INFO]: Preparing spawn area: 28%
+[19:23:44] [Worker-Main-1/INFO]: Preparing spawn area: 33%
+[19:23:44] [Worker-Main-7/INFO]: Preparing spawn area: 40%
+[19:23:45] [Worker-Main-6/INFO]: Preparing spawn area: 44%
+[19:23:45] [Worker-Main-5/INFO]: Preparing spawn area: 51%
+[19:23:46] [Worker-Main-2/INFO]: Preparing spawn area: 56%
+[19:23:46] [Worker-Main-4/INFO]: Preparing spawn area: 62%
+[19:23:47] [Worker-Main-5/INFO]: Preparing spawn area: 68%
+[19:23:47] [Worker-Main-7/INFO]: Preparing spawn area: 73%
+[19:23:48] [Worker-Main-4/INFO]: Preparing spawn area: 80%
+[19:23:48] [Worker-Main-4/INFO]: Preparing spawn area: 85%
+[19:23:49] [Worker-Main-7/INFO]: Preparing spawn area: 92%
+[19:23:49] [Server thread/INFO]: Time elapsed: 11459 ms
+[19:23:49] [Server thread/INFO]: Done (20.346s)! For help, type "help"

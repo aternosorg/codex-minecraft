@@ -1,0 +1,12 @@
+[23:33:54] [Server thread/INFO]: Starting minecraft server version 1.8.6
+[23:33:54] [Server thread/INFO]: Loading properties
+[23:33:54] [Server thread/INFO]: Default game type: SURVIVAL
+[23:33:54] [Server thread/INFO]: Generating keypair
+[23:33:54] [Server thread/INFO]: Starting Minecraft server on *:55087
+[23:33:54] [Server thread/INFO]: Using epoll channel type
+[23:33:54] [Server thread/INFO]: Preparing level "world"
+[23:33:54] [Server thread/WARN]: Unable to find spawn biome
+[23:33:54] [Server thread/INFO]: Preparing start region for level 0
+[23:33:55] [Server thread/INFO]: Preparing spawn area: 39%
+[23:33:56] [Server thread/INFO]: Preparing spawn area: 93%
+[23:33:56] [Server thread/INFO]: Done (2.353s)! For help, type "help" or "?"

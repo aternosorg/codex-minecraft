@@ -1,0 +1,13 @@
+[23:34:24] [Server thread/INFO]: Starting minecraft server version 1.9
+[23:34:24] [Server thread/INFO]: Loading properties
+[23:34:24] [Server thread/WARN]: ressource-pack-hash is depricated and found along side resource-pack-sha1. resource-pack-hash will be ignored.
+[23:34:24] [Server thread/INFO]: Default game type: SURVIVAL
+[23:34:24] [Server thread/INFO]: Generating keypair
+[23:34:24] [Server thread/INFO]: Starting Minecraft server on *:12808
+[23:34:24] [Server thread/INFO]: Using epoll channel type
+[23:34:24] [Server thread/INFO]: Preparing level "world"
+[23:34:24] [Server thread/WARN]: Unable to find spawn biome
+[23:34:24] [Server thread/INFO]: Preparing start region for level 0
+[23:34:25] [Server thread/INFO]: Preparing spawn area: 36%
+[23:34:26] [Server thread/INFO]: Preparing spawn area: 75%
+[23:34:27] [Server thread/INFO]: Done (2.727s)! For help, type "help" or "?"

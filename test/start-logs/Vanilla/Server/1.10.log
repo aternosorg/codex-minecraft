@@ -1,0 +1,59 @@
+[23:16:24] [Server thread/INFO]: Starting minecraft server version 1.10
+[23:16:24] [Server thread/INFO]: Loading properties
+[23:16:24] [Server thread/INFO]: Default game type: SURVIVAL
+[23:16:24] [Server thread/INFO]: Generating keypair
+[23:16:25] [Server thread/INFO]: Starting Minecraft server on *:55087
+[23:16:25] [Server thread/INFO]: Using epoll channel type
+[23:16:25] [Server thread/WARN]: Failed to load user banlist: 
+java.io.FileNotFoundException: banned-players.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.jar:?]
+	at mt.g(SourceFile:136) ~[minecraft_server.jar:?]
+	at lc.z(SourceFile:99) [minecraft_server.jar:?]
+	at lc.<init>(SourceFile:25) [minecraft_server.jar:?]
+	at ld.j(SourceFile:185) [minecraft_server.jar:?]
+	at net.minecraft.server.MinecraftServer.run(SourceFile:428) [minecraft_server.jar:?]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_514]
+[23:16:25] [Server thread/WARN]: Failed to load ip banlist: 
+java.io.FileNotFoundException: banned-ips.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.jar:?]
+	at mt.g(SourceFile:136) ~[minecraft_server.jar:?]
+	at lc.y(SourceFile:91) [minecraft_server.jar:?]
+	at lc.<init>(SourceFile:27) [minecraft_server.jar:?]
+	at ld.j(SourceFile:185) [minecraft_server.jar:?]
+	at net.minecraft.server.MinecraftServer.run(SourceFile:428) [minecraft_server.jar:?]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_514]
+[23:16:25] [Server thread/WARN]: Failed to load operators list: 
+java.io.FileNotFoundException: ops.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.jar:?]
+	at mt.g(SourceFile:136) ~[minecraft_server.jar:?]
+	at lc.A(SourceFile:107) [minecraft_server.jar:?]
+	at lc.<init>(SourceFile:29) [minecraft_server.jar:?]
+	at ld.j(SourceFile:185) [minecraft_server.jar:?]
+	at net.minecraft.server.MinecraftServer.run(SourceFile:428) [minecraft_server.jar:?]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_514]
+[23:16:25] [Server thread/WARN]: Failed to load white-list: 
+java.io.FileNotFoundException: whitelist.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.jar:?]
+	at mt.g(SourceFile:136) ~[minecraft_server.jar:?]
+	at lc.C(SourceFile:123) [minecraft_server.jar:?]
+	at lc.<init>(SourceFile:30) [minecraft_server.jar:?]
+	at ld.j(SourceFile:185) [minecraft_server.jar:?]
+	at net.minecraft.server.MinecraftServer.run(SourceFile:428) [minecraft_server.jar:?]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_514]
+[23:16:25] [Server thread/INFO]: Preparing level "world"
+[23:16:25] [Server thread/INFO]: Preparing start region for level 0
+[23:16:26] [Server thread/INFO]: Preparing spawn area: 39%
+[23:16:27] [Server thread/INFO]: Preparing spawn area: 95%
+[23:16:27] [Server thread/INFO]: Done (2.439s)! For help, type "help" or "?"

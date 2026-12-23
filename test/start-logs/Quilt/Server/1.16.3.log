@@ -1,0 +1,51 @@
+[22:29:02] [main/INFO]: Loading Minecraft 1.16.3 with Quilt Loader 0.31.0-beta.9
+[22:29:02] [main/INFO]: Loading mappings: jar:file:/server/libraries/net/fabricmc/intermediary/1.16.3/intermediary-1.16.3.jar!/mappings/mappings.tiny
+[22:29:02] [main/INFO]: Loaded mapping namespaces: [official, intermediary]
+[22:29:02] [main/INFO]: Target namespace: intermediary
+[22:29:02] [main/INFO]: Preparing JARs on first launch, this may take a few seconds...
+[22:29:03] [main/INFO]: Not reusing previous transform cache since it has 3 different keys. (Add '-Dloader.transform_cache.log_changed_keys=true' to see all changes).
+[22:29:05] [main/INFO]: Copying minecraft to a temporary jar file ./.cache/quilt_loader/transform-cache-server/transformed-mod-minecraft-v1.16.3.jar
+[22:29:08] [main/INFO]: Loading 4 mods:
+| Index | Mod                      | ID           | Version       | Type    | File Hash (SHA-1)                        | File(s)                                                                                        | Sub-File                                    |
+|------:|--------------------------|--------------|---------------|---------|------------------------------------------|------------------------------------------------------------------------------------------------|---------------------------------------------|
+|     1 | Minecraft                | minecraft    | 1.16.3        | Builtin | 296ffbbc2a9a3617b73c53d38a16563a0f0e77f2 | <game>/.cache/quilt_loader/remappedJars/minecraft-1.16.3-0.31.0-beta.9/server-intermediary.jar |                                             |
+|     3 | MixinExtras              | mixinextras  | 0.5.5         | Fabric  | 69c7e031814c1f4c7f4e0acc643a22786d57ac16 | <game>/libraries/org/quiltmc/quilt-loader/0.31.0-beta.9/quilt-loader-0.31.0-beta.9.jar         | /META-INF/jars/mixinextras-fabric-0.5.5.jar |
+|     0 | OpenJDK 64-Bit Server VM | java         | 8             | Builtin |                                          | /opt/java/openjdk/jre                                                                          |                                             |
+|     2 | Quilt Loader             | quilt_loader | 0.31.0-beta.9 | Quilt   | 69c7e031814c1f4c7f4e0acc643a22786d57ac16 | <game>/libraries/org/quiltmc/quilt-loader/0.31.0-beta.9/quilt-loader-0.31.0-beta.9.jar         |                                             |
+|------:|--------------------------|--------------|---------------|---------|------------------------------------------|------------------------------------------------------------------------------------------------|---------------------------------------------|
+Mod Table Version: 2
+Plugin Types: {quilted_fabric_loader=[Fabric], quilt_loader=[Quilt, Builtin]}
+[22:29:08] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/server/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Quilt Env=SERVER
+[22:29:09] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', name='PROD'
+[22:29:10] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[22:29:10] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[22:29:10] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[22:29:10] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[22:29:10] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[22:29:10] [main/INFO]: Reloading ResourceManager: Default
+[22:29:10] [Worker-Main-2/INFO]: Loaded 7 recipes
+[22:29:10] [Worker-Main-2/INFO]: Loaded 927 advancements
+[22:29:11] [Server thread/INFO]: Starting minecraft server version 1.16.3
+[22:29:11] [Server thread/INFO]: Loading properties
+[22:29:11] [Server thread/INFO]: Default game type: SURVIVAL
+[22:29:11] [Server thread/INFO]: Generating keypair
+[22:29:11] [Server thread/INFO]: Starting Minecraft server on *:55087
+[22:29:11] [Server thread/INFO]: Using epoll channel type
+[22:29:11] [Server thread/INFO]: Preparing level "world"
+[22:29:12] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[22:29:12] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[22:29:13] [Worker-Main-2/INFO]: Preparing spawn area: 1%
+[22:29:13] [Worker-Main-2/INFO]: Preparing spawn area: 4%
+[22:29:14] [Worker-Main-6/INFO]: Preparing spawn area: 9%
+[22:29:14] [Worker-Main-6/INFO]: Preparing spawn area: 14%
+[22:29:15] [Worker-Main-2/INFO]: Preparing spawn area: 22%
+[22:29:15] [Worker-Main-6/INFO]: Preparing spawn area: 29%
+[22:29:16] [Worker-Main-6/INFO]: Preparing spawn area: 40%
+[22:29:16] [Worker-Main-6/INFO]: Preparing spawn area: 49%
+[22:29:17] [Worker-Main-2/INFO]: Preparing spawn area: 58%
+[22:29:17] [Worker-Main-2/INFO]: Preparing spawn area: 68%
+[22:29:18] [Worker-Main-2/INFO]: Preparing spawn area: 77%
+[22:29:18] [Worker-Main-2/INFO]: Preparing spawn area: 88%
+[22:29:19] [Worker-Main-2/INFO]: Preparing spawn area: 99%
+[22:29:19] [Server thread/INFO]: Time elapsed: 6562 ms
+[22:29:19] [Server thread/INFO]: Done (8.060s)! For help, type "help"

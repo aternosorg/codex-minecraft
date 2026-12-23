@@ -1,0 +1,29 @@
+2026-12-21 19:12:27 [INFO] Starting minecraft server version 1.6.2
+2026-12-21 19:12:27 [INFO] Loading properties
+2026-12-21 19:12:27 [INFO] Default game type: SURVIVAL
+2026-12-21 19:12:27 [INFO] Generating keypair
+2026-12-21 19:12:27 [INFO] Starting Minecraft server on *:56121
+2026-12-21 19:12:27 [INFO] This server is running CraftBukkit version git-Bukkit-1.6.2-R1.0-b2879jnks (MC: 1.6.2) (Implementing API version 1.6.2-R1.0)
+2026-12-21 19:12:27 [INFO] Preparing level "world"
+2026-12-21 19:12:27 [WARNING] Unable to find spawn biome
+2026-12-21 19:12:27 [SEVERE] Exception in thread "Thread-6" 
+2026-12-21 19:12:27 [SEVERE] org.bukkit.craftbukkit.libs.com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:176)
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:795)
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.Gson.fromJson(Gson.java:734)
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.v1_6_R2.updater.BukkitDLUpdaterService.fetchArtifact(BukkitDLUpdaterService.java:51)
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.v1_6_R2.updater.BukkitDLUpdaterService.getArtifact(BukkitDLUpdaterService.java:28)
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.v1_6_R2.updater.AutoUpdater$1.run(AutoUpdater.java:77)
+2026-12-21 19:12:27 [SEVERE] Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 7
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.expect(JsonReader.java:339)
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.stream.JsonReader.beginObject(JsonReader.java:322)
+2026-12-21 19:12:27 [SEVERE] 	at org.bukkit.craftbukkit.libs.com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$Adapter.read(ReflectiveTypeAdapterFactory.java:165)
+2026-12-21 19:12:27 [SEVERE] 	... 5 more
+2026-12-21 19:12:29 [INFO] Preparing start region for level 0 (Seed: 7881547148697696425)
+2026-12-21 19:12:30 [INFO] Preparing spawn area: 55%
+2026-12-21 19:12:31 [INFO] Preparing start region for level 1 (Seed: 7881547148697696425)
+2026-12-21 19:12:32 [INFO] Preparing spawn area: 43%
+2026-12-21 19:12:33 [INFO] Preparing spawn area: 82%
+2026-12-21 19:12:33 [INFO] Preparing start region for level 2 (Seed: 7881547148697696425)
+2026-12-21 19:12:34 [INFO] Server permissions file permissions.yml is empty, ignoring it
+2026-12-21 19:12:34 [INFO] Done (7.081s)! For help, type "help" or "?"

@@ -1,0 +1,40 @@
+[17:58:42] [main/INFO]: ModLauncher running: args [--launchTarget, neoforgeserver, --fml.neoForgeVersion, 21.7.25-beta, --fml.fmlVersion, 9.0.14, --fml.mcVersion, 1.21.7, --fml.neoFormVersion, 20250711.194848, nogui]
+[17:58:42] [main/INFO]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[17:58:42] [main/INFO]: ModLauncher 9.0 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.12.122+deb13-amd64
+[17:58:42] [main/INFO]: ImmediateWindowProvider not loading because launch target is neoforgeserver
+[17:58:43] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2388!/ Service=ModLauncher Env=SERVER
+[17:58:43] [main/INFO]: Found mod file "server-1.21.7-20250711.194848-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.7.25-beta:server]
+[17:58:43] [main/INFO]: Found mod file "neoforge-21.7.25-beta-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries/net/neoforged/neoforge/21.7.25-beta/neoforge-21.7.25-beta-universal.jar]], reader: mod manifest]
+[17:58:43] [main/INFO]: Found 2 dependencies adding them to mods collection
+[17:58:43] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.4.1.jar" [parent: neoforge-21.7.25-beta-universal.jar, locator: jarinjar, reader: mod manifest]
+[17:58:43] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.7.25-beta.jar" [parent: neoforge-21.7.25-beta-universal.jar, locator: jarinjar, reader: mod manifest]
+[17:58:43] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 1.21.7 (minecraft)
+		NeoForge 21.7.25-beta (neoforge)
+[17:58:43] [main/INFO]: Launching target 'neoforgeserver' with arguments [nogui]
+[21Dec2026 17:58:43.911] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[21Dec2026 17:58:47.314] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.7.25-beta, for MC 1.21.7
+[21Dec2026 17:58:47.575] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21Dec2026 17:58:47.605] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/server/libraries/net/minecraft/server/1.21.7-20250711.194848/server-1.21.7-20250711.194848-srg.jar%23143!/assets/.mcassetsroot' uses unexpected schema
+[21Dec2026 17:58:47.606] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/server/libraries/net/minecraft/server/1.21.7-20250711.194848/server-1.21.7-20250711.194848-srg.jar%23143!/data/.mcassetsroot' uses unexpected schema
+[21Dec2026 17:58:48.109] [main/INFO] [net.minecraft.server.Main/]: No existing world data, creating new world
+[21Dec2026 17:58:48.605] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1407 recipes
+[21Dec2026 17:58:48.615] [main/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1520 advancements
+[21Dec2026 17:58:48.616] [main/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[21Dec2026 17:58:48.717] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.21.7
+[21Dec2026 17:58:48.718] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[21Dec2026 17:58:48.718] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[21Dec2026 17:58:48.718] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[21Dec2026 17:58:48.817] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:56121
+[21Dec2026 17:58:48.847] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using epoll channel type
+[21Dec2026 17:58:48.896] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[21Dec2026 17:58:51.789] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[21Dec2026 17:58:51.809] [Worker-Main-7/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[21Dec2026 17:58:52.291] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[21Dec2026 17:58:52.794] [Worker-Main-7/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[21Dec2026 17:58:53.290] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 53%
+[21Dec2026 17:58:53.361] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1572 ms
+[21Dec2026 17:58:53.362] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (4.485s)! For help, type "help"

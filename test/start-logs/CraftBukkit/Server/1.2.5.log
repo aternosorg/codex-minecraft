@@ -1,0 +1,18 @@
+2026-12-21 23:06:34 [INFO] Starting minecraft server version 1.2.5
+2026-12-21 23:06:34 [INFO] Loading properties
+2026-12-21 23:06:34 [INFO] Starting Minecraft server on *:55087
+2026-12-21 23:06:34 [INFO] This server is running CraftBukkit version git-Bukkit-1.2.5-R5.0-b2262jnks (MC: 1.2.5) (Implementing API version 1.2.5-R5.0)
+2026-12-21 23:06:34 [INFO] Preparing level "world"
+2026-12-21 23:06:34 [INFO] Default game type: 0
+2026-12-21 23:06:34 [WARNING] Could not get information about this CraftBukkit version; perhaps you are running a custom one?: IOException
+2026-12-21 23:06:34 [INFO] Unable to find spawn biome
+2026-12-21 23:06:34 [WARNING] Could not get latest artifact information: IOException
+2026-12-21 23:06:35 [INFO] Preparing start region for level 0 (Seed: 8779750911979086818)
+2026-12-21 23:06:36 [INFO] Preparing spawn area: 61%
+2026-12-21 23:06:36 [INFO] Preparing start region for level 1 (Seed: 8779750911979086818)
+2026-12-21 23:06:37 [INFO] Preparing spawn area: 12%
+2026-12-21 23:06:38 [INFO] Preparing spawn area: 69%
+2026-12-21 23:06:38 [INFO] Preparing start region for level 2 (Seed: 8779750911979086818)
+2026-12-21 23:06:39 [INFO] Preparing spawn area: 85%
+2026-12-21 23:06:39 [INFO] Server permissions file permissions.yml is empty, ignoring it
+2026-12-21 23:06:39 [INFO] Done (4.395s)! For help, type "help" or "?"

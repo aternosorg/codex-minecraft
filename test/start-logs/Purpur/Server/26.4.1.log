@@ -1,0 +1,47 @@
+[16:26:58] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-LTS; Eclipse Adoptium Temurin-25.0.5.1+2) on Linux 6.12.122+deb13-amd64 (amd64)
+[16:26:58] [ServerMain/INFO]: [bootstrap] Loading Purpur 26.4.1-2668-HEAD@453916a (2026-12-18T23:56:59Z) for Minecraft 26.4.1
+[16:26:58] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[16:26:58] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[16:27:00] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[16:27:00] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[16:27:00] [ServerMain/INFO]: Starting json RPC server on 0.0.0.0:9900
+[16:27:00] [ServerMain/INFO]: Json-RPC Management connection listening on 0.0.0.0:9900
+[16:27:00] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 226.1ms
+[16:27:00] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[16:27:00] [Worker-Main-1/INFO]: No existing world data, creating new world
+[16:27:01] [Worker-Main-2/INFO]: Loaded 1919 advancements
+[16:27:01] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[16:27:01] [Server thread/INFO]: Loading properties
+[16:27:01] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[16:27:01] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[16:27:01] [Server thread/INFO]: This server is running Purpur version 26.4.1-2668-HEAD@453916a (2026-12-18T23:56:59Z) (Implementing API version 26.4.1.build.2668-experimental)
+[16:27:01] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[16:27:02] [Server thread/INFO]: Default game type: SURVIVAL
+[16:27:02] [Server thread/INFO]: Starting Minecraft server on *:56121
+[16:27:02] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[16:27:02] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[16:27:02] [Server thread/INFO]: Preparing level "world"
+[16:27:02] [Server thread/INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[16:27:02] [Paper Common Worker #0/WARN]: [ca.spottedleaf.dataconverter.minecraft.MCDataConverter] Passing on conversion to Vanilla converters to version: 5141
+[16:27:03] [Server thread/INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[16:27:04] [Server thread/INFO]: Selecting spawn point for level 'minecraft:the_end'...
+[16:27:04] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[16:27:04] [Server thread/INFO]: Preparing spawn area: 100%
+[16:27:04] [Server thread/INFO]: Prepared spawn area in 1720 ms
+[16:27:04] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[16:27:04] [Server thread/INFO]: Preparing spawn area: 100%
+[16:27:04] [Server thread/INFO]: Prepared spawn area in 280 ms
+[16:27:04] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[16:27:04] [Server thread/INFO]: Preparing spawn area: 100%
+[16:27:04] [Server thread/INFO]: Prepared spawn area in 104 ms
+[16:27:04] [Server thread/INFO]: Done preparing level "world" (1.970s)
+[16:27:04] [Server thread/INFO]: [spark] Starting background profiler...
+[16:27:04] [Server thread/INFO]: Starting GS4 status listener
+[16:27:04] [Server thread/INFO]: Thread Query Listener started
+[16:27:04] [Query Listener #1/INFO]: Query running on 0.0.0.0:9898
+[16:27:04] [Server thread/INFO]: JMX monitoring enabled
+[16:27:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[16:27:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[16:27:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[16:27:04] [Server thread/INFO]: Running delayed init tasks
+[16:27:04] [Server thread/INFO]: Done (6.202s)! For help, type "help"

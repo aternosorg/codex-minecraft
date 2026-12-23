@@ -3,6 +3,7 @@
 namespace Aternos\Codex\Minecraft\Test\Performance;
 
 use Aternos\Codex\Analysis\PatternInsightInterface;
+use Aternos\Codex\Minecraft\Test\Detection\StartLog;
 use Aternos\Codex\Minecraft\Test\Logs\TestLog;
 use FilesystemIterator;
 use Generator;
@@ -238,7 +239,7 @@ class PatternSafetyTest extends TestCase
         }
 
         $entriesByLog = [];
-        foreach (TestLog::getAll() as $testLog) {
+        foreach ([...TestLog::getAll(), ...StartLog::getAll()] as $testLog) {
             $entriesByLog[$testLog->getLogPath()] = array_map(strval(...), iterator_to_array($testLog->getParsedLog(), false));
         }
 
