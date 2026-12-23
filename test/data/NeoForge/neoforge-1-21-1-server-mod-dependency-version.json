@@ -479,7 +479,7 @@
         "information": [
             {
                 "message": "Minecraft version: 1.21.1",
-                "counter": 1,
+                "counter": 2,
                 "entry": {
                     "level": 6,
                     "time": null,
@@ -496,7 +496,7 @@
             },
             {
                 "message": "NeoForge version: 21.1.242",
-                "counter": 1,
+                "counter": 2,
                 "entry": {
                     "level": 6,
                     "time": null,
