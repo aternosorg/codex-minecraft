@@ -1,0 +1,338 @@
+{
+    "id": "neoforge\/server",
+    "name": "NeoForge",
+    "type": "Server Log",
+    "version": "1.20.4",
+    "title": "NeoForge 1.20.4 Server Log",
+    "entries": [
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.630] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "[23Dez.2026 11:46:32.630] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 20.4.253, --fml.fmlVersion, 2.0.17, --fml.mcVersion, 1.20.4, --fml.neoFormVersion, 20240627.114801, nogui]"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.631] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "[23Dez.2026 11:46:32.631] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.3"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.662] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]:",
+            "lines": [
+                {
+                    "number": 3,
+                    "content": "[23Dez.2026 11:46:32.662] [main\/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler\/]: ImmediateWindowProvider not loading because launch target is forgeserver"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.675] [main\/INFO] [mixin\/]:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "[23Dez.2026 11:46:32.675] [main\/INFO] [mixin\/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:\/server\/libraries\/net\/fabricmc\/sponge-mixin\/0.13.4+mixin.0.8.5\/sponge-mixin-0.13.4+mixin.0.8.5.jar%2379!\/ Service=ModLauncher Env=SERVER"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.704] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "[23Dez.2026 11:46:32.704] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found mod file \"testa-1.0.0.jar\" of type MOD with provider {mods folder locator at \/server\/mods}"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.704] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 6,
+                    "content": "[23Dez.2026 11:46:32.704] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found mod file \"testb-1.0.0.jar\" of type MOD with provider {mods folder locator at \/server\/mods}"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.738] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "[23Dez.2026 11:46:32.738] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found mod file \"server-1.20.4-20240627.114801-srg.jar\" of type MOD with provider net.neoforged.fml.loading.moddiscovery.MinecraftLocator@672f11c2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.738] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 8,
+                    "content": "[23Dez.2026 11:46:32.738] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found mod file \"neoforge-20.4.253-universal.jar\" of type MOD with provider net.neoforged.fml.loading.moddiscovery.MinecraftLocator@672f11c2"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.762] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.JarInJarDependencyLocator\/]:",
+            "lines": [
+                {
+                    "number": 9,
+                    "content": "[23Dez.2026 11:46:32.762] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.JarInJarDependencyLocator\/]: Found 1 dependencies adding them to mods collection"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.762] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]:",
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "[23Dez.2026 11:46:32.762] [main\/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer\/SCAN]: Found mod file \"mixinextras-neoforge-0.4.1.jar\" of type GAMELIBRARY with provider net.neoforged.fml.loading.moddiscovery.JarInJarDependencyLocator@443dbe42"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:32.770] [main\/ERROR] [net.neoforged.fml.loading.ModSorter\/LOADING]:",
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "[23Dez.2026 11:46:32.770] [main\/ERROR] [net.neoforged.fml.loading.ModSorter\/LOADING]: Missing or unsupported mandatory dependencies:"
+                },
+                {
+                    "number": 12,
+                    "content": "\tMod ID: 'testb', Requested by: 'testa', Expected range: '[2.0,)', Actual version: '1.0.0'"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:33.060] [main\/INFO] [cpw.mods.modlauncher.LaunchServiceHandler\/MODLAUNCHER]:",
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "[23Dez.2026 11:46:33.060] [main\/INFO] [cpw.mods.modlauncher.LaunchServiceHandler\/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:34.944] [main\/FATAL] [net.neoforged.fml.ModLoader\/CORE]:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "[23Dez.2026 11:46:34.944] [main\/FATAL] [net.neoforged.fml.ModLoader\/CORE]: Error during pre-loading phase"
+                },
+                {
+                    "number": 15,
+                    "content": "net.neoforged.fml.ModLoadingException: Mod \u00a7etesta\u00a7r requires \u00a76testb\u00a7r \u00a7o2.0 or above\u00a7r"
+                },
+                {
+                    "number": 16,
+                    "content": "\u00a77Currently, \u00a76testb\u00a7r\u00a77 is \u00a7o1.0.0\u00a7r"
+                },
+                {
+                    "number": 17,
+                    "content": ""
+                },
+                {
+                    "number": 18,
+                    "content": "\tat net.neoforged.fml.ModLoadingException.lambda$fromEarlyException$0(ModLoadingException.java:50) ~[loader-2.0.17.jar%2362!\/:2.0]"
+                },
+                {
+                    "number": 19,
+                    "content": "\tat java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:35.266] [main\/ERROR] [net.minecraft.CrashReport\/]:",
+            "lines": [
+                {
+                    "number": 20,
+                    "content": "[23Dez.2026 11:46:35.266] [main\/ERROR] [net.minecraft.CrashReport\/]: Negative index in crash report handler (17\/19)"
+                }
+            ]
+        },
+        {
+            "level": 2,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:35.271] [main\/FATAL] [net.neoforged.neoforge.server.loading.ServerModLoader\/]:",
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "[23Dez.2026 11:46:35.271] [main\/FATAL] [net.neoforged.neoforge.server.loading.ServerModLoader\/]: Crash report saved to .\/crash-reports\/crash-2026-12-23_11.46.35-fml.txt"
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "time": null,
+            "prefix": "[23Dez.2026 11:46:35.272] [main\/ERROR] [net.minecraft.server.Main\/FATAL]:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "[23Dez.2026 11:46:35.272] [main\/ERROR] [net.minecraft.server.Main\/FATAL]: Failed to start the minecraft server"
+                },
+                {
+                    "number": 23,
+                    "content": "net.neoforged.fml.LoadingFailedException: Loading errors encountered: ["
+                },
+                {
+                    "number": 24,
+                    "content": "\tMod \u00a7etesta\u00a7r requires \u00a76testb\u00a7r \u00a7o2.0 or above\u00a7r"
+                },
+                {
+                    "number": 25,
+                    "content": "\u00a77Currently, \u00a76testb\u00a7r\u00a77 is \u00a7o1.0.0\u00a7r"
+                },
+                {
+                    "number": 26,
+                    "content": ""
+                },
+                {
+                    "number": 27,
+                    "content": "]"
+                },
+                {
+                    "number": 28,
+                    "content": "\tat net.neoforged.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:157) ~[loader-2.0.17.jar%2362!\/:2.0]"
+                },
+                {
+                    "number": 29,
+                    "content": "\tat net.neoforged.neoforge.server.loading.ServerModLoader.load(ServerModLoader.java:32) ~[neoforge-20.4.253-universal.jar%23129!\/:?]"
+                },
+                {
+                    "number": 30,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The mod 'testa' requires the mod 'testb' in version 2.0 or above, but another version is installed: 1.0.0.",
+                "counter": 2,
+                "entry": {
+                    "level": 2,
+                    "time": null,
+                    "prefix": "[23Dez.2026 11:46:34.944] [main\/FATAL] [net.neoforged.fml.ModLoader\/CORE]:",
+                    "lines": [
+                        {
+                            "number": 14,
+                            "content": "[23Dez.2026 11:46:34.944] [main\/FATAL] [net.neoforged.fml.ModLoader\/CORE]: Error during pre-loading phase"
+                        },
+                        {
+                            "number": 15,
+                            "content": "net.neoforged.fml.ModLoadingException: Mod \u00a7etesta\u00a7r requires \u00a76testb\u00a7r \u00a7o2.0 or above\u00a7r"
+                        },
+                        {
+                            "number": 16,
+                            "content": "\u00a77Currently, \u00a76testb\u00a7r\u00a77 is \u00a7o1.0.0\u00a7r"
+                        },
+                        {
+                            "number": 17,
+                            "content": ""
+                        },
+                        {
+                            "number": 18,
+                            "content": "\tat net.neoforged.fml.ModLoadingException.lambda$fromEarlyException$0(ModLoadingException.java:50) ~[loader-2.0.17.jar%2362!\/:2.0]"
+                        },
+                        {
+                            "number": 19,
+                            "content": "\tat java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'testb' with version 2.0."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.20.4",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[23Dez.2026 11:46:32.630] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[23Dez.2026 11:46:32.630] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 20.4.253, --fml.fmlVersion, 2.0.17, --fml.mcVersion, 1.20.4, --fml.neoFormVersion, 20240627.114801, nogui]"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.20.4"
+            },
+            {
+                "message": "NeoForge version: 20.4.253",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[23Dez.2026 11:46:32.630] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 1,
+                            "content": "[23Dez.2026 11:46:32.630] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 20.4.253, --fml.fmlVersion, 2.0.17, --fml.mcVersion, 1.20.4, --fml.neoFormVersion, 20240627.114801, nogui]"
+                        }
+                    ]
+                },
+                "label": "NeoForge version",
+                "value": "20.4.253"
+            },
+            {
+                "message": "Java version: 21.0.13.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "[23Dez.2026 11:46:32.631] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]:",
+                    "lines": [
+                        {
+                            "number": 2,
+                            "content": "[23Dez.2026 11:46:32.631] [main\/INFO] [cpw.mods.modlauncher.Launcher\/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.3"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "21.0.13.1"
+            }
+        ]
+    }
+}

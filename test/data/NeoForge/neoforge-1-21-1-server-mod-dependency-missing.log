@@ -1,0 +1,42 @@
+[23Dez.2026 11:44:24.612] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.242, --fml.fmlVersion, 4.0.43, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, nogui]
+[23Dez.2026 11:44:24.613] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Homebrew OpenJDK 64-Bit Server VM 21.0.13.1
+[23Dez.2026 11:44:24.613] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.3
+[23Dez.2026 11:44:24.640] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[23Dez.2026 11:44:24.654] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2373!/ Service=ModLauncher Env=SERVER
+[23Dez.2026 11:44:24.770] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.1-20240808.144430-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.1.242:server]
+[23Dez.2026 11:44:24.777] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.242-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries/net/neoforged/neoforge/21.1.242/neoforge-21.1.242-universal.jar]], reader: mod manifest]
+[23Dez.2026 11:44:24.779] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "testa-1.0.0.jar" [locator: {mods folder locator at /server/mods}, reader: mod manifest]
+[23Dez.2026 11:44:24.811] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[23Dez.2026 11:44:24.811] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.242-universal.jar, locator: jarinjar, reader: mod manifest]
+[23Dez.2026 11:44:24.811] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.242.jar" [parent: neoforge-21.1.242-universal.jar, locator: jarinjar, reader: mod manifest]
+[23Dez.2026 11:44:24.811] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.242 (neoforge)
+		Test TESTA 1.0.0 (testa)
+[23Dez.2026 11:44:24.821] [main/ERROR] [net.neoforged.fml.loading.ModSorter/LOADING]: Missing or unsupported mandatory dependencies:
+	Mod ID: 'testb', Requested by: 'testa', Expected range: '[1.0,2.0)', Actual version: '[MISSING]'
+	Mod ID: 'testc', Requested by: 'testa', Expected range: '(,3.0)', Actual version: '[MISSING]'
+[23Dez.2026 11:44:24.934] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[23Dez.2026 11:44:25.415] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[23Dez.2026 11:44:26.933] [main/FATAL] [net.neoforged.fml.ModLoader/CORE]: Error during pre-loading phase: Mod testa requires testb 1.0 or above, and below 2.0
+Currently, testb is not installed
+
+[23Dez.2026 11:44:26.933] [main/FATAL] [net.neoforged.fml.ModLoader/CORE]: Error during pre-loading phase: Mod testa requires testc below 3.0
+Currently, testc is not installed
+
+[23Dez.2026 11:44:27.250] [main/ERROR] [net.minecraft.CrashReport/]: Negative index in crash report handler (0/18)
+[23Dez.2026 11:44:27.255] [main/FATAL] [net.neoforged.neoforge.server.loading.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-23_11.44.27-fml.txt
+[23Dez.2026 11:44:27.256] [main/ERROR] [net.minecraft.server.Main/FATAL]: Failed to start the minecraft server
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Mod testa requires testb 1.0 or above, and below 2.0
+	  Currently, testb is not installed
+	  
+	- Mod testa requires testc below 3.0
+	  Currently, testc is not installed
+	  
+
+	at MC-BOOTSTRAP/fml_loader@4.0.43/net.neoforged.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:110) ~[loader-4.0.43.jar%2359!/:4.0]
+	at TRANSFORMER/neoforge@21.1.242/net.neoforged.neoforge.internal.CommonModLoader.begin(CommonModLoader.java:49) ~[neoforge-21.1.242-universal.jar%23119!/:?]

@@ -178,14 +178,7 @@
                 {
                     "number": 16,
                     "content": "\tFailure message: Mod yungsmenutweaks requires yungsapi 1.21.1-NeoForge-5.1.2 or above"
-                }
-            ]
-        },
-        {
-            "level": 6,
-            "time": null,
-            "prefix": null,
-            "lines": [
+                },
                 {
                     "number": 17,
                     "content": "\t\tCurrently, yungsapi is not installed"
@@ -788,7 +781,32 @@
         }
     ],
     "analysis": {
-        "problems": [],
+        "problems": [
+            {
+                "message": "The mod 'yungsmenutweaks' is missing the required mod 'yungsapi'.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 16,
+                            "content": "\tFailure message: Mod yungsmenutweaks requires yungsapi 1.21.1-NeoForge-5.1.2 or above"
+                        },
+                        {
+                            "number": 17,
+                            "content": "\t\tCurrently, yungsapi is not installed"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'yungsapi' with version 1.21.1-NeoForge-5.1.2."
+                    }
+                ]
+            }
+        ],
         "information": [
             {
                 "message": "Minecraft version: 1.21.1",
