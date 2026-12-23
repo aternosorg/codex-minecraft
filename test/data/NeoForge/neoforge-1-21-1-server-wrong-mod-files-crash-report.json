@@ -1,0 +1,1089 @@
+{
+    "id": "neoforge\/crash-report",
+    "name": "NeoForge",
+    "type": "Crash Report",
+    "version": "1.21.1",
+    "title": "NeoForge 1.21.1 Crash Report",
+    "entries": [
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 1,
+                    "content": "---- Minecraft Crash Report ----"
+                }
+            ]
+        },
+        {
+            "level": 9,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 2,
+                    "content": "\/\/ Oops."
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 3,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Time:",
+            "lines": [
+                {
+                    "number": 4,
+                    "content": "Time: 2026-12-23 14:13:31"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Description:",
+            "lines": [
+                {
+                    "number": 5,
+                    "content": "Description: Mod loading failures have occurred; consult the issue messages for more details"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 6,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 10,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 7,
+                    "content": "net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 8,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 9,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 10,
+                    "content": "A detailed walkthrough of the error, its code path and all known details is as follows:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 11,
+                    "content": "---------------------------------------------------------------------------------------"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 12,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 13,
+                    "content": "-- Mod loading issue --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 14,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod file:",
+            "lines": [
+                {
+                    "number": 15,
+                    "content": "\tMod file: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tFailure message:",
+            "lines": [
+                {
+                    "number": 16,
+                    "content": "\tFailure message: File \/server\/mods\/testforge.jar is for Minecraft Forge or an older version of NeoForge, and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod version:",
+            "lines": [
+                {
+                    "number": 17,
+                    "content": "\tMod version: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod issues URL:",
+            "lines": [
+                {
+                    "number": 18,
+                    "content": "\tMod issues URL: <No issues URL found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tException message:",
+            "lines": [
+                {
+                    "number": 19,
+                    "content": "\tException message: <No associated exception found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 20,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 21,
+                    "content": "-- Mod loading issue --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 22,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod file:",
+            "lines": [
+                {
+                    "number": 23,
+                    "content": "\tMod file: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tFailure message:",
+            "lines": [
+                {
+                    "number": 24,
+                    "content": "\tFailure message: File \/server\/mods\/testoldforge.jar is for an old version of Minecraft Forge and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod version:",
+            "lines": [
+                {
+                    "number": 25,
+                    "content": "\tMod version: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod issues URL:",
+            "lines": [
+                {
+                    "number": 26,
+                    "content": "\tMod issues URL: <No issues URL found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tException message:",
+            "lines": [
+                {
+                    "number": 27,
+                    "content": "\tException message: <No associated exception found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 28,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 29,
+                    "content": "-- Mod loading issue --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 30,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod file:",
+            "lines": [
+                {
+                    "number": 31,
+                    "content": "\tMod file: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tFailure message:",
+            "lines": [
+                {
+                    "number": 32,
+                    "content": "\tFailure message: File \/server\/mods\/testoptifine.jar is an incompatible version of OptiFine"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod version:",
+            "lines": [
+                {
+                    "number": 33,
+                    "content": "\tMod version: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod issues URL:",
+            "lines": [
+                {
+                    "number": 34,
+                    "content": "\tMod issues URL: <No issues URL found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tException message:",
+            "lines": [
+                {
+                    "number": 35,
+                    "content": "\tException message: <No associated exception found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 36,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 37,
+                    "content": "-- Mod loading issue --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 38,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod file:",
+            "lines": [
+                {
+                    "number": 39,
+                    "content": "\tMod file: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tFailure message:",
+            "lines": [
+                {
+                    "number": 40,
+                    "content": "\tFailure message: File \/server\/mods\/testplain.jar is not a valid mod file"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod version:",
+            "lines": [
+                {
+                    "number": 41,
+                    "content": "\tMod version: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod issues URL:",
+            "lines": [
+                {
+                    "number": 42,
+                    "content": "\tMod issues URL: <No issues URL found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tException message:",
+            "lines": [
+                {
+                    "number": 43,
+                    "content": "\tException message: <No associated exception found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 44,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 45,
+                    "content": "-- Mod loading issue --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 46,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod file:",
+            "lines": [
+                {
+                    "number": 47,
+                    "content": "\tMod file: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tFailure message:",
+            "lines": [
+                {
+                    "number": 48,
+                    "content": "\tFailure message: File \/server\/mods\/testplugin.jar is a Bukkit or Bukkit-implementor (Spigot, Paper, etc.) plugin and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod version:",
+            "lines": [
+                {
+                    "number": 49,
+                    "content": "\tMod version: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod issues URL:",
+            "lines": [
+                {
+                    "number": 50,
+                    "content": "\tMod issues URL: <No issues URL found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tException message:",
+            "lines": [
+                {
+                    "number": 51,
+                    "content": "\tException message: <No associated exception found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 52,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 53,
+                    "content": "-- Mod loading issue --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 54,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod file:",
+            "lines": [
+                {
+                    "number": 55,
+                    "content": "\tMod file: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tFailure message:",
+            "lines": [
+                {
+                    "number": 56,
+                    "content": "\tFailure message: File \/server\/mods\/testquilt.jar is a Quilt mod and cannot be loaded"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod version:",
+            "lines": [
+                {
+                    "number": 57,
+                    "content": "\tMod version: <No mod information provided>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod issues URL:",
+            "lines": [
+                {
+                    "number": 58,
+                    "content": "\tMod issues URL: <No issues URL found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tException message:",
+            "lines": [
+                {
+                    "number": 59,
+                    "content": "\tException message: <No associated exception found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 60,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "-- Mod loading issue for:",
+            "lines": [
+                {
+                    "number": 61,
+                    "content": "-- Mod loading issue for: testa --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 62,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod file:",
+            "lines": [
+                {
+                    "number": 63,
+                    "content": "\tMod file: \/server\/mods\/testa-1.0.0.jar"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tFailure message:",
+            "lines": [
+                {
+                    "number": 64,
+                    "content": "\tFailure message: Mod testa requires testb 1.0 or above"
+                },
+                {
+                    "number": 65,
+                    "content": "\t\tCurrently, testb is not installed"
+                },
+                {
+                    "number": 66,
+                    "content": "\t\t"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod version:",
+            "lines": [
+                {
+                    "number": 67,
+                    "content": "\tMod version: 1.0.0"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMod issues URL:",
+            "lines": [
+                {
+                    "number": 68,
+                    "content": "\tMod issues URL: <No issues URL found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tException message:",
+            "lines": [
+                {
+                    "number": 69,
+                    "content": "\tException message: <No associated exception found>"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 70,
+                    "content": ""
+                }
+            ]
+        },
+        {
+            "level": 8,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 71,
+                    "content": "-- System Details --"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "Details:",
+            "lines": [
+                {
+                    "number": 72,
+                    "content": "Details:"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMinecraft Version:",
+            "lines": [
+                {
+                    "number": 73,
+                    "content": "\tMinecraft Version: 1.21.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tMinecraft Version ID:",
+            "lines": [
+                {
+                    "number": 74,
+                    "content": "\tMinecraft Version ID: 1.21.1"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tJava Version:",
+            "lines": [
+                {
+                    "number": 75,
+                    "content": "\tJava Version: 21.0.13.1, Homebrew"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": "\tModLauncher:",
+            "lines": [
+                {
+                    "number": 76,
+                    "content": "\tModLauncher: 11.0.5+main.901c6ea8"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 77,
+                    "content": "\tMod List: "
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 78,
+                    "content": "\t\tserver-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 79,
+                    "content": "\t\tneoforge-21.1.242-universal.jar                   |NeoForge                      |neoforge                      |21.1.242            |Manifest: NOSIGNATURE"
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "time": null,
+            "prefix": null,
+            "lines": [
+                {
+                    "number": 80,
+                    "content": ""
+                }
+            ]
+        }
+    ],
+    "analysis": {
+        "problems": [
+            {
+                "message": "The file 'testforge.jar' in the mods folder is a mod for Forge or an older version of NeoForge and is ignored by NeoForge.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 16,
+                            "content": "\tFailure message: File \/server\/mods\/testforge.jar is for Minecraft Forge or an older version of NeoForge, and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testforge.jar'."
+                    },
+                    {
+                        "message": "Install the NeoForge version of the mod 'testforge.jar' instead, if there is one."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testoldforge.jar' in the mods folder is a mod for Forge or an older version of NeoForge and is ignored by NeoForge.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 24,
+                            "content": "\tFailure message: File \/server\/mods\/testoldforge.jar is for an old version of Minecraft Forge and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testoldforge.jar'."
+                    },
+                    {
+                        "message": "Install the NeoForge version of the mod 'testoldforge.jar' instead, if there is one."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testoptifine.jar' in the mods folder is a version of OptiFine that is not compatible with NeoForge.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 32,
+                            "content": "\tFailure message: File \/server\/mods\/testoptifine.jar is an incompatible version of OptiFine"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testoptifine.jar'."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testplain.jar' in the mods folder is not a valid mod file.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 40,
+                            "content": "\tFailure message: File \/server\/mods\/testplain.jar is not a valid mod file"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testplain.jar'."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testplugin.jar' in the mods folder is a plugin for Bukkit, Spigot or Paper and is ignored by NeoForge.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 48,
+                            "content": "\tFailure message: File \/server\/mods\/testplugin.jar is a Bukkit or Bukkit-implementor (Spigot, Paper, etc.) plugin and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testplugin.jar'."
+                    }
+                ]
+            },
+            {
+                "message": "The file 'testquilt.jar' in the mods folder is a Quilt mod and is ignored by NeoForge.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 56,
+                            "content": "\tFailure message: File \/server\/mods\/testquilt.jar is a Quilt mod and cannot be loaded"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Delete the file '\/server\/mods\/testquilt.jar'."
+                    },
+                    {
+                        "message": "Install the NeoForge version of the mod 'testquilt.jar' instead, if there is one."
+                    }
+                ]
+            },
+            {
+                "message": "The mod 'testa' is missing the required mod 'testb'.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 64,
+                            "content": "\tFailure message: Mod testa requires testb 1.0 or above"
+                        },
+                        {
+                            "number": 65,
+                            "content": "\t\tCurrently, testb is not installed"
+                        },
+                        {
+                            "number": 66,
+                            "content": "\t\t"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'testb' with version 1.0."
+                    }
+                ]
+            }
+        ],
+        "information": [
+            {
+                "message": "Minecraft version: 1.21.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tMinecraft Version:",
+                    "lines": [
+                        {
+                            "number": 73,
+                            "content": "\tMinecraft Version: 1.21.1"
+                        }
+                    ]
+                },
+                "label": "Minecraft version",
+                "value": "1.21.1"
+            },
+            {
+                "message": "Java version: 21.0.13.1",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tJava Version:",
+                    "lines": [
+                        {
+                            "number": 75,
+                            "content": "\tJava Version: 21.0.13.1, Homebrew"
+                        }
+                    ]
+                },
+                "label": "Java version",
+                "value": "21.0.13.1"
+            },
+            {
+                "message": "NeoForge version: 21.1.242",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": null,
+                    "lines": [
+                        {
+                            "number": 79,
+                            "content": "\t\tneoforge-21.1.242-universal.jar                   |NeoForge                      |neoforge                      |21.1.242            |Manifest: NOSIGNATURE"
+                        }
+                    ]
+                },
+                "label": "NeoForge version",
+                "value": "21.1.242"
+            }
+        ]
+    }
+}
