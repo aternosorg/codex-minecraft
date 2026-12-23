@@ -17,11 +17,19 @@ class VanillaTickingBlockEntityProblem extends VanillaProblem
     }
 
     /**
+     * Matches the error that stops the server:
+     * [23:44:28] [Server thread/ERROR]: Encountered an unexpected exception
+     * net.minecraft.ReportedException: Ticking block entity
+     *
+     * The name of the exception depends on the version and the mappings of the software, for example
+     * net.minecraft.util.ReportedException or net.minecraft.crash.ReportedException before Minecraft 1.17,
+     * so only the text after it is fixed.
+     *
      * @inheritDoc
      */
     public static function getPatterns(): array
     {
-        return ['/Encountered an unexpected exception\n\s?net\.minecraft\.(?:util|crash)\.ReportedException: Ticking block entity/'];
+        return ['/Encountered an unexpected exception\n\s?\S+: Ticking block entity/'];
     }
 
     /**

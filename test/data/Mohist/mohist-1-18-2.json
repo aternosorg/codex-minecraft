@@ -2400,7 +2400,99 @@
         }
     ],
     "analysis": {
-        "problems": [],
+        "problems": [
+            {
+                "message": "A block in the world is causing problems.",
+                "counter": 1,
+                "entry": {
+                    "level": 3,
+                    "time": null,
+                    "prefix": "[05Jul2022 23:44:28.958] [Server thread\/ERROR] [net.minecraft.server.MinecraftServer\/]:",
+                    "lines": [
+                        {
+                            "number": 199,
+                            "content": "[05Jul2022 23:44:28.958] [Server thread\/ERROR] [net.minecraft.server.MinecraftServer\/]: Encountered an unexpected exception"
+                        },
+                        {
+                            "number": 200,
+                            "content": "net.minecraft.ReportedException: Ticking block entity"
+                        },
+                        {
+                            "number": 201,
+                            "content": "\tat net.minecraft.server.MinecraftServer.m_5703_(MinecraftServer.java:1048) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 202,
+                            "content": "\tat net.minecraft.server.dedicated.DedicatedServer.m_5703_(DedicatedServer.java:376) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 203,
+                            "content": "\tat net.minecraft.server.MinecraftServer.m_5705_(MinecraftServer.java:966) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 204,
+                            "content": "\tat net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:789) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 205,
+                            "content": "\tat net.minecraft.server.MinecraftServer.m_177918_(MinecraftServer.java:286) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 206,
+                            "content": "\tat java.lang.Thread.run(Thread.java:833) [?:?]"
+                        },
+                        {
+                            "number": 207,
+                            "content": "Caused by: java.lang.NullPointerException: Cannot invoke \"org.bukkit.inventory.InventoryHolder.getInventory()\" because the return value of \"net.minecraft.world.Container.getOwner()\" is null"
+                        },
+                        {
+                            "number": 208,
+                            "content": "\tat net.minecraft.world.level.block.entity.HopperBlockEntity.ejectItems(HopperBlockEntity.java:194) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 209,
+                            "content": "\tat net.minecraft.world.level.block.entity.HopperBlockEntity.m_155578_(HopperBlockEntity.java:140) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 210,
+                            "content": "\tat net.minecraft.world.level.block.entity.HopperBlockEntity.m_155573_(HopperBlockEntity.java:126) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 211,
+                            "content": "\tat net.minecraft.world.level.chunk.LevelChunk$BoundTickingBlockEntity.m_142224_(LevelChunk.java:764) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 212,
+                            "content": "\tat net.minecraft.world.level.chunk.LevelChunk$RebindableTickingBlockEntityWrapper.m_142224_(LevelChunk.java:857) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 213,
+                            "content": "\tat net.minecraft.world.level.Level.m_46463_(Level.java:547) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 214,
+                            "content": "\tat net.minecraft.server.level.ServerLevel.m_8793_(ServerLevel.java:344) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 215,
+                            "content": "\tat net.minecraft.server.MinecraftServer.m_5703_(MinecraftServer.java:1044) ~[server-1.18.2-20220404.173914-srg.jar%2365!\/:?]"
+                        },
+                        {
+                            "number": 216,
+                            "content": "\t... 5 more"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Generate a new world."
+                    },
+                    {
+                        "message": "Remove the block from the world, e.g. with MCEdit."
+                    }
+                ]
+            }
+        ],
         "information": [
             {
                 "message": "Minecraft version: 1.18.2",
