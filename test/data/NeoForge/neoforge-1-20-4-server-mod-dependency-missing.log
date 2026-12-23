@@ -1,0 +1,30 @@
+[23Dez.2026 11:46:29.064] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 20.4.253, --fml.fmlVersion, 2.0.17, --fml.mcVersion, 1.20.4, --fml.neoFormVersion, 20240627.114801, nogui]
+[23Dez.2026 11:46:29.066] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Homebrew; OS Mac OS X arch aarch64 version 27.3
+[23Dez.2026 11:46:29.094] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Configuration file /server/config/fml.toml is not correct. Correcting
+[23Dez.2026 11:46:29.095] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [dependencyOverrides] was corrected from SimpleCommentedConfig:{} to null
+[23Dez.2026 11:46:29.102] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[23Dez.2026 11:46:29.116] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/server/libraries/net/fabricmc/sponge-mixin/0.13.4+mixin.0.8.5/sponge-mixin-0.13.4+mixin.0.8.5.jar%2379!/ Service=ModLauncher Env=SERVER
+[23Dez.2026 11:46:29.148] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "testa-1.0.0.jar" of type MOD with provider {mods folder locator at /server/mods}
+[23Dez.2026 11:46:29.183] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.20.4-20240627.114801-srg.jar" of type MOD with provider net.neoforged.fml.loading.moddiscovery.MinecraftLocator@40f33492
+[23Dez.2026 11:46:29.183] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-20.4.253-universal.jar" of type MOD with provider net.neoforged.fml.loading.moddiscovery.MinecraftLocator@40f33492
+[23Dez.2026 11:46:29.209] [main/INFO] [net.neoforged.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 1 dependencies adding them to mods collection
+[23Dez.2026 11:46:29.209] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mixinextras-neoforge-0.4.1.jar" of type GAMELIBRARY with provider net.neoforged.fml.loading.moddiscovery.JarInJarDependencyLocator@5bbc9f97
+[23Dez.2026 11:46:29.218] [main/ERROR] [net.neoforged.fml.loading.ModSorter/LOADING]: Missing or unsupported mandatory dependencies:
+	Mod ID: 'testb', Requested by: 'testa', Expected range: '[1.0,)', Actual version: '[MISSING]'
+[23Dez.2026 11:46:29.549] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[23Dez.2026 11:46:31.499] [main/FATAL] [net.neoforged.fml.ModLoader/CORE]: Error during pre-loading phase
+net.neoforged.fml.ModLoadingException: Mod §etesta§r requires §6testb§r §o1.0 or above§r
+§7Currently, §6testb§r§7 is §o§nnot installed§r
+
+	at net.neoforged.fml.ModLoadingException.lambda$fromEarlyException$0(ModLoadingException.java:50) ~[loader-2.0.17.jar%2362!/:2.0]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]
+[23Dez.2026 11:46:31.768] [main/ERROR] [net.minecraft.CrashReport/]: Negative index in crash report handler (17/19)
+[23Dez.2026 11:46:31.773] [main/FATAL] [net.neoforged.neoforge.server.loading.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-23_11.46.31-fml.txt
+[23Dez.2026 11:46:31.773] [main/ERROR] [net.minecraft.server.Main/FATAL]: Failed to start the minecraft server
+net.neoforged.fml.LoadingFailedException: Loading errors encountered: [
+	Mod §etesta§r requires §6testb§r §o1.0 or above§r
+§7Currently, §6testb§r§7 is §o§nnot installed§r
+
+]
+	at net.neoforged.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:157) ~[loader-2.0.17.jar%2362!/:2.0]
+	at net.neoforged.neoforge.server.loading.ServerModLoader.load(ServerModLoader.java:32) ~[neoforge-20.4.253-universal.jar%23127!/:?]

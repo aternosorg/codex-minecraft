@@ -1,0 +1,51 @@
+---- Minecraft Crash Report ----
+// You're mean.
+
+Time: 2026-12-23 11:47:51
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Mod loading issue for: testa --
+Details:
+	Mod file: /server/mods/testa-1.0.0.jar
+	Failure message: Mod testa requires testb 2.0 or above
+		Currently, testb is 1.0.0
+		
+	Mod version: 1.0.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: testa --
+Details:
+	Mod file: /server/mods/testa-1.0.0.jar
+	Failure message: Mod testa requires minecraft 1.21.4
+		Currently, minecraft is 1.21.1
+		
+	Mod version: 1.0.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: testa --
+Details:
+	Mod file: /server/mods/testa-1.0.0.jar
+	Failure message: Mod testa requires neoforge 21.1.999 or above
+		Currently, neoforge is 21.1.242
+		
+	Mod version: 1.0.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Java Version: 21.0.13.1, Homebrew
+	ModLauncher: 11.0.5+main.901c6ea8
+	Mod List: 
+		server-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE
+		neoforge-21.1.242-universal.jar                   |NeoForge                      |neoforge                      |21.1.242            |Manifest: NOSIGNATURE

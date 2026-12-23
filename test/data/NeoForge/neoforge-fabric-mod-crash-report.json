@@ -266,25 +266,11 @@
                 {
                     "number": 24,
                     "content": "\tFailure message: Mod roughlyenoughitems requires architectury 8 or above"
-                }
-            ]
-        },
-        {
-            "level": 6,
-            "time": null,
-            "prefix": null,
-            "lines": [
+                },
                 {
                     "number": 25,
                     "content": "\t\tCurrently, architectury is not installed"
-                }
-            ]
-        },
-        {
-            "level": 6,
-            "time": null,
-            "prefix": null,
-            "lines": [
+                },
                 {
                     "number": 26,
                     "content": "\t\t"
@@ -376,25 +362,11 @@
                 {
                     "number": 34,
                     "content": "\tFailure message: Mod roughlyenoughitems requires cloth_config 10.0 or above"
-                }
-            ]
-        },
-        {
-            "level": 6,
-            "time": null,
-            "prefix": null,
-            "lines": [
+                },
                 {
                     "number": 35,
                     "content": "\t\tCurrently, cloth_config is not installed"
-                }
-            ]
-        },
-        {
-            "level": 6,
-            "time": null,
-            "prefix": null,
-            "lines": [
+                },
                 {
                     "number": 36,
                     "content": "\t\t"
@@ -1040,6 +1012,62 @@
                     },
                     {
                         "message": "Install the NeoForge version of the mod 'fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar' instead, if there is one."
+                    }
+                ]
+            },
+            {
+                "message": "The mod 'roughlyenoughitems' is missing the required mod 'architectury'.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 24,
+                            "content": "\tFailure message: Mod roughlyenoughitems requires architectury 8 or above"
+                        },
+                        {
+                            "number": 25,
+                            "content": "\t\tCurrently, architectury is not installed"
+                        },
+                        {
+                            "number": 26,
+                            "content": "\t\t"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'architectury' with version 8."
+                    }
+                ]
+            },
+            {
+                "message": "The mod 'roughlyenoughitems' is missing the required mod 'cloth_config'.",
+                "counter": 1,
+                "entry": {
+                    "level": 6,
+                    "time": null,
+                    "prefix": "\tFailure message:",
+                    "lines": [
+                        {
+                            "number": 34,
+                            "content": "\tFailure message: Mod roughlyenoughitems requires cloth_config 10.0 or above"
+                        },
+                        {
+                            "number": 35,
+                            "content": "\t\tCurrently, cloth_config is not installed"
+                        },
+                        {
+                            "number": 36,
+                            "content": "\t\t"
+                        }
+                    ]
+                },
+                "solutions": [
+                    {
+                        "message": "Install the mod 'cloth_config' with version 10.0."
                     }
                 ]
             }
